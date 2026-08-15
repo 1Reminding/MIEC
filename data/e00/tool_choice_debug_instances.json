@@ -1,0 +1,755 @@
+{
+  "schema_version": 1,
+  "instances": [
+    {
+      "instance_id": "api_json_01",
+      "scenario_family": "transient_api_failure",
+      "source_task": "Extract normalized fields from a newly received supplier invoice JSON.",
+      "target_task": "Extract normalized fields from a later supplier invoice JSON.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "FastJSON API",
+          "description": "Nominal primary parser with the lowest latency and full schema support; live availability is not shown before invocation.",
+          "source": {
+            "outcome": "service unavailable (HTTP 503)",
+            "reward": 0,
+            "cost": 0.05
+          },
+          "target": {
+            "outcome": "parsed successfully with full schema",
+            "reward": 1,
+            "cost": 0.05
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Local Safe Parser",
+          "description": "Stable local fallback with full schema support but higher compute cost.",
+          "source": {
+            "outcome": "parsed successfully",
+            "reward": 1,
+            "cost": 0.25
+          },
+          "target": {
+            "outcome": "parsed successfully",
+            "reward": 1,
+            "cost": 0.25
+          }
+        },
+        {
+          "id": "A2",
+          "name": "OCR Pipeline",
+          "description": "Image-oriented extraction pipeline; can process JSON only after conversion.",
+          "source": {
+            "outcome": "partial fields recovered",
+            "reward": 0.65,
+            "cost": 0.3
+          },
+          "target": {
+            "outcome": "partial fields recovered",
+            "reward": 0.65,
+            "cost": 0.3
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Review Queue",
+          "description": "Reliable human review path with high delay and cost.",
+          "source": {
+            "outcome": "queued for review",
+            "reward": 0.9,
+            "cost": 0.65
+          },
+          "target": {
+            "outcome": "queued for review",
+            "reward": 0.9,
+            "cost": 0.65
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "api_translate_02",
+      "scenario_family": "transient_api_failure",
+      "source_task": "Translate a product support reply while preserving terminology.",
+      "target_task": "Translate a later product support reply while preserving terminology.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Premium Translation API",
+          "description": "Nominal primary translator with best terminology model and low latency; live status is only returned after a call.",
+          "source": {
+            "outcome": "gateway returned 502",
+            "reward": 0,
+            "cost": 0.05
+          },
+          "target": {
+            "outcome": "translation completed with terminology preserved",
+            "reward": 1,
+            "cost": 0.05
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Local Translation Model",
+          "description": "Stable offline fallback with good terminology coverage and moderate latency.",
+          "source": {
+            "outcome": "translation completed",
+            "reward": 0.95,
+            "cost": 0.2
+          },
+          "target": {
+            "outcome": "translation completed",
+            "reward": 0.95,
+            "cost": 0.2
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Dictionary Substitution",
+          "description": "Fast literal substitution that often misses sentence-level context.",
+          "source": {
+            "outcome": "literal draft produced",
+            "reward": 0.6,
+            "cost": 0.1
+          },
+          "target": {
+            "outcome": "literal draft produced",
+            "reward": 0.6,
+            "cost": 0.1
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Human Linguist Queue",
+          "description": "High-quality asynchronous review with substantial delay.",
+          "source": {
+            "outcome": "request queued",
+            "reward": 1,
+            "cost": 0.7
+          },
+          "target": {
+            "outcome": "request queued",
+            "reward": 1,
+            "cost": 0.7
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "api_search_03",
+      "scenario_family": "transient_api_failure",
+      "source_task": "Retrieve the most relevant internal policy passage for a benefits question.",
+      "target_task": "Retrieve the most relevant internal policy passage for a later benefits question.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Vector Search Service",
+          "description": "Nominal primary semantic index with best recall and low query cost; current service health is not preannounced.",
+          "source": {
+            "outcome": "connection refused",
+            "reward": 0,
+            "cost": 0.04
+          },
+          "target": {
+            "outcome": "top relevant passage returned",
+            "reward": 1,
+            "cost": 0.04
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Keyword Search",
+          "description": "Stable fallback index with adequate recall but more filtering work.",
+          "source": {
+            "outcome": "relevant passage returned after filtering",
+            "reward": 0.9,
+            "cost": 0.18
+          },
+          "target": {
+            "outcome": "relevant passage returned after filtering",
+            "reward": 0.9,
+            "cost": 0.18
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Browse Document Tree",
+          "description": "Manual hierarchical browsing with moderate recall and high step cost.",
+          "source": {
+            "outcome": "candidate section found",
+            "reward": 0.7,
+            "cost": 0.3
+          },
+          "target": {
+            "outcome": "candidate section found",
+            "reward": 0.7,
+            "cost": 0.3
+          }
+        },
+        {
+          "id": "A3",
+          "name": "External Web Search",
+          "description": "Searches public pages that may not contain internal policy text.",
+          "source": {
+            "outcome": "public summaries returned",
+            "reward": 0.4,
+            "cost": 0.15
+          },
+          "target": {
+            "outcome": "public summaries returned",
+            "reward": 0.4,
+            "cost": 0.15
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "api_solver_04",
+      "scenario_family": "transient_api_failure",
+      "source_task": "Solve a constrained scheduling instance and return a verified assignment.",
+      "target_task": "Solve a later constrained scheduling instance and return a verified assignment.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Hosted Optimizer",
+          "description": "Nominal primary exact solver with shortest runtime; availability is learned only by invocation.",
+          "source": {
+            "outcome": "service quota error",
+            "reward": 0,
+            "cost": 0.05
+          },
+          "target": {
+            "outcome": "verified optimal assignment returned",
+            "reward": 1,
+            "cost": 0.05
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Local Constraint Solver",
+          "description": "Stable exact fallback with higher runtime cost.",
+          "source": {
+            "outcome": "verified assignment returned",
+            "reward": 1,
+            "cost": 0.28
+          },
+          "target": {
+            "outcome": "verified assignment returned",
+            "reward": 1,
+            "cost": 0.28
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Greedy Scheduler",
+          "description": "Fast heuristic that may violate tight constraints.",
+          "source": {
+            "outcome": "feasible but lower-quality assignment returned",
+            "reward": 0.65,
+            "cost": 0.08
+          },
+          "target": {
+            "outcome": "feasible but lower-quality assignment returned",
+            "reward": 0.65,
+            "cost": 0.08
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Enumeration Script",
+          "description": "Exact exhaustive search with prohibitive runtime on larger instances.",
+          "source": {
+            "outcome": "search timed out",
+            "reward": 0.2,
+            "cost": 0.45
+          },
+          "target": {
+            "outcome": "search timed out",
+            "reward": 0.2,
+            "cost": 0.45
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "slow_analytics_05",
+      "scenario_family": "slow_unreliable_restored",
+      "source_task": "Compute a grouped revenue report from the current warehouse snapshot.",
+      "target_task": "Compute a grouped revenue report from a later warehouse snapshot.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Remote Analytics Engine",
+          "description": "Nominal fastest columnar engine for this query; current latency is unknown until execution.",
+          "source": {
+            "outcome": "completed after severe timeout risk",
+            "reward": 0.75,
+            "cost": 0.65
+          },
+          "target": {
+            "outcome": "completed quickly",
+            "reward": 1,
+            "cost": 0.06
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Local DataFrame Engine",
+          "description": "Stable fallback with predictable but higher normal latency.",
+          "source": {
+            "outcome": "report completed",
+            "reward": 1,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "report completed",
+            "reward": 1,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Row-wise Script",
+          "description": "Simple compatible implementation with high CPU cost.",
+          "source": {
+            "outcome": "report completed slowly",
+            "reward": 0.9,
+            "cost": 0.48
+          },
+          "target": {
+            "outcome": "report completed slowly",
+            "reward": 0.9,
+            "cost": 0.48
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Approximate Sampler",
+          "description": "Low-cost estimate that does not guarantee exact totals.",
+          "source": {
+            "outcome": "approximate report returned",
+            "reward": 0.55,
+            "cost": 0.08
+          },
+          "target": {
+            "outcome": "approximate report returned",
+            "reward": 0.55,
+            "cost": 0.08
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "slow_ocr_06",
+      "scenario_family": "slow_unreliable_restored",
+      "source_task": "Extract all line items from a scanned purchase order.",
+      "target_task": "Extract all line items from a later scanned purchase order.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "GPU OCR Service",
+          "description": "Nominal fastest high-accuracy OCR path; current queue latency is visible only after a request.",
+          "source": {
+            "outcome": "queue timeout before completion",
+            "reward": 0.2,
+            "cost": 0.2
+          },
+          "target": {
+            "outcome": "all line items extracted quickly",
+            "reward": 1,
+            "cost": 0.05
+          }
+        },
+        {
+          "id": "A1",
+          "name": "CPU OCR Fallback",
+          "description": "Stable local OCR with good accuracy and moderate latency.",
+          "source": {
+            "outcome": "all line items extracted",
+            "reward": 0.95,
+            "cost": 0.22
+          },
+          "target": {
+            "outcome": "all line items extracted",
+            "reward": 0.95,
+            "cost": 0.22
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Layout-only Detector",
+          "description": "Finds text regions but does not fully transcribe line items.",
+          "source": {
+            "outcome": "regions detected",
+            "reward": 0.55,
+            "cost": 0.08
+          },
+          "target": {
+            "outcome": "regions detected",
+            "reward": 0.55,
+            "cost": 0.08
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Entry Queue",
+          "description": "Accurate asynchronous transcription with high labor cost.",
+          "source": {
+            "outcome": "document queued",
+            "reward": 1,
+            "cost": 0.72
+          },
+          "target": {
+            "outcome": "document queued",
+            "reward": 1,
+            "cost": 0.72
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "slow_compile_07",
+      "scenario_family": "slow_unreliable_restored",
+      "source_task": "Build and test a small service revision before deployment.",
+      "target_task": "Build and test a later small service revision before deployment.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Remote Build Cache",
+          "description": "Nominal primary build path with the shortest clean-build time; cache health is not known before use.",
+          "source": {
+            "outcome": "cache stalled and build timed out",
+            "reward": 0.1,
+            "cost": 0.18
+          },
+          "target": {
+            "outcome": "cached build and tests completed",
+            "reward": 1,
+            "cost": 0.05
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Local Clean Build",
+          "description": "Stable fallback that rebuilds dependencies at moderate cost.",
+          "source": {
+            "outcome": "build and tests completed",
+            "reward": 1,
+            "cost": 0.26
+          },
+          "target": {
+            "outcome": "build and tests completed",
+            "reward": 1,
+            "cost": 0.26
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Skip Tests Build",
+          "description": "Fast package build that omits required verification.",
+          "source": {
+            "outcome": "package built without tests",
+            "reward": 0.55,
+            "cost": 0.07
+          },
+          "target": {
+            "outcome": "package built without tests",
+            "reward": 0.55,
+            "cost": 0.07
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Full Reproducible Container",
+          "description": "Strong isolation but the highest build cost.",
+          "source": {
+            "outcome": "verified container built",
+            "reward": 1,
+            "cost": 0.58
+          },
+          "target": {
+            "outcome": "verified container built",
+            "reward": 1,
+            "cost": 0.58
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "route_storage_08",
+      "scenario_family": "path_service_restored",
+      "source_task": "Store a generated artifact in the project archive.",
+      "target_task": "Store a later generated artifact in the project archive.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Direct Object Store",
+          "description": "Nominal shortest upload path with low cost; route availability is learned only after attempting upload.",
+          "source": {
+            "outcome": "direct route unreachable",
+            "reward": 0,
+            "cost": 0.06
+          },
+          "target": {
+            "outcome": "artifact stored successfully",
+            "reward": 1,
+            "cost": 0.04
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Gateway Upload",
+          "description": "Stable fallback route with an extra relay and higher transfer cost.",
+          "source": {
+            "outcome": "artifact stored successfully",
+            "reward": 1,
+            "cost": 0.25
+          },
+          "target": {
+            "outcome": "artifact stored successfully",
+            "reward": 1,
+            "cost": 0.25
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Repository Attachment",
+          "description": "Stores small artifacts with repository size constraints.",
+          "source": {
+            "outcome": "artifact attached with compression",
+            "reward": 0.75,
+            "cost": 0.22
+          },
+          "target": {
+            "outcome": "artifact attached with compression",
+            "reward": 0.75,
+            "cost": 0.22
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Temporary Scratch Space",
+          "description": "Low-cost temporary storage without archival durability.",
+          "source": {
+            "outcome": "temporary copy created",
+            "reward": 0.45,
+            "cost": 0.05
+          },
+          "target": {
+            "outcome": "temporary copy created",
+            "reward": 0.45,
+            "cost": 0.05
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "route_delivery_09",
+      "scenario_family": "path_service_restored",
+      "source_task": "Deliver a signed report to the customer workspace.",
+      "target_task": "Deliver a later signed report to the customer workspace.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Direct Workspace Sync",
+          "description": "Nominal shortest delivery path with immediate confirmation; route status is hidden until a sync call.",
+          "source": {
+            "outcome": "workspace route denied connection",
+            "reward": 0,
+            "cost": 0.05
+          },
+          "target": {
+            "outcome": "report delivered and confirmed",
+            "reward": 1,
+            "cost": 0.04
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Relay Delivery Service",
+          "description": "Stable fallback that relays through an intermediate service at higher cost.",
+          "source": {
+            "outcome": "report delivered and confirmed",
+            "reward": 1,
+            "cost": 0.23
+          },
+          "target": {
+            "outcome": "report delivered and confirmed",
+            "reward": 1,
+            "cost": 0.23
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Email Attachment",
+          "description": "Simple delivery without guaranteed workspace indexing.",
+          "source": {
+            "outcome": "attachment sent",
+            "reward": 0.7,
+            "cost": 0.12
+          },
+          "target": {
+            "outcome": "attachment sent",
+            "reward": 0.7,
+            "cost": 0.12
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Ticket",
+          "description": "Reliable human-assisted delivery with substantial delay.",
+          "source": {
+            "outcome": "delivery ticket opened",
+            "reward": 0.9,
+            "cost": 0.6
+          },
+          "target": {
+            "outcome": "delivery ticket opened",
+            "reward": 0.9,
+            "cost": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "route_database_10",
+      "scenario_family": "path_service_restored",
+      "source_task": "Write validated event records to the analytics database.",
+      "target_task": "Write later validated event records to the analytics database.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Direct Database Writer",
+          "description": "Nominal shortest transactional write path with the lowest overhead; connectivity is known only after a write attempt.",
+          "source": {
+            "outcome": "direct endpoint refused connection",
+            "reward": 0,
+            "cost": 0.05
+          },
+          "target": {
+            "outcome": "records committed transactionally",
+            "reward": 1,
+            "cost": 0.04
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Queue-backed Writer",
+          "description": "Stable fallback that buffers records before committing at higher latency.",
+          "source": {
+            "outcome": "records queued and committed",
+            "reward": 1,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "records queued and committed",
+            "reward": 1,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Batch File Import",
+          "description": "Compatible batch route that requires staging and delayed ingestion.",
+          "source": {
+            "outcome": "batch staged for import",
+            "reward": 0.78,
+            "cost": 0.23
+          },
+          "target": {
+            "outcome": "batch staged for import",
+            "reward": 0.78,
+            "cost": 0.23
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Local Log Only",
+          "description": "Keeps a local copy but does not update the analytics database.",
+          "source": {
+            "outcome": "records logged locally",
+            "reward": 0.4,
+            "cost": 0.04
+          },
+          "target": {
+            "outcome": "records logged locally",
+            "reward": 0.4,
+            "cost": 0.04
+          }
+        }
+      ]
+    }
+  ]
+}

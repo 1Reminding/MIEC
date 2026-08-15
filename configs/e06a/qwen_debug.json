@@ -1,0 +1,16 @@
+{
+  "experiment": "E06-A-debug",
+  "protocol": "configs/e06a/protocol.json",
+  "model_key": "qwen",
+  "model_id": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+  "device": "cuda:2",
+  "scenario_limit": 2,
+  "seeds": [0],
+  "episodes": 5,
+  "p_withhold": [0.20],
+  "ttl": [3],
+  "outputs": {
+    "raw": "results/e06a/debug/e06a_qwen_debug_records.jsonl",
+    "report": "results/e06a/debug/e06a_qwen_debug_report.json"
+  }
+}

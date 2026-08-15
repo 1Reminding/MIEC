@@ -1,0 +1,90 @@
+{
+  "checkpoint_file_sha256": {
+    "config.json": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+    "generation_config.json": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f",
+    "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "model-00001-of-00004.safetensors": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+    "model-00002-of-00004.safetensors": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+    "model-00003-of-00004.safetensors": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+    "model-00004-of-00004.safetensors": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+    "model.safetensors.index.json": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028",
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "checkpoint_sha256": "9739ca809e78d9ae3c0f7662552070f1a9117b2720309af13559951ff88ab53b",
+  "command": [
+    "/root/miniconda3/envs/spec/bin/python",
+    "agentmemory/scripts/run_e01_frozenlake.py",
+    "--config",
+    "agentmemory/configs/e01/frozenlake_debug.json"
+  ],
+  "config_path": "/mnt/liyang/xingqinghua/agentmemory/configs/e01/frozenlake_debug.json",
+  "config_sha256": "a230a16fd9ed9f0a04e23654d96bcdb1328b7eeb22fd2f3df90ec644329b11e4",
+  "created_at_utc": "2026-08-11T05:19:17.422465+00:00",
+  "data_sha256": "9439614ea1ffaab0a62859decd1302eb3d11a72416ffcf9318033c1de8de969b",
+  "experiment": "E01-debug",
+  "implementation_sha256": "2e7ff532326021bba343e773b04640c1ea0d4ceda083e6d61d7c343963ca9933",
+  "maps_file_sha256": "e99f85cfbe6cc1160e2598ca1b5be892c125ddef8d2f05df252261c7c5abd9d5",
+  "maps_path": "/mnt/liyang/xingqinghua/agentmemory/data/e00/frozenlake_debug_maps.json",
+  "model": {
+    "device": "cuda:0",
+    "dtype": "bfloat16",
+    "model_class": "Qwen2ForCausalLM",
+    "model_path": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+    "tokenizer_class": "Qwen2TokenizerFast",
+    "vocab_size": 151643
+  },
+  "outputs": {
+    "raw": {
+      "bytes": 605401,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e01/raw/e01_debug_records.jsonl",
+      "sha256": "ea8ba8c08e727797facd29bb9d5a073dfd95076a7d96b5fa3aeaf31e3a791725"
+    },
+    "report": {
+      "bytes": 6839,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e01/aggregate/e01_debug_report.json",
+      "sha256": "2fc77da517b4f9d7ed3b5842ae64fc03e56d88b321e081c0493e8821092ce3eb"
+    },
+    "sequences": {
+      "bytes": 1811,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e01/aggregate/e01_debug_sequences.csv",
+      "sha256": "a2ce45c7dfbfc1bcc8687ec4ef55cabd8fa9d2bd5357fd220500ee4411aa0128"
+    },
+    "summary": {
+      "bytes": 1000,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e01/aggregate/e01_debug_summary.csv",
+      "sha256": "2b55fc45bad1375e113f6040e132e732af5df2d980f774af7cfa942f863425d9"
+    }
+  },
+  "python": {
+    "platform": "Linux-5.10.134-19.103.al8.x86_64-x86_64-with-glibc2.39",
+    "version": "3.11.15 (main, Mar 11 2026, 17:20:07) [GCC 14.3.0]"
+  },
+  "raw_record_count": 31,
+  "schema_version": 1,
+  "scoring_cache": {
+    "hits": 10,
+    "misses": 20
+  },
+  "sequence_count": 6,
+  "source_file_sha256": {
+    "agents/candidate_scorer.py": "dbfc75dd6fd5dab27045390d855682d2d39dc3be95c08783d24654b5ad31e723",
+    "agents/local_llm.py": "2aff6ab778317fb75430a7e557e66fef559ad748926a4e42da923b699f6b4499",
+    "envs/evidence_serializer.py": "eb203669e990eafedd1f4fa9a4800682c6d4d723fa03820dc44d3d0eaa2e8427",
+    "envs/frozenlake_drift.py": "741ed41728dd35ff9ba3c187da3fe1efed7091c2429d649559b46ae54f831765",
+    "envs/observation_models.py": "a17718d19fe8c16bf8a75eb98da42bcfc344ee2888e45f18b47e4aab86cd74ef",
+    "evaluation/e00_frozenlake.py": "3cc2f67a243f2ad744af6e495b4ff0df86c4f985383bfa8102824691be6bc391",
+    "evaluation/e00_micro.py": "676784dc2b0e76dc9cf14eeb1b04b4d2ccf55c23cfce4a490bd89c25a9c9f6e3",
+    "evaluation/e01_frozenlake.py": "3d9d51cfeacc57fbec731a72d686ca7352be9412b0d8dff392a6b2dc649f1b4c",
+    "evaluation/e01_metrics.py": "81e8187b61dcc8a11753f741f9af66a58d86854f61716b3fc3057b9eba1a2cfe",
+    "evaluation/provenance.py": "afafe2475468bf60469d421862a5c6b17eee52341766b0c01b81b24d8d09ff10",
+    "memory/oracle_revocation.py": "fbee0de0448e01820a086751df9125e3f95bb5b619b6112f0876c68abc7313da",
+    "scripts/run_e01_frozenlake.py": "07a48af22a47e3a24058db2b756217eccaf15c58f757b99e5501f2b9f2430514"
+  },
+  "source_memory_file_sha256": "8cd9b6aa261b8ec3ad15911ebbcc22f62008b5ec9911f4f9adc8ab2a4b4a8d69",
+  "source_memory_records_path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/raw/e00c_debug_attempt3_records.jsonl",
+  "source_record_count": 1,
+  "status": "GO",
+  "target_record_count": 30
+}

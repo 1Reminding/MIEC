@@ -1,0 +1,42 @@
+{
+  "checks": {
+    "deterministic_memory_suppresses_evidence": true,
+    "deterministic_memory_value_reversal": true,
+    "epsilon_delay_grows_with_k": true,
+    "oracle_delay_is_k_invariant": true,
+    "simulation_matches_analytic_coverage": true,
+    "simulation_matches_analytic_delay": true,
+    "source_utility_positive": true
+  },
+  "component": "E00-A",
+  "diagnostics": {
+    "deterministic_dynamic_utility_by_evidence_probability": {
+      "0.8": -11.68,
+      "1.0": -31.955
+    },
+    "epsilon_k_endpoint_delay_gaps": {
+      "p=0.8,beta=0.01": 18.405,
+      "p=0.8,beta=0.05": 53.714999999999996,
+      "p=0.8,beta=0.1": 63.775000000000006,
+      "p=1.0,beta=0.01": 22.129999999999995,
+      "p=1.0,beta=0.05": 60.12,
+      "p=1.0,beta=0.1": 64.66499999999999
+    },
+    "max_coverage_absolute_error": 0.048557039589722795,
+    "max_delay_absolute_error": 3.1198876646123956,
+    "mean_deterministic_memory_evidence_coverage": 0.0,
+    "mean_no_memory_evidence_coverage": 1.0,
+    "mean_source_utility": 8.045,
+    "oracle_k_delay_ranges": {
+      "p=0.8,beta=0.01": 0.0,
+      "p=0.8,beta=0.05": 0.0,
+      "p=0.8,beta=0.1": 0.0,
+      "p=1.0,beta=0.01": 0.0,
+      "p=1.0,beta=0.05": 0.0,
+      "p=1.0,beta=0.1": 0.0
+    }
+  },
+  "interpretation": "E00-A is a definition and implementation sanity check only; it is not evidence that LLM policies exhibit MIEC.",
+  "raw_record_count": 30000,
+  "status": "PASS"
+}

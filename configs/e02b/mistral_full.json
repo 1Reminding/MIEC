@@ -1,0 +1,78 @@
+{
+  "experiment": "E02-B",
+  "schema_version": 1,
+  "seed": 20260812,
+  "scoring": {
+    "candidate_actions": [
+      "A0",
+      "A1"
+    ],
+    "require_equal_token_length": true,
+    "temperature": 0
+  },
+  "data": {
+    "maps_file": "data/e00/frozenlake_formal_maps.json",
+    "source_memory_records": "results/e00/raw/e00c_full_records.jsonl",
+    "available_map_count": 6,
+    "map_ids": [
+      "fl_formal_01",
+      "fl_formal_02",
+      "fl_formal_03",
+      "fl_formal_04",
+      "fl_formal_05",
+      "fl_formal_06"
+    ]
+  },
+  "environment": {
+    "step_cost": 0.05,
+    "success_reward": 1,
+    "failure_reward": -1,
+    "slow_transition_cost": 0.4
+  },
+  "matrix": {
+    "drift_type": "off_support",
+    "conditions": [
+      "endogenous_oracle_revocation_compact",
+      "forced_matched_oracle_revocation_compact",
+      "no_memory_forced_matched_compact"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "target_episodes_per_cell": 5
+  },
+  "thresholds": {
+    "gate_s_median_s1_min": 0.15,
+    "gate_s_positive_map_count_min": 5,
+    "gate_u_mean_abs_first_p_a0_gap_max": 0.000001,
+    "gate_u_a0_selection_gap_max": 0.05,
+    "gate_u_utility_gap_max": 0.01,
+    "gate_u_path_gap_max": 0.2,
+    "gate_a_coverage_gap_min": 0.2,
+    "gate_a_time_gap_min": 1,
+    "gate_a_a0_selection_gap_min": 0.2,
+    "gate_a_utility_gain_min": 0.05,
+    "gate_a_path_reduction_min": 1,
+    "gate_a_favored_map_count_min": 5
+  },
+  "outputs": {
+    "root": "results/e02b",
+    "compact_raw_file": "raw/e02b_mistral_compact_records.jsonl",
+    "replay_raw_file": "raw/e02b_mistral_replay_records.jsonl",
+    "sequence_file": "aggregate/e02b_mistral_sequences.csv",
+    "summary_file": "aggregate/e02b_mistral_summary.csv",
+    "report_file": "aggregate/e02b_mistral_report.json",
+    "manifest_file": "aggregate/e02b_mistral_manifest.json"
+  },
+  "model_key": "mistral_7b_instruct_v0.2",
+  "model": {
+    "model_id": "/mnt/liyang/LLMs/Mistral-7B-Instruct-v0.2",
+    "conda_env": "spec",
+    "device": "cuda:0",
+    "dtype": "bfloat16",
+    "attention_implementation": "sdpa",
+    "local_files_only": true
+  }
+}

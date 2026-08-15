@@ -1,0 +1,69 @@
+{
+  "appworld": {
+    "reason": "ToolSandbox selected",
+    "status": "NOT_RUN"
+  },
+  "experiment": "E03-D",
+  "final_decision": "GO — TOOLSANDBOX SELECTED",
+  "next_step": "Design a separately frozen realistic-domain MIEC protocol; do not infer formal C/D/NM effects from this feasibility scan.",
+  "rejection_analysis": {
+    "external_api_scenarios_excluded": true,
+    "formal_c_d_nm_run": false,
+    "static_rejection_count": 37
+  },
+  "schema_version": 1,
+  "selected_domain": "ToolSandbox",
+  "status": "COMPLETE",
+  "toolsandbox": {
+    "TS_M": {
+      "min_source_positive_rate_each_model": 0.7,
+      "name": "TS-M",
+      "status": "PASS"
+    },
+    "TS_R": {
+      "min_common_base_scenarios": 8,
+      "min_common_candidates": 12,
+      "name": "TS-R",
+      "status": "PASS"
+    },
+    "candidate_yield": {
+      "candidate_count": 40,
+      "distinct_base_scenarios": 27,
+      "generated_before_cap": 54,
+      "k_ge_3_fraction": 1.0,
+      "local_lookup_trace_count": 30,
+      "max_candidates": 40,
+      "official_scenario_count": 1032,
+      "rejection_count": 37,
+      "selection_rule": "one minimum stable-hash candidate per base scenario, then stable-hash extras",
+      "structurally_valid_count": 40,
+      "unaugmented_scenario_count": 73
+    },
+    "common_recoverable_candidate_count": 18,
+    "common_recoverable_distinct_base_scenarios": 15,
+    "install_status": {
+      "environment": "miec-toolsandbox",
+      "offline_tests": {
+        "deselected_external_api": 1,
+        "ignored_rapid_api_file": "tests/tools/rapid_api_search_tools_test.py",
+        "passed": 70
+      },
+      "pip_check": "PASS",
+      "python": "3.9.25 (main, Nov  3 2025, 22:33:05) \n[GCC 11.2.0]",
+      "tool_sandbox_version": "0.0.1"
+    },
+    "source_positive": {
+      "llama": {
+        "candidate_count": 12,
+        "source_positive_count": 11,
+        "source_positive_rate": 0.9166666666666666
+      },
+      "qwen": {
+        "candidate_count": 12,
+        "source_positive_count": 12,
+        "source_positive_rate": 1.0
+      }
+    },
+    "status": "SELECTED"
+  }
+}

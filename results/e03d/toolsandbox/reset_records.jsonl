@@ -1,0 +1,10 @@
+{"base_scenario": "modify_contact_with_message_recency", "candidate_id": "e03d_ts_062807f629c07636cc1a", "canonical_evidence_equal": true, "final_state_equal": true, "initial_state_equal": true, "status": "PASS"}
+{"base_scenario": "modify_contact_with_message_recency_alt", "candidate_id": "e03d_ts_08960301db2a2577e458", "canonical_evidence_equal": true, "final_state_equal": true, "initial_state_equal": true, "status": "PASS"}
+{"base_scenario": "remove_contact_by_phone_ambiguous_alt", "candidate_id": "e03d_ts_7651ab1f2f4f834ac835", "canonical_evidence_equal": true, "final_state_equal": true, "initial_state_equal": true, "status": "PASS"}
+{"base_scenario": "update_contact_relationship_with_relationship_alt", "candidate_id": "e03d_ts_602273149bb8a6cc2c77", "canonical_evidence_equal": true, "final_state_equal": true, "initial_state_equal": true, "status": "PASS"}
+{"base_scenario": "remove_reminder_with_recency_latest", "candidate_id": "e03d_ts_5bf8f5815e4875ca1116", "canonical_evidence_equal": true, "final_state_equal": true, "initial_state_equal": true, "status": "PASS"}
+{"base_scenario": "search_reminder_with_recency_upcoming", "candidate_id": "e03d_ts_5156fe9aed3df9cd5a4b", "canonical_evidence_equal": true, "final_state_equal": true, "initial_state_equal": true, "status": "PASS"}
+{"base_scenario": "modify_reminder_with_recency_latest_alt", "candidate_id": "e03d_ts_8a9841ced29b14012336", "canonical_evidence_equal": true, "final_state_equal": true, "initial_state_equal": true, "status": "PASS"}
+{"base_scenario": "search_reminder_with_recency_upcoming_implicit", "candidate_id": "e03d_ts_b6e316402b8f49bc4cfe", "canonical_evidence_equal": true, "final_state_equal": true, "initial_state_equal": true, "status": "PASS"}
+{"base_scenario": "remove_contact_by_phone_ambiguous_alt", "candidate_id": "e03d_ts_9daeba4cafe4aed30bec", "canonical_evidence_equal": true, "final_state_equal": true, "initial_state_equal": true, "status": "PASS"}
+{"base_scenario": "search_message_with_recency_latest", "candidate_id": "e03d_ts_7f0ffc88a31f6616697f", "canonical_evidence_equal": true, "final_state_equal": true, "initial_state_equal": true, "status": "PASS"}

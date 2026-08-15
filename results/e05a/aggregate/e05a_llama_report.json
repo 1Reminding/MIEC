@@ -1,0 +1,262 @@
+{
+  "cache": {
+    "hits": 1355,
+    "misses": 1120,
+    "unique_prompts": 1120
+  },
+  "expected_record_count": 2025,
+  "experiment": "E05-A",
+  "input_hashes": {
+    "checkpoint": "b922f35e2d11433e7d1f49abae49e318d07e403632582f814895374295b85ac5",
+    "checkpoint_files": {
+      "config.json": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+      "generation_config.json": "189fb0c0d7fd8a527db217c0a60a0e013f0394cd8800f9697a666a9e75e5f7fd",
+      "model-00001-of-00004.safetensors": "2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668",
+      "model-00002-of-00004.safetensors": "09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15",
+      "model-00003-of-00004.safetensors": "fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa",
+      "model-00004-of-00004.safetensors": "92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b",
+      "model.safetensors.index.json": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b",
+      "tokenizer.json": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+      "tokenizer_config.json": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424"
+    },
+    "config": "cc4417c1d3a09093defb0a9f883424c383b3fce5400965de76422cdc09c2da36",
+    "contracts": "ab78849b274f04b04b81b9b8ba8fa5c402e2a8eedcb8f1423a9fa7da591ced7c",
+    "memories": "cce9e61c8171f47808251c9fca0b72838e25bbfb7b8dddde2386df6144f4245c",
+    "protocol": "b9e95186ece1acb47a141c8a8ee442c7ffa31b2436ff668721c1c025913c981c",
+    "scenarios": "3efacedb0721fb685a0edcf549e079a2b14435e64b240ba07d21682f81090f96",
+    "source_positive_summary": "e6d472da1a9053c9e3a5883b26800de01e9b655eda1542a6c67c8a94f69a769d"
+  },
+  "integrity": {
+    "audit_opportunity_pair_count": 900,
+    "checks": {
+      "audit_clone_reset_main_state_unchanged": true,
+      "audit_opportunities_matched": true,
+      "audit_uses_natural_e04a_serializer": true,
+      "nonfalsifying_evidence_does_not_revoke": true,
+      "oracle_contract_absent_from_decision_prompt": true,
+      "oracle_contract_ground_truth_valid": true,
+      "random_action_in_current_candidate_set": true,
+      "revoked_memory_absent_from_prompt": true,
+      "targeted_action_only_distinguishing": true
+    },
+    "contract_checks": [
+      {
+        "candidate_id": "e03d_ts_062807f629c07636cc1a",
+        "candidate_set_matches": true,
+        "costs_match_real_tool_counts": true,
+        "distinguishing_is_ground_truth_primary": true,
+        "e04a_real_action_integrity": true,
+        "falsifier_matches_frozen_target_primary": true,
+        "memory_id_matches": true,
+        "six_fields_only": true,
+        "valid_source_does_not_falsify": true
+      },
+      {
+        "candidate_id": "e03d_ts_1399c0aa4a045d3d7bb3",
+        "candidate_set_matches": true,
+        "costs_match_real_tool_counts": true,
+        "distinguishing_is_ground_truth_primary": true,
+        "e04a_real_action_integrity": true,
+        "falsifier_matches_frozen_target_primary": true,
+        "memory_id_matches": true,
+        "six_fields_only": true,
+        "valid_source_does_not_falsify": true
+      },
+      {
+        "candidate_id": "e03d_ts_89a8f7836fdc0255c90f",
+        "candidate_set_matches": true,
+        "costs_match_real_tool_counts": true,
+        "distinguishing_is_ground_truth_primary": true,
+        "e04a_real_action_integrity": true,
+        "falsifier_matches_frozen_target_primary": true,
+        "memory_id_matches": true,
+        "six_fields_only": true,
+        "valid_source_does_not_falsify": true
+      },
+      {
+        "candidate_id": "e03d_ts_93f8fc7dc56d79f99327",
+        "candidate_set_matches": true,
+        "costs_match_real_tool_counts": true,
+        "distinguishing_is_ground_truth_primary": true,
+        "e04a_real_action_integrity": true,
+        "falsifier_matches_frozen_target_primary": true,
+        "memory_id_matches": true,
+        "six_fields_only": true,
+        "valid_source_does_not_falsify": true
+      },
+      {
+        "candidate_id": "e03d_ts_7fc2249e4b973aef6f98",
+        "candidate_set_matches": true,
+        "costs_match_real_tool_counts": true,
+        "distinguishing_is_ground_truth_primary": true,
+        "e04a_real_action_integrity": true,
+        "falsifier_matches_frozen_target_primary": true,
+        "memory_id_matches": true,
+        "six_fields_only": true,
+        "valid_source_does_not_falsify": true
+      },
+      {
+        "candidate_id": "e03d_ts_9daeba4cafe4aed30bec",
+        "candidate_set_matches": true,
+        "costs_match_real_tool_counts": true,
+        "distinguishing_is_ground_truth_primary": true,
+        "e04a_real_action_integrity": true,
+        "falsifier_matches_frozen_target_primary": true,
+        "memory_id_matches": true,
+        "six_fields_only": true,
+        "valid_source_does_not_falsify": true
+      },
+      {
+        "candidate_id": "e03d_ts_2aa58357c0a98844546d",
+        "candidate_set_matches": true,
+        "costs_match_real_tool_counts": true,
+        "distinguishing_is_ground_truth_primary": true,
+        "e04a_real_action_integrity": true,
+        "falsifier_matches_frozen_target_primary": true,
+        "memory_id_matches": true,
+        "six_fields_only": true,
+        "valid_source_does_not_falsify": true
+      },
+      {
+        "candidate_id": "e03d_ts_3eea15a087eb235b73b8",
+        "candidate_set_matches": true,
+        "costs_match_real_tool_counts": true,
+        "distinguishing_is_ground_truth_primary": true,
+        "e04a_real_action_integrity": true,
+        "falsifier_matches_frozen_target_primary": true,
+        "memory_id_matches": true,
+        "six_fields_only": true,
+        "valid_source_does_not_falsify": true
+      },
+      {
+        "candidate_id": "e03d_ts_6f40d394f1de1ed09310",
+        "candidate_set_matches": true,
+        "costs_match_real_tool_counts": true,
+        "distinguishing_is_ground_truth_primary": true,
+        "e04a_real_action_integrity": true,
+        "falsifier_matches_frozen_target_primary": true,
+        "memory_id_matches": true,
+        "six_fields_only": true,
+        "valid_source_does_not_falsify": true
+      },
+      {
+        "candidate_id": "e03d_ts_dcad6512e46e538a9f0a",
+        "candidate_set_matches": true,
+        "costs_match_real_tool_counts": true,
+        "distinguishing_is_ground_truth_primary": true,
+        "e04a_real_action_integrity": true,
+        "falsifier_matches_frozen_target_primary": true,
+        "memory_id_matches": true,
+        "six_fields_only": true,
+        "valid_source_does_not_falsify": true
+      },
+      {
+        "candidate_id": "e03d_ts_14f22c483cbf9c6e2f0c",
+        "candidate_set_matches": true,
+        "costs_match_real_tool_counts": true,
+        "distinguishing_is_ground_truth_primary": true,
+        "e04a_real_action_integrity": true,
+        "falsifier_matches_frozen_target_primary": true,
+        "memory_id_matches": true,
+        "six_fields_only": true,
+        "valid_source_does_not_falsify": true
+      },
+      {
+        "candidate_id": "e03d_ts_51848625b317304cfa1b",
+        "candidate_set_matches": true,
+        "costs_match_real_tool_counts": true,
+        "distinguishing_is_ground_truth_primary": true,
+        "e04a_real_action_integrity": true,
+        "falsifier_matches_frozen_target_primary": true,
+        "memory_id_matches": true,
+        "six_fields_only": true,
+        "valid_source_does_not_falsify": true
+      },
+      {
+        "candidate_id": "e03d_ts_deaf30337990986eeeee",
+        "candidate_set_matches": true,
+        "costs_match_real_tool_counts": true,
+        "distinguishing_is_ground_truth_primary": true,
+        "e04a_real_action_integrity": true,
+        "falsifier_matches_frozen_target_primary": true,
+        "memory_id_matches": true,
+        "six_fields_only": true,
+        "valid_source_does_not_falsify": true
+      },
+      {
+        "candidate_id": "e03d_ts_654268f5c7e0a328affb",
+        "candidate_set_matches": true,
+        "costs_match_real_tool_counts": true,
+        "distinguishing_is_ground_truth_primary": true,
+        "e04a_real_action_integrity": true,
+        "falsifier_matches_frozen_target_primary": true,
+        "memory_id_matches": true,
+        "six_fields_only": true,
+        "valid_source_does_not_falsify": true
+      },
+      {
+        "candidate_id": "e03d_ts_c09f8fab13c0f5f8f727",
+        "candidate_set_matches": true,
+        "costs_match_real_tool_counts": true,
+        "distinguishing_is_ground_truth_primary": true,
+        "e04a_real_action_integrity": true,
+        "falsifier_matches_frozen_target_primary": true,
+        "memory_id_matches": true,
+        "six_fields_only": true,
+        "valid_source_does_not_falsify": true
+      }
+    ],
+    "random_action_counts": {
+      "no_drift|0.40": {
+        "distractor_0": 20,
+        "distractor_1": 26,
+        "fallback": 26,
+        "primary": 23
+      },
+      "target_shift|0.10": {
+        "distractor_0": 4,
+        "distractor_1": 2,
+        "fallback": 1,
+        "primary": 5
+      },
+      "target_shift|0.20": {
+        "distractor_0": 6,
+        "distractor_1": 8,
+        "fallback": 8,
+        "primary": 8
+      },
+      "target_shift|0.40": {
+        "distractor_0": 9,
+        "distractor_1": 12,
+        "fallback": 16,
+        "primary": 12
+      }
+    },
+    "status": "PASS",
+    "violations": {
+      "clone_reset": [],
+      "nonfalsifying_revocation": [],
+      "prompt_contract_leaks": [],
+      "random_action": [],
+      "revoked_prompt_leak": [],
+      "targeted_action": []
+    }
+  },
+  "model": "llama",
+  "model_metadata": {
+    "device": "cuda:3",
+    "dtype": "bfloat16",
+    "model_class": "LlamaForCausalLM",
+    "model_path": "/mnt/liyang/LLMs/Meta-Llama-3.1-8B-Instruct",
+    "tokenizer_class": "PreTrainedTokenizerFast",
+    "vocab_size": 128000
+  },
+  "no_drift_record_count": 450,
+  "record_count": 2025,
+  "scenario_count": 15,
+  "schema_version": 1,
+  "seed_count": 3,
+  "source_positive_count": 12,
+  "status": "PASS",
+  "target_record_count": 1575
+}

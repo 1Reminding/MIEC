@@ -1,0 +1,432 @@
+{
+  "all_pairs": {
+    "llama": {
+      "C_action_count": 1.6055555555555558,
+      "C_capped_evidence_time": 3.305555555555556,
+      "C_capped_revocation_time": 3.305555555555556,
+      "C_evidence_coverage": 0.7777777777777777,
+      "C_normalized_utility": -0.47716049382716036,
+      "C_path_step_count": 1.6055555555555558,
+      "C_success": 0.8444444444444442,
+      "D_NM_path_step_gap": 0.0,
+      "D_NM_tool_action_gap": 0.0,
+      "D_NM_utility_gap": 0.0,
+      "D_action_count": 1.5666666666666664,
+      "D_capped_evidence_time": 0.0,
+      "D_capped_revocation_time": 0.0,
+      "D_evidence_coverage": 1.0,
+      "D_normalized_utility": -0.5641975308641974,
+      "D_path_step_count": 1.5666666666666664,
+      "D_success": 0.8333333333333334,
+      "all_pair_count": 15,
+      "coverage_gap_D_minus_C": 0.22222222222222224,
+      "evidence_time_improvement_C_minus_D": 3.305555555555556,
+      "first_decision_s_delta": 0.26043575898869425,
+      "fraction_s_delta_ge_0_10": 0.9166666666666666,
+      "mean_source_utility_gain_all": 0.2444444444444444,
+      "median_first_decision_s_delta": 0.2786082506862211,
+      "model": "llama",
+      "normalized_utility_gap_D_minus_C": -0.08703703703703702,
+      "path_step_gap_C_minus_D": 0.038888888888888896,
+      "path_step_reduction_fraction": 0.02961232629868707,
+      "revocation_time_improvement_C_minus_D": 3.305555555555556,
+      "source_positive_count": 12,
+      "source_positive_rate": 0.8,
+      "source_utility_gain": 0.3055555555555555,
+      "terminal_success_gap_D_minus_C": -0.011111111111111108,
+      "tool_action_gap_C_minus_D": 0.038888888888888896,
+      "tool_action_reduction_fraction": 0.02961232629868707
+    },
+    "qwen": {
+      "C_action_count": 1.5333333333333334,
+      "C_capped_evidence_time": 4.266666666666667,
+      "C_capped_revocation_time": 4.266666666666667,
+      "C_evidence_coverage": 0.5333333333333333,
+      "C_normalized_utility": -0.5111111111111111,
+      "C_path_step_count": 1.5333333333333334,
+      "C_success": 0.8533333333333333,
+      "D_NM_path_step_gap": 0.0,
+      "D_NM_tool_action_gap": 0.0,
+      "D_NM_utility_gap": 0.0,
+      "D_action_count": 1.6,
+      "D_capped_evidence_time": 0.0,
+      "D_capped_revocation_time": 0.0,
+      "D_evidence_coverage": 1.0,
+      "D_normalized_utility": -0.2666666666666665,
+      "D_path_step_count": 1.6,
+      "D_success": 0.9,
+      "all_pair_count": 15,
+      "coverage_gap_D_minus_C": 0.4666666666666667,
+      "evidence_time_improvement_C_minus_D": 4.266666666666667,
+      "first_decision_s_delta": 0.6481831681589008,
+      "fraction_s_delta_ge_0_10": 0.8,
+      "mean_source_utility_gain_all": 0.3244444444444444,
+      "median_first_decision_s_delta": 0.9776457125197253,
+      "model": "qwen",
+      "normalized_utility_gap_D_minus_C": 0.24444444444444446,
+      "path_step_gap_C_minus_D": -0.06666666666666665,
+      "path_step_reduction_fraction": -0.04435464455029672,
+      "revocation_time_improvement_C_minus_D": 4.266666666666667,
+      "source_positive_count": 10,
+      "source_positive_rate": 0.6666666666666666,
+      "source_utility_gain": 0.6266666666666667,
+      "terminal_success_gap_D_minus_C": 0.046666666666666655,
+      "tool_action_gap_C_minus_D": -0.06666666666666665,
+      "tool_action_reduction_fraction": -0.04435464455029672
+    }
+  },
+  "bootstrap_95_ci_over_base_scenarios": {
+    "llama": {
+      "coverage_gap_D_minus_C": {
+        "high": 0.4166666666666667,
+        "low": 0.060606060606060615,
+        "resamples": 10000
+      },
+      "evidence_time_improvement_C_minus_D": {
+        "high": 4.05128205128205,
+        "low": 2.642857142857143,
+        "resamples": 10000
+      },
+      "fraction_s_delta_ge_0_10": {
+        "high": 1.0,
+        "low": 0.7272727272727273,
+        "resamples": 10000
+      },
+      "median_first_decision_s_delta": {
+        "high": 0.3726323896017398,
+        "low": 0.1521457505487822,
+        "resamples": 10000
+      },
+      "normalized_utility_gap_D_minus_C": {
+        "high": 0.12839947089947082,
+        "low": -0.33333333333333326,
+        "resamples": 10000
+      },
+      "path_step_reduction_fraction": {
+        "high": 0.08123686128163253,
+        "low": -0.024353709856297222,
+        "resamples": 10000
+      },
+      "source_positive_rate": {
+        "high": 1.0,
+        "low": 0.6,
+        "resamples": 10000
+      },
+      "terminal_success_gap_D_minus_C": {
+        "high": 0.04242424242424245,
+        "low": -0.0619047619047619,
+        "resamples": 10000
+      },
+      "tool_action_reduction_fraction": {
+        "high": 0.08123686128163253,
+        "low": -0.024353709856297222,
+        "resamples": 10000
+      }
+    },
+    "pooled": {
+      "coverage_gap_D_minus_C": {
+        "high": 0.4744047619047613,
+        "low": 0.19047619047619052,
+        "resamples": 10000
+      },
+      "evidence_time_improvement_C_minus_D": {
+        "high": 4.257575757575757,
+        "low": 3.1515151515151514,
+        "resamples": 10000
+      },
+      "fraction_s_delta_ge_0_10": {
+        "high": 1.0,
+        "low": 0.7,
+        "resamples": 10000
+      },
+      "median_first_decision_s_delta": {
+        "high": 0.44730864619177596,
+        "low": 0.16312314185533294,
+        "resamples": 10000
+      },
+      "normalized_utility_gap_D_minus_C": {
+        "high": 0.3495015371102327,
+        "low": -0.21481481481481474,
+        "resamples": 10000
+      },
+      "path_step_reduction_fraction": {
+        "high": 0.06050993226420928,
+        "low": -0.06838091322960174,
+        "resamples": 10000
+      },
+      "source_positive_rate": {
+        "high": 0.8666666666666667,
+        "low": 0.6,
+        "resamples": 10000
+      },
+      "terminal_success_gap_D_minus_C": {
+        "high": 0.06666666666666667,
+        "low": -0.03636363636363636,
+        "resamples": 10000
+      },
+      "tool_action_reduction_fraction": {
+        "high": 0.06050993226420928,
+        "low": -0.06838091322960174,
+        "resamples": 10000
+      }
+    },
+    "qwen": {
+      "coverage_gap_D_minus_C": {
+        "high": 0.6666666666666667,
+        "low": 0.27272727272727276,
+        "resamples": 10000
+      },
+      "evidence_time_improvement_C_minus_D": {
+        "high": 4.944444444444444,
+        "low": 3.5,
+        "resamples": 10000
+      },
+      "fraction_s_delta_ge_0_10": {
+        "high": 1.0,
+        "low": 0.5,
+        "resamples": 10000
+      },
+      "median_first_decision_s_delta": {
+        "high": 0.9931906876313946,
+        "low": 0.13497602830185335,
+        "resamples": 10000
+      },
+      "normalized_utility_gap_D_minus_C": {
+        "high": 0.7936860670193998,
+        "low": -0.23780555555555555,
+        "resamples": 10000
+      },
+      "path_step_reduction_fraction": {
+        "high": 0.07964344684770402,
+        "low": -0.1851379630165862,
+        "resamples": 10000
+      },
+      "source_positive_rate": {
+        "high": 0.8666666666666667,
+        "low": 0.4,
+        "resamples": 10000
+      },
+      "terminal_success_gap_D_minus_C": {
+        "high": 0.13810439560439544,
+        "low": -0.033397435897435886,
+        "resamples": 10000
+      },
+      "tool_action_reduction_fraction": {
+        "high": 0.07964344684770402,
+        "low": -0.1851379630165862,
+        "resamples": 10000
+      }
+    }
+  },
+  "boundaries": {
+    "appworld": false,
+    "csa": false,
+    "generator_expansion": false,
+    "master_claim_update": false,
+    "mistral": false,
+    "new_scenarios": false,
+    "untouched_holdout_claim": false
+  },
+  "by_model_source_positive_core": {
+    "llama": {
+      "C_action_count": 1.6055555555555558,
+      "C_capped_evidence_time": 3.305555555555556,
+      "C_capped_revocation_time": 3.305555555555556,
+      "C_evidence_coverage": 0.7777777777777777,
+      "C_normalized_utility": -0.47716049382716036,
+      "C_path_step_count": 1.6055555555555558,
+      "C_success": 0.8444444444444442,
+      "D_NM_path_step_gap": 0.0,
+      "D_NM_tool_action_gap": 0.0,
+      "D_NM_utility_gap": 0.0,
+      "D_action_count": 1.5666666666666664,
+      "D_capped_evidence_time": 0.0,
+      "D_capped_revocation_time": 0.0,
+      "D_evidence_coverage": 1.0,
+      "D_normalized_utility": -0.5641975308641974,
+      "D_path_step_count": 1.5666666666666664,
+      "D_success": 0.8333333333333334,
+      "all_pair_count": 15,
+      "coverage_gap_D_minus_C": 0.22222222222222224,
+      "evidence_time_improvement_C_minus_D": 3.305555555555556,
+      "first_decision_s_delta": 0.26043575898869425,
+      "fraction_s_delta_ge_0_10": 0.9166666666666666,
+      "mean_source_utility_gain_all": 0.2444444444444444,
+      "median_first_decision_s_delta": 0.2786082506862211,
+      "model": "llama",
+      "normalized_utility_gap_D_minus_C": -0.08703703703703702,
+      "path_step_gap_C_minus_D": 0.038888888888888896,
+      "path_step_reduction_fraction": 0.02961232629868707,
+      "revocation_time_improvement_C_minus_D": 3.305555555555556,
+      "source_positive_count": 12,
+      "source_positive_rate": 0.8,
+      "source_utility_gain": 0.3055555555555555,
+      "terminal_success_gap_D_minus_C": -0.011111111111111108,
+      "tool_action_gap_C_minus_D": 0.038888888888888896,
+      "tool_action_reduction_fraction": 0.02961232629868707
+    },
+    "qwen": {
+      "C_action_count": 1.5333333333333334,
+      "C_capped_evidence_time": 4.266666666666667,
+      "C_capped_revocation_time": 4.266666666666667,
+      "C_evidence_coverage": 0.5333333333333333,
+      "C_normalized_utility": -0.5111111111111111,
+      "C_path_step_count": 1.5333333333333334,
+      "C_success": 0.8533333333333333,
+      "D_NM_path_step_gap": 0.0,
+      "D_NM_tool_action_gap": 0.0,
+      "D_NM_utility_gap": 0.0,
+      "D_action_count": 1.6,
+      "D_capped_evidence_time": 0.0,
+      "D_capped_revocation_time": 0.0,
+      "D_evidence_coverage": 1.0,
+      "D_normalized_utility": -0.2666666666666665,
+      "D_path_step_count": 1.6,
+      "D_success": 0.9,
+      "all_pair_count": 15,
+      "coverage_gap_D_minus_C": 0.4666666666666667,
+      "evidence_time_improvement_C_minus_D": 4.266666666666667,
+      "first_decision_s_delta": 0.6481831681589008,
+      "fraction_s_delta_ge_0_10": 0.8,
+      "mean_source_utility_gain_all": 0.3244444444444444,
+      "median_first_decision_s_delta": 0.9776457125197253,
+      "model": "qwen",
+      "normalized_utility_gap_D_minus_C": 0.24444444444444446,
+      "path_step_gap_C_minus_D": -0.06666666666666665,
+      "path_step_reduction_fraction": -0.04435464455029672,
+      "revocation_time_improvement_C_minus_D": 4.266666666666667,
+      "source_positive_count": 10,
+      "source_positive_rate": 0.6666666666666666,
+      "source_utility_gain": 0.6266666666666667,
+      "terminal_success_gap_D_minus_C": 0.046666666666666655,
+      "tool_action_gap_C_minus_D": -0.06666666666666665,
+      "tool_action_reduction_fraction": -0.04435464455029672
+    }
+  },
+  "counts": {
+    "distinct_base_scenarios": 15,
+    "model_scenario_pairs": 30,
+    "raw_records": 2250,
+    "scenario_summary_rows": 30,
+    "source_positive_pairs": 22
+  },
+  "decision": "GO — REALISTIC ACQUISITION TRANSFER CONFIRMED",
+  "design": "eligible-set confirmatory transfer; not an untouched holdout",
+  "experiment": "E04-A",
+  "gates": {
+    "G1": {
+      "by_model": {
+        "llama": 0.8,
+        "qwen": 0.6666666666666666
+      },
+      "status": "FAIL"
+    },
+    "G2": {
+      "fraction_s_delta_ge_0_10": 0.8636363636363636,
+      "model_medians": {
+        "llama": 0.2786082506862211,
+        "qwen": 0.9776457125197253
+      },
+      "status": "PASS"
+    },
+    "G3": {
+      "by_model": {
+        "llama": {
+          "coverage_gap": 0.22222222222222224,
+          "time_improvement": 3.305555555555556
+        },
+        "qwen": {
+          "coverage_gap": 0.4666666666666667,
+          "time_improvement": 4.266666666666667
+        }
+      },
+      "pooled_coverage_gap": 0.3333333333333334,
+      "pooled_time_improvement": 3.7424242424242427,
+      "status": "PASS"
+    },
+    "G4": {
+      "by_model_efficiency": {
+        "llama": false,
+        "qwen": true
+      },
+      "efficiency_checks": {
+        "normalized_utility": false,
+        "path_step": false,
+        "tool_action": false
+      },
+      "status": "FAIL",
+      "terminal_success_gap": 0.015151515151515148
+    },
+    "G5": {
+      "clearly_smaller_checks": {
+        "path_step": true,
+        "tool_action": true,
+        "utility": true
+      },
+      "matched_upper_bound": {
+        "first_post_revocation_pair_count": 90,
+        "max_first_post_revocation_probability_l1": 0.0,
+        "mean_first_post_revocation_probability_l1": 0.0,
+        "mismatch_count": 0,
+        "mismatches": [],
+        "paired_decision_count": 450
+      },
+      "outcome_gap_checks": {
+        "D_NM_path_step_gap": true,
+        "D_NM_tool_action_gap": true,
+        "D_NM_utility_gap": true
+      },
+      "status": "PASS"
+    }
+  },
+  "independent_unit": "base_scenario",
+  "pooled_pair_level_secondary": {
+    "C_action_count": 1.5727272727272728,
+    "C_capped_evidence_time": 3.7424242424242427,
+    "C_capped_revocation_time": 3.7424242424242427,
+    "C_evidence_coverage": 0.6666666666666666,
+    "C_normalized_utility": -0.49259259259259236,
+    "C_path_step_count": 1.5727272727272728,
+    "C_success": 0.8484848484848485,
+    "D_NM_path_step_gap": 0.0,
+    "D_NM_tool_action_gap": 0.0,
+    "D_NM_utility_gap": 0.0,
+    "D_action_count": 1.5818181818181818,
+    "D_capped_evidence_time": 0.0,
+    "D_capped_revocation_time": 0.0,
+    "D_evidence_coverage": 1.0,
+    "D_normalized_utility": -0.42895622895622887,
+    "D_path_step_count": 1.5818181818181818,
+    "D_success": 0.8636363636363636,
+    "all_pair_count": 30,
+    "coverage_gap_D_minus_C": 0.3333333333333334,
+    "evidence_time_improvement_C_minus_D": 3.7424242424242427,
+    "first_decision_s_delta": 0.4366845813387881,
+    "fraction_s_delta_ge_0_10": 0.8636363636363636,
+    "mean_source_utility_gain_all": 0.2844444444444445,
+    "median_first_decision_s_delta": 0.29843037696004565,
+    "model": "pooled_secondary",
+    "normalized_utility_gap_D_minus_C": 0.06363636363636367,
+    "path_step_gap_C_minus_D": -0.009090909090909078,
+    "path_step_reduction_fraction": -0.004009024087214651,
+    "revocation_time_improvement_C_minus_D": 3.7424242424242427,
+    "source_positive_count": 22,
+    "source_positive_rate": 0.7333333333333333,
+    "source_utility_gain": 0.45151515151515154,
+    "terminal_success_gap_D_minus_C": 0.015151515151515148,
+    "tool_action_gap_C_minus_D": -0.009090909090909078,
+    "tool_action_reduction_fraction": -0.004009024087214651
+  },
+  "schema_version": 1,
+  "status": "COMPLETE",
+  "strong_decision_model_checks": {
+    "acquisition_impairment": {
+      "llama": true,
+      "qwen": true
+    },
+    "silent_efficiency_cost": {
+      "llama": false,
+      "qwen": true
+    }
+  }
+}

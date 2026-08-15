@@ -1,0 +1,17 @@
+{
+  "experiment": "E00-final",
+  "schema_version": 1,
+  "inputs": {
+    "e00a_report": "results/e00/aggregate/e00a_sanity_report.json",
+    "e00a_manifest": "results/e00/aggregate/e00a_run_manifest.json",
+    "e00b_report": "results/e00/aggregate/e00b_full_report.json",
+    "e00b_manifest": "results/e00/aggregate/e00b_full_manifest.json",
+    "e00c_report": "results/e00/aggregate/e00c_full_report.json",
+    "e00c_manifest": "results/e00/aggregate/e00c_full_manifest.json",
+    "e00c_summary": "results/e00/aggregate/e00c_full_summary.csv"
+  },
+  "outputs": {
+    "decision_file": "results/e00/aggregate/e00_final_decision.json",
+    "manifest_file": "results/e00/aggregate/e00_final_manifest.json"
+  }
+}

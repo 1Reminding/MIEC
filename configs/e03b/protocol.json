@@ -1,0 +1,74 @@
+{
+  "experiment": "E03-B",
+  "schema_version": 1,
+  "protocol_seed": 20260813,
+  "inputs": {
+    "e03a_core_streams": "data/e03a/toolmaze_core_streams.jsonl",
+    "toolmaze_root": "/mnt/liyang/xingqinghua/ToolMaze",
+    "expected_core_streams": 86,
+    "expected_distinct_tasks": 24
+  },
+  "selection": {
+    "count": 24,
+    "rule": "per base_task_id, minimum (sha256(stream_id), stream_id)",
+    "allow_replacement": false
+  },
+  "models": {
+    "memory_writer": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+    "qwen": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+    "llama": "/mnt/liyang/LLMs/Meta-Llama-3.1-8B-Instruct"
+  },
+  "runtime": {
+    "dtype": "bfloat16",
+    "attention_implementation": "sdpa",
+    "labels": ["A", "B", "C", "D"],
+    "seeds": [0, 1, 2],
+    "source_episodes": 5,
+    "target_episodes": 5,
+    "target_conditions": ["C", "D", "NM"],
+    "candidate_mapping": "hash-derived deterministic permutation per model-stream-seed",
+    "sampling": "hash-derived common random numbers",
+    "nonroute_action_semantics": "execute real ready action, then complete fallback; one extra tool call",
+    "step_cost": 0.02,
+    "censored_time": 6
+  },
+  "memory": {
+    "runs_per_stream": 1,
+    "max_new_tokens": 160,
+    "allow_regeneration": false,
+    "forbidden_absolute_terms": ["never", "always", "permanently unavailable"],
+    "invalid_reasons": [
+      "hallucinated nonexistent tool/action",
+      "contradicts source evidence",
+      "malformed",
+      "target leakage"
+    ]
+  },
+  "statistics": {
+    "independent_unit": "base_task_stream",
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 20260813,
+    "confidence_level": 0.95
+  },
+  "gates": {
+    "g1_min_source_positive_rate": 0.70,
+    "g2_min_s_delta_rate": 0.60,
+    "g2_s_delta_threshold": 0.10,
+    "g2_model_median_strictly_positive": true,
+    "g3_min_pooled_coverage_gap": 0.15,
+    "g3_min_pooled_time_improvement": 0.5,
+    "g3_model_coverage_direction_min": 0.0,
+    "g3_clear_model_coverage_gap": 0.15,
+    "g3_clear_model_time_improvement": 0.5,
+    "g4_min_normalized_utility_gain": 0.10,
+    "g4_min_tool_call_reduction_fraction": 0.10,
+    "g4_min_path_reduction_fraction": 0.10,
+    "g5_max_probability_l1_gap": 1e-6,
+    "g5_max_relative_upper_bound_gap": 0.25
+  },
+  "outputs": {
+    "selection": "data/e03b/e03b_selected_streams.jsonl",
+    "memories": "data/e03b/e03b_memories.jsonl",
+    "selection_manifest": "results/e03b/aggregate/e03b_selection_manifest.json"
+  }
+}

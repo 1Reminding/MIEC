@@ -1,0 +1,15 @@
+{
+  "experiment": "E03-B",
+  "protocol": "configs/e03b/protocol.json",
+  "model_key": "llama",
+  "model_id": "/mnt/liyang/LLMs/Meta-Llama-3.1-8B-Instruct",
+  "device": "cuda:1",
+  "stream_limit": 24,
+  "seeds": [0, 1, 2],
+  "target_episodes": 5,
+  "outputs": {
+    "raw": "results/e03b/raw/e03b_llama_records.jsonl",
+    "report": "results/e03b/aggregate/e03b_llama_report.json",
+    "manifest": "results/e03b/aggregate/e03b_llama_manifest.json"
+  }
+}

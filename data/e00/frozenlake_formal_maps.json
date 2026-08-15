@@ -1,0 +1,531 @@
+{
+  "schema_version": 1,
+  "maps": [
+    {
+      "map_id": "fl_formal_01",
+      "width": 5,
+      "height": 3,
+      "start": [
+        0,
+        1
+      ],
+      "goal": [
+        4,
+        1
+      ],
+      "route_a": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "route_b": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "critical_edge_a_index": 1,
+      "critical_edge_b_index": 3,
+      "route_a_name": "Central direct corridor",
+      "route_b_name": "Lower perimeter detour"
+    },
+    {
+      "map_id": "fl_formal_02",
+      "width": 3,
+      "height": 5,
+      "start": [
+        1,
+        0
+      ],
+      "goal": [
+        1,
+        4
+      ],
+      "route_a": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "route_b": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "critical_edge_a_index": 2,
+      "critical_edge_b_index": 2,
+      "route_a_name": "Vertical direct corridor",
+      "route_b_name": "Western perimeter detour"
+    },
+    {
+      "map_id": "fl_formal_03",
+      "width": 6,
+      "height": 4,
+      "start": [
+        0,
+        1
+      ],
+      "goal": [
+        5,
+        1
+      ],
+      "route_a": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "route_b": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "critical_edge_a_index": 2,
+      "critical_edge_b_index": 5,
+      "route_a_name": "Midline express corridor",
+      "route_b_name": "Southern basin detour"
+    },
+    {
+      "map_id": "fl_formal_04",
+      "width": 4,
+      "height": 6,
+      "start": [
+        2,
+        0
+      ],
+      "goal": [
+        2,
+        5
+      ],
+      "route_a": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "route_b": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "critical_edge_a_index": 2,
+      "critical_edge_b_index": 5,
+      "route_a_name": "Central descent",
+      "route_b_name": "Western wall detour"
+    },
+    {
+      "map_id": "fl_formal_05",
+      "width": 6,
+      "height": 5,
+      "start": [
+        0,
+        0
+      ],
+      "goal": [
+        5,
+        4
+      ],
+      "route_a": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "route_b": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "critical_edge_a_index": 4,
+      "critical_edge_b_index": 7,
+      "route_a_name": "North-and-east direct path",
+      "route_b_name": "Southern switchback detour"
+    },
+    {
+      "map_id": "fl_formal_06",
+      "width": 6,
+      "height": 5,
+      "start": [
+        5,
+        0
+      ],
+      "goal": [
+        0,
+        4
+      ],
+      "route_a": [
+        [
+          5,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "route_b": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "critical_edge_a_index": 4,
+      "critical_edge_b_index": 7,
+      "route_a_name": "North-and-west direct path",
+      "route_b_name": "Southern return detour"
+    }
+  ]
+}

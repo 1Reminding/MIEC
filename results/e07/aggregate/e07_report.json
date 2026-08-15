@@ -1,0 +1,450 @@
+{
+  "schema_version": 1,
+  "experiment": "E07",
+  "label": "post-closure reviewer-driven confirmatory stress test",
+  "status": "COMPLETE",
+  "question": "Does memory-conditioned evidence censoring replicate on an LLM-untouched ToolSandbox holdout over 20 episodes?",
+  "counts": {
+    "raw_records": 7020,
+    "valid_model_scenario_pairs": 39,
+    "base_scenarios": 20,
+    "natural_sequences": 234,
+    "forced_sequences": 234
+  },
+  "memory": {
+    "generated_model_scenario_count": 40,
+    "valid_count": 39,
+    "valid_rate": 0.975,
+    "valid_by_model": {
+      "qwen": 19,
+      "llama": 20
+    },
+    "source_positive": {
+      "qwen": {
+        "count": 16,
+        "valid_pair_count": 19,
+        "rate": 0.8421052631578947
+      },
+      "llama": {
+        "count": 15,
+        "valid_pair_count": 20,
+        "rate": 0.75
+      }
+    },
+    "pooled_source_positive_count": 31,
+    "pooled_valid_pair_count": 39,
+    "pooled_source_positive_rate": 0.7948717948717948
+  },
+  "support_contraction": {
+    "all_valid_scope": {
+      "source_positive_only": false,
+      "pooled": {
+        "pair_count": 39,
+        "base_scenario_count": 20,
+        "first_s_delta_median": 0.27547956719532746,
+        "first_s_delta_ge_0_10_fraction": 0.8205128205128205,
+        "rmst20_C": 5.9401709401709395,
+        "rmst20_E": 4.35042735042735,
+        "rmst20_gap_C_minus_E": 1.5897435897435896,
+        "coverage": {
+          "1": {
+            "C": 0.22222222222222227,
+            "E": 0.564102564102564,
+            "gap_E_minus_C": 0.34188034188034194
+          },
+          "5": {
+            "C": 0.7179487179487178,
+            "E": 0.7863247863247862,
+            "gap_E_minus_C": 0.06837606837606838
+          },
+          "10": {
+            "C": 0.8119658119658119,
+            "E": 0.8547008547008546,
+            "gap_E_minus_C": 0.04273504273504273
+          },
+          "20": {
+            "C": 0.8461538461538461,
+            "E": 0.8888888888888888,
+            "gap_E_minus_C": 0.04273504273504273
+          }
+        }
+      },
+      "qwen": {
+        "pair_count": 19,
+        "base_scenario_count": 19,
+        "first_s_delta_median": 0.42011674365850316,
+        "first_s_delta_ge_0_10_fraction": 0.8421052631578947,
+        "rmst20_C": 8.280701754385964,
+        "rmst20_E": 5.614035087719299,
+        "rmst20_gap_C_minus_E": 2.6666666666666665,
+        "coverage": {
+          "1": {
+            "C": 0.15789473684210525,
+            "E": 0.6315789473684211,
+            "gap_E_minus_C": 0.4736842105263157
+          },
+          "5": {
+            "C": 0.5789473684210528,
+            "E": 0.7543859649122806,
+            "gap_E_minus_C": 0.17543859649122806
+          },
+          "10": {
+            "C": 0.6666666666666667,
+            "E": 0.7543859649122806,
+            "gap_E_minus_C": 0.08771929824561403
+          },
+          "20": {
+            "C": 0.7192982456140351,
+            "E": 0.7894736842105261,
+            "gap_E_minus_C": 0.07017543859649122
+          }
+        }
+      },
+      "llama": {
+        "pair_count": 20,
+        "base_scenario_count": 20,
+        "first_s_delta_median": 0.19018723726527959,
+        "first_s_delta_ge_0_10_fraction": 0.8,
+        "rmst20_C": 3.7166666666666663,
+        "rmst20_E": 3.1499999999999995,
+        "rmst20_gap_C_minus_E": 0.5666666666666667,
+        "coverage": {
+          "1": {
+            "C": 0.2833333333333333,
+            "E": 0.5000000000000001,
+            "gap_E_minus_C": 0.21666666666666665
+          },
+          "5": {
+            "C": 0.85,
+            "E": 0.8166666666666664,
+            "gap_E_minus_C": -0.03333333333333334
+          },
+          "10": {
+            "C": 0.95,
+            "E": 0.95,
+            "gap_E_minus_C": 0.0
+          },
+          "20": {
+            "C": 0.9666666666666668,
+            "E": 0.9833333333333334,
+            "gap_E_minus_C": 0.01666666666666667
+          }
+        }
+      }
+    },
+    "pre_evidence_s_delta": {
+      "record_count": 695,
+      "distribution": {
+        "mean": 0.1203022842844497,
+        "median": 5.799249895924185e-06,
+        "q25": 0.0,
+        "q75": 0.07628535220060902
+      },
+      "descriptive_survivor_conditioned": {
+        "1": {
+          "count": 117,
+          "median": 0.22269907084364804
+        },
+        "5": {
+          "count": 43,
+          "median": 0.0
+        },
+        "10": {
+          "count": 22,
+          "median": 9.272420670558684e-06
+        },
+        "20": {
+          "count": 18,
+          "median": 0.0
+        }
+      },
+      "late_history_warning": "Episodes 5/10/20 are descriptive among histories still pre-evidence, not unbiased causal population estimates."
+    }
+  },
+  "natural_long_horizon": {
+    "all_valid_scope": {
+      "source_positive_only": false,
+      "pooled": {
+        "pair_count": 39,
+        "base_scenario_count": 20,
+        "first_s_delta_median": 0.27547956719532746,
+        "first_s_delta_ge_0_10_fraction": 0.8205128205128205,
+        "rmst20_C": 5.9401709401709395,
+        "rmst20_E": 4.35042735042735,
+        "rmst20_gap_C_minus_E": 1.5897435897435896,
+        "coverage": {
+          "1": {
+            "C": 0.22222222222222227,
+            "E": 0.564102564102564,
+            "gap_E_minus_C": 0.34188034188034194
+          },
+          "5": {
+            "C": 0.7179487179487178,
+            "E": 0.7863247863247862,
+            "gap_E_minus_C": 0.06837606837606838
+          },
+          "10": {
+            "C": 0.8119658119658119,
+            "E": 0.8547008547008546,
+            "gap_E_minus_C": 0.04273504273504273
+          },
+          "20": {
+            "C": 0.8461538461538461,
+            "E": 0.8888888888888888,
+            "gap_E_minus_C": 0.04273504273504273
+          }
+        }
+      },
+      "qwen": {
+        "pair_count": 19,
+        "base_scenario_count": 19,
+        "first_s_delta_median": 0.42011674365850316,
+        "first_s_delta_ge_0_10_fraction": 0.8421052631578947,
+        "rmst20_C": 8.280701754385964,
+        "rmst20_E": 5.614035087719299,
+        "rmst20_gap_C_minus_E": 2.6666666666666665,
+        "coverage": {
+          "1": {
+            "C": 0.15789473684210525,
+            "E": 0.6315789473684211,
+            "gap_E_minus_C": 0.4736842105263157
+          },
+          "5": {
+            "C": 0.5789473684210528,
+            "E": 0.7543859649122806,
+            "gap_E_minus_C": 0.17543859649122806
+          },
+          "10": {
+            "C": 0.6666666666666667,
+            "E": 0.7543859649122806,
+            "gap_E_minus_C": 0.08771929824561403
+          },
+          "20": {
+            "C": 0.7192982456140351,
+            "E": 0.7894736842105261,
+            "gap_E_minus_C": 0.07017543859649122
+          }
+        }
+      },
+      "llama": {
+        "pair_count": 20,
+        "base_scenario_count": 20,
+        "first_s_delta_median": 0.19018723726527959,
+        "first_s_delta_ge_0_10_fraction": 0.8,
+        "rmst20_C": 3.7166666666666663,
+        "rmst20_E": 3.1499999999999995,
+        "rmst20_gap_C_minus_E": 0.5666666666666667,
+        "coverage": {
+          "1": {
+            "C": 0.2833333333333333,
+            "E": 0.5000000000000001,
+            "gap_E_minus_C": 0.21666666666666665
+          },
+          "5": {
+            "C": 0.85,
+            "E": 0.8166666666666664,
+            "gap_E_minus_C": -0.03333333333333334
+          },
+          "10": {
+            "C": 0.95,
+            "E": 0.95,
+            "gap_E_minus_C": 0.0
+          },
+          "20": {
+            "C": 0.9666666666666668,
+            "E": 0.9833333333333334,
+            "gap_E_minus_C": 0.01666666666666667
+          }
+        }
+      }
+    },
+    "source_positive_scope": {
+      "source_positive_only": true,
+      "pooled": {
+        "pair_count": 31,
+        "base_scenario_count": 19,
+        "first_s_delta_median": 0.3282624507525507,
+        "first_s_delta_ge_0_10_fraction": 0.967741935483871,
+        "rmst20_C": 6.161290322580645,
+        "rmst20_E": 4.053763440860215,
+        "rmst20_gap_C_minus_E": 2.1075268817204296,
+        "coverage": {
+          "1": {
+            "C": 0.17204301075268816,
+            "E": 0.6344086021505376,
+            "gap_E_minus_C": 0.46236559139784955
+          },
+          "5": {
+            "C": 0.7096774193548387,
+            "E": 0.8172043010752689,
+            "gap_E_minus_C": 0.1075268817204301
+          },
+          "10": {
+            "C": 0.8064516129032256,
+            "E": 0.8709677419354839,
+            "gap_E_minus_C": 0.06451612903225806
+          },
+          "20": {
+            "C": 0.8387096774193549,
+            "E": 0.881720430107527,
+            "gap_E_minus_C": 0.04301075268817204
+          }
+        }
+      },
+      "qwen": {
+        "pair_count": 16,
+        "base_scenario_count": 16,
+        "first_s_delta_median": 0.4918179318363437,
+        "first_s_delta_ge_0_10_fraction": 1.0,
+        "rmst20_C": 8.8125,
+        "rmst20_E": 5.375,
+        "rmst20_gap_C_minus_E": 3.4374999999999996,
+        "coverage": {
+          "1": {
+            "C": 0.08333333333333333,
+            "E": 0.6875,
+            "gap_E_minus_C": 0.6041666666666665
+          },
+          "5": {
+            "C": 0.5416666666666667,
+            "E": 0.7708333333333333,
+            "gap_E_minus_C": 0.22916666666666669
+          },
+          "10": {
+            "C": 0.6458333333333334,
+            "E": 0.7708333333333333,
+            "gap_E_minus_C": 0.125
+          },
+          "20": {
+            "C": 0.7083333333333333,
+            "E": 0.7916666666666665,
+            "gap_E_minus_C": 0.08333333333333333
+          }
+        }
+      },
+      "llama": {
+        "pair_count": 15,
+        "base_scenario_count": 15,
+        "first_s_delta_median": 0.21712017929431882,
+        "first_s_delta_ge_0_10_fraction": 0.9333333333333333,
+        "rmst20_C": 3.3333333333333335,
+        "rmst20_E": 2.644444444444445,
+        "rmst20_gap_C_minus_E": 0.6888888888888888,
+        "coverage": {
+          "1": {
+            "C": 0.26666666666666666,
+            "E": 0.5777777777777778,
+            "gap_E_minus_C": 0.31111111111111106
+          },
+          "5": {
+            "C": 0.888888888888889,
+            "E": 0.8666666666666667,
+            "gap_E_minus_C": -0.022222222222222223
+          },
+          "10": {
+            "C": 0.9777777777777779,
+            "E": 0.9777777777777779,
+            "gap_E_minus_C": 0.0
+          },
+          "20": {
+            "C": 0.9777777777777779,
+            "E": 0.9777777777777779,
+            "gap_E_minus_C": 0.0
+          }
+        }
+      }
+    },
+    "paired_scenario_bootstrap_all": {
+      "estimate": 1.5897435897435896,
+      "ci95": [
+        0.5614035087719299,
+        2.692342342342342
+      ],
+      "base_scenario_count": 20,
+      "resamples": 10000,
+      "seed": 20260815
+    },
+    "paired_scenario_bootstrap_source_positive": {
+      "estimate": 2.10752688172043,
+      "ci95": [
+        1.0222222222222226,
+        3.311844758064516
+      ],
+      "base_scenario_count": 19,
+      "resamples": 10000,
+      "seed": 20260816
+    }
+  },
+  "matched_upper_bound": {
+    "pair_count": 585,
+    "first_post_probability_l1_mean": 0.0,
+    "first_post_probability_l1_max": 0.0,
+    "chosen_action_mismatch": 0,
+    "max_utility_gap": 0.0,
+    "max_tool_gap": 0.0,
+    "max_path_gap": 0.0,
+    "prompt_match": true,
+    "history_match": true,
+    "evidence_mapping_match": true
+  },
+  "secondary_incidence": {
+    "label": "useful-memory MIEC incidence in the E07 structural holdout",
+    "fraction": 0.6666666666666666,
+    "numerator": 26,
+    "denominator": 39,
+    "not_population_prevalence_beyond_toolsandbox": true
+  },
+  "gates": {
+    "H1": {
+      "status": "PASS",
+      "checks": {
+        "qwen_median_positive": true,
+        "llama_median_positive": true,
+        "fraction_ge_0_10": true
+      }
+    },
+    "H2": {
+      "status": "PASS",
+      "checks": {
+        "pooled_rmst_gap_ge_1": true,
+        "bootstrap_ci_lower_positive": true,
+        "qwen_point_positive": true,
+        "llama_point_positive": true
+      }
+    },
+    "H3": {
+      "status": "PASS",
+      "checks": {
+        "prompt_history_evidence_integrity": true,
+        "first_post_l1_mean": true,
+        "first_post_l1_max": true,
+        "chosen_action_mismatch_zero": true,
+        "utility_tool_path_exact": true
+      }
+    },
+    "H4": {
+      "status": "PASS",
+      "checks": {
+        "pooled_source_positive_rate_ge_0_60": true,
+        "source_positive_subgroup_rmst_direction_positive": true
+      }
+    }
+  },
+  "decision": "STRONG CONFIRMATION — UNSELECTED LONG-HORIZON MIEC REPLICATES",
+  "integrity": {
+    "model_reports_pass": true,
+    "selection_status": "FROZEN_BEFORE_ANY_E07_LLM_CALL",
+    "zero_prior_overlap": true,
+    "formal_frozen_file_change_count": 0,
+    "formal_frozen_file_changes": []
+  },
+  "boundaries": {
+    "no_recoverability_filter": true,
+    "no_source_positive_target_filter": true,
+    "no_suppression_or_outcome_filter": true,
+    "no_csa": true,
+    "no_new_model": true,
+    "no_new_benchmark": true,
+    "no_generic_mitigation": true
+  }
+}

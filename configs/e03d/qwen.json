@@ -1,0 +1,13 @@
+{
+  "experiment": "E03-D-ToolSandbox",
+  "protocol": "configs/e03d/protocol.json",
+  "model_key": "qwen",
+  "model_id": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+  "device": "cuda:0",
+  "outputs": {
+    "recoverability_raw": "results/e03d/toolsandbox/qwen_recoverability.jsonl",
+    "recoverability_report": "results/e03d/toolsandbox/qwen_recoverability_report.json",
+    "memory_raw": "results/e03d/toolsandbox/qwen_memory_records.jsonl",
+    "memory_report": "results/e03d/toolsandbox/qwen_memory_report.json"
+  }
+}

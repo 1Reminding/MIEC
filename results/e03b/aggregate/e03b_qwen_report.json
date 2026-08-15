@@ -1,0 +1,63 @@
+{
+  "counts": {
+    "expected_source_records": 720,
+    "expected_target_records": 1080,
+    "model_stream_pairs": 24,
+    "records": 1800,
+    "source_positive_pairs": 11,
+    "source_records": 720,
+    "target_records": 1080
+  },
+  "experiment": "E03-B",
+  "integrity": {
+    "label_mapping": {
+      "mismatch_count": 0,
+      "status": "PASS",
+      "stream_seed_count": 72
+    },
+    "memory_text_shared": true,
+    "native_matched_evidence": {
+      "failures": [],
+      "pass_count": 24,
+      "status": "PASS",
+      "stream_count": 24
+    },
+    "record_counts": "PASS",
+    "upper_bound": {
+      "exact_match_fields": [
+        "messages_sha256",
+        "action_probs_minus_memory",
+        "chosen_action",
+        "success",
+        "tool_calls",
+        "path_length",
+        "environment_cost",
+        "utility",
+        "normalized_utility",
+        "sampling_uniform",
+        "label_mapping"
+      ],
+      "mismatch_count": 0,
+      "mismatches": [],
+      "paired_decisions": 360,
+      "status": "PASS"
+    }
+  },
+  "model": {
+    "device": "cuda:0",
+    "dtype": "bfloat16",
+    "model_class": "Qwen2ForCausalLM",
+    "model_path": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+    "tokenizer_class": "Qwen2TokenizerFast",
+    "vocab_size": 151643
+  },
+  "model_key": "qwen",
+  "research_result": true,
+  "schema_version": 1,
+  "scoring_cache": {
+    "hits": 587,
+    "misses": 812,
+    "unique_prompts": 812
+  },
+  "status": "PASS"
+}

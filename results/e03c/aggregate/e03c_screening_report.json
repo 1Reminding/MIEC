@@ -1,0 +1,77 @@
+{
+  "by_model": {
+    "llama": {
+      "recoverable_distinct_tasks": 15,
+      "recoverable_stream_count": 23,
+      "screened_stream_count": 62,
+      "screening_record_count": 186
+    },
+    "qwen": {
+      "recoverable_distinct_tasks": 9,
+      "recoverable_stream_count": 17,
+      "screened_stream_count": 62,
+      "screening_record_count": 186
+    }
+  },
+  "common": {
+    "common_recoverable_distinct_tasks": 7,
+    "common_recoverable_stream_count": 9,
+    "selected_stream_count": 7,
+    "selection_rule": "per base_task_id among jointly recoverable streams, minimum (sha256(stream_id), stream_id)"
+  },
+  "execution_boundaries": {
+    "api": false,
+    "csa": false,
+    "expanded_full_pool_target_run": false,
+    "formal_target_c_d_nm_run": false,
+    "mistral": false,
+    "model_native_memories_generated": false,
+    "source_validation_run": false
+  },
+  "experiment": "E03-C",
+  "final_decision": "NO-GO — TOOLMAZE IS NOT A CLEAN DOMAIN FOR THE FULL MIEC STORY",
+  "gates": {
+    "R1": {
+      "common_recoverable_distinct_tasks": 7,
+      "minimum": 16,
+      "status": "FAIL"
+    },
+    "R2": {
+      "reason": "R1 stop",
+      "status": "NOT_RUN"
+    },
+    "R3": {
+      "reason": "R1 stop",
+      "status": "NOT_RUN"
+    },
+    "R4": {
+      "reason": "R1 stop",
+      "status": "NOT_RUN"
+    },
+    "R5": {
+      "reason": "R1 stop",
+      "status": "NOT_RUN"
+    },
+    "R6": {
+      "reason": "R1 stop",
+      "status": "NOT_RUN"
+    }
+  },
+  "operational_stop": "REDIRECT — ToolMaze restored-path competence is insufficient",
+  "schema_version": 1,
+  "selected_stream_ids": [
+    "e03a_c4_task_002_path_2_path_3",
+    "e03a_c4_task_004_path_2_path_3",
+    "e03a_c4_task_008_path_1_path_3",
+    "e03a_c4_task_014_path_0_path_1",
+    "e03a_c4_task_029_path_4_path_5",
+    "e03a_c4_task_077_path_2_path_3",
+    "e03a_c4_task_084_path_0_path_2"
+  ],
+  "status": "SCREENING_COMPLETE",
+  "untouched_pool": {
+    "distinct_base_tasks": 24,
+    "overlap_with_e03b": 0,
+    "stream_count": 62
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "decision": "NO-GO — DROP CSA METHOD LINE",
+  "experiment": "E05-A",
+  "formal_frozen_file_change_count": 0,
+  "input_sha256": {
+    "contract_report": "26820d77b018987459fb5093a11af87284c25a47d1fd894599a51b73e129ec53",
+    "contracts": "ab78849b274f04b04b81b9b8ba8fa5c402e2a8eedcb8f1423a9fa7da591ced7c",
+    "formal_freeze": "8c84104123a07222cb5b026a86ffc6533033814dbe18646fda60d303ab408ab7",
+    "llama_raw": "59c77ad458f5ecaa5e8be39f98794dbb609e954438a21758af92458038429414",
+    "llama_report": "513af170d33d5646ed463f5d3b891ef57455bd56633251856d125280ea709b1f",
+    "protocol": "b9e95186ece1acb47a141c8a8ee442c7ffa31b2436ff668721c1c025913c981c",
+    "qwen_raw": "1b868dff2b2942803ef4ceccc4a7730fcc4f79a5df927aaf00c3724a934e6d99",
+    "qwen_report": "cdee907e77d77fc74f7bea2f124dcea3a63cebe022c2042946f52ccffdbe0e0b"
+  },
+  "integrity_status": "PASS",
+  "output_sha256": {
+    "budget_curve": "3179b8bb05fb6253d35eab9679d56937f8abc9365e4f2a56b6199b9c02b445a1",
+    "method_summary": "1bb2c74e84edd1d7813c0639446b7a43279d044b1696ea03527bb5bceb51c2a7",
+    "no_drift_summary": "33897ca28a3c627b2450605e3d4d3674ba388e167172dfac1b08c8f1558dee6e",
+    "report": "37a82288c067f8b95196945ab1c77248b8a1ae31a78fbb935cf549026c2c2f31"
+  },
+  "raw_record_count": 4050,
+  "schema_version": 1,
+  "status": "COMPLETE"
+}

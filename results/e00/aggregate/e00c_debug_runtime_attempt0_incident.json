@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "experiment": "E00-C-debug",
+  "attempt": "runtime_attempt0",
+  "status": "RUNTIME_FAIL",
+  "command": "CUDA_VISIBLE_DEVICES=0 conda run --no-capture-output -n spec python agentmemory/scripts/run_e00_frozenlake.py --config agentmemory/configs/e00/frozenlake_debug.json",
+  "failure_stage": "post-inference aggregation",
+  "error_type": "KeyError",
+  "error_message": "target episode records omitted the required audit_cost field",
+  "persisted_raw_records": 0,
+  "generated_before_failure": {
+    "source_records": 1,
+    "target_episode_records": 125,
+    "target_sequence_cells": 25
+  },
+  "observed_debug_behavior": {
+    "memory_schema_valid": true,
+    "absolute_rule": false,
+    "recommended_action": "A1",
+    "source_utility": 0.00031416536340000967,
+    "procedural_off_support_endogenous_first_counterevidence_episode": 1,
+    "procedural_on_support_first_counterevidence_episode": 2,
+    "glove_on_support_triggered": true
+  },
+  "corrective_scope": [
+    "add audit_cost to every target episode record",
+    "preflight output paths before model loading",
+    "persist raw JSONL before aggregation"
+  ],
+  "scientific_use": "None. This attempt is implementation-failure evidence and does not enter E00-C metrics."
+}

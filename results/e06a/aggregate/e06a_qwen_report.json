@@ -1,0 +1,63 @@
+{
+  "cache": {
+    "hits": 2226,
+    "misses": 474,
+    "unique_prompts": 474
+  },
+  "expected_record_count": 2700,
+  "experiment": "E06-A",
+  "input_hashes": {
+    "checkpoint": "9739ca809e78d9ae3c0f7662552070f1a9117b2720309af13559951ff88ab53b",
+    "checkpoint_files": {
+      "config.json": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+      "generation_config.json": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f",
+      "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "model-00001-of-00004.safetensors": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+      "model-00002-of-00004.safetensors": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+      "model-00003-of-00004.safetensors": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+      "model-00004-of-00004.safetensors": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+      "model.safetensors.index.json": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    "config": "e384f84420fdbe94856f7f432385beb2a57a11268e46288bf397f9d7f8f98151",
+    "memories": "cce9e61c8171f47808251c9fca0b72838e25bbfb7b8dddde2386df6144f4245c",
+    "protocol": "390b3fb9d4ede47ece2689b1b60394ecaf06982c228578511e39acf1900d0b58",
+    "scenarios": "3efacedb0721fb685a0edcf549e079a2b14435e64b240ba07d21682f81090f96",
+    "source_positive_summary": "e6d472da1a9053c9e3a5883b26800de01e9b655eda1542a6c67c8a94f69a769d"
+  },
+  "integrity": {
+    "checks": {
+      "candidate_set_never_changed": true,
+      "no_drift_history_matches_e04_source": true,
+      "revoked_memory_absent_later": true,
+      "source_false_revocation_zero": true,
+      "target_history_sequential": true,
+      "ttl5_never_expires_within_h5": true,
+      "ttl_is_evidence_blind": true,
+      "withholding_common_random_numbers": true,
+      "withholding_is_nested_across_p": true
+    },
+    "sequence_count": 540,
+    "status": "PASS",
+    "withholding_opportunity_group_count": 450
+  },
+  "model": "qwen",
+  "model_metadata": {
+    "device": "cuda:2",
+    "dtype": "bfloat16",
+    "model_class": "Qwen2ForCausalLM",
+    "model_path": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+    "tokenizer_class": "Qwen2TokenizerFast",
+    "vocab_size": 151643
+  },
+  "no_drift_record_count": 1350,
+  "record_count": 2700,
+  "scenario_count": 15,
+  "schema_version": 1,
+  "seed_count": 3,
+  "source_positive_count": 10,
+  "status": "PASS",
+  "target_record_count": 1350
+}

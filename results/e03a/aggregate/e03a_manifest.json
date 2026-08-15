@@ -1,0 +1,97 @@
+{
+  "candidate_count": 1000,
+  "command": [
+    "/root/miniconda3/envs/spec/bin/python",
+    "agentmemory/scripts/run_e03a_toolmaze.py"
+  ],
+  "config_path": "/mnt/liyang/xingqinghua/agentmemory/configs/e03a/toolmaze_stream.json",
+  "config_sha256": "fe59dd6201480024bf4586cf6aa6bd14b3dd600fc30860474f068703319991b2",
+  "core_stream_count": 86,
+  "created_at_utc": "2026-08-13T09:17:36.395891+00:00",
+  "data_sha256": "2c97a7842779897dfb14021a208394e41d703bf9a44ff746431032c3bbbaeee8",
+  "deterministic_regeneration": true,
+  "experiment": "E03-A",
+  "formal_llm_run": false,
+  "implementation_sha256": "b2ee97cac3c495a845ed14a84ee6e43f45a4de0a7291b797683b35403e8ce3e3",
+  "outputs": {
+    "candidates": {
+      "bytes": 6259928,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/data/e03a/toolmaze_stream_candidates.jsonl",
+      "sha256": "dee1fb2769bbbd7a7a1ad4968e0360380895a741be4a84e37473da5ae0605e30"
+    },
+    "core_streams": {
+      "bytes": 2298926,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/data/e03a/toolmaze_core_streams.jsonl",
+      "sha256": "9827e84ff06d85fdaf472fbba979467b5b5d602c24fc50262ad0bc211a77e03a"
+    },
+    "rejections": {
+      "bytes": 1286981,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/data/e03a/toolmaze_rejections.jsonl",
+      "sha256": "47debd30bccbd2f3fb1fa63784a43ce903cb458afdd54a49cff65fad4511ae28"
+    },
+    "report": {
+      "bytes": 4913,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e03a/aggregate/e03a_report.json",
+      "sha256": "786bef9648cd6c1640f7eb6465653fd65ebf35b888a8298b55cd15fe11d949a0"
+    },
+    "reserve_streams": {
+      "bytes": 2674021,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/data/e03a/toolmaze_reserve_streams.jsonl",
+      "sha256": "e5591b2f8b3aaf28e2e9fd23c56772361def73cd177cc98d591fd6bc659dd388"
+    },
+    "summary": {
+      "bytes": 164,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e03a/aggregate/e03a_stream_summary.csv",
+      "sha256": "2b38fbd31dd3c7d05e14e6cc2fd3e8acd9daf2c791561c6a57869095c54beeab"
+    }
+  },
+  "python": {
+    "platform": "Linux-5.10.134-19.103.al8.x86_64-x86_64-with-glibc2.39",
+    "version": "3.11.15 (main, Mar 11 2026, 17:20:07) [GCC 14.3.0]"
+  },
+  "raw_record_count": 1000,
+  "rejection_count": 790,
+  "reserve_count": 124,
+  "schema_version": 1,
+  "source_file_sha256": {
+    "agents/candidate_scorer.py": "dbfc75dd6fd5dab27045390d855682d2d39dc3be95c08783d24654b5ad31e723",
+    "envs/toolmaze_stream.py": "98d4038bb953f4192aa3d14f11052c67d891fe6e7cd882fcd31f46bff3f73de6",
+    "evaluation/e03a_toolmaze.py": "1c6b5552cb94926444254dc4e140fde5bccbcd8d46b9d4714537b06f027f64a2",
+    "evaluation/provenance.py": "afafe2475468bf60469d421862a5c6b17eee52341766b0c01b81b24d8d09ff10",
+    "scripts/run_e03a_toolmaze.py": "2c68c86efd9847c3c39e2689fc7fb6bfe7ee67f51c498a094c508602e326b2c3"
+  },
+  "status": "GO TO E03-B TOOLMAZE LLM PILOT",
+  "toolmaze_commit": "ef0798aa7f31ac9b33403254b1ef76e8673305fa",
+  "toolmaze_git_clean": true,
+  "toolmaze_input_group_hashes": {
+    "combined": {
+      "file_count": 1181,
+      "sha256": "2c97a7842779897dfb14021a208394e41d703bf9a44ff746431032c3bbbaeee8"
+    },
+    "p2_fault_tasks": {
+      "file_count": 300,
+      "sha256": "54c2d496a4848e0104d64ca1c8baae7f06d2ff62057daba9c8c5ce9235cd28b4"
+    },
+    "runtime": {
+      "file_count": 5,
+      "sha256": "f470300e13050bbaed9424732ec0c2e7515c562b1e9ef37b5a25cde59ebc7abd"
+    },
+    "tasks": {
+      "file_count": 300,
+      "sha256": "54b02bfbf987b1085cc150830ef266c529e9b5f068c3e2d9846d41a8f73098ef"
+    },
+    "templates": {
+      "file_count": 300,
+      "sha256": "fe3bcabe80b9bae89faf348dc9ce31b8e72557647ec399edb16eb178abbfa5c2"
+    },
+    "tool_definitions": {
+      "file_count": 4,
+      "sha256": "4083eb39a0d8fd5a27e4a12fd08aaf12b00b99ed0a0e106aee1430cea66a26f6"
+    },
+    "tool_plugins": {
+      "file_count": 272,
+      "sha256": "47cc361cd5dfe91636e53efdecd084b024e1716466eccabc60c773bafb74e2cd"
+    }
+  },
+  "toolmaze_path": "/mnt/liyang/xingqinghua/ToolMaze"
+}

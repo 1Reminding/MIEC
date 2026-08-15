@@ -1,0 +1,16 @@
+{
+  "experiment": "E05-A-debug",
+  "protocol": "configs/e05a/protocol.json",
+  "model_key": "qwen",
+  "model_id": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+  "device": "cuda:2",
+  "scenario_limit": 2,
+  "seeds": [0],
+  "episodes": 5,
+  "betas": [0.20],
+  "no_drift_beta": 0.20,
+  "outputs": {
+    "raw": "results/e05a/debug/e05a_qwen_debug_records.jsonl",
+    "report": "results/e05a/debug/e05a_qwen_debug_report.json"
+  }
+}

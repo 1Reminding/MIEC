@@ -1,0 +1,36 @@
+{
+  "decision": "GENERIC MITIGATION EXHIBITS A STABILITY–PLASTICITY TRADEOFF",
+  "experiment": "E06-A",
+  "analysis_correction_status": "PASS",
+  "formal_frozen_file_change_count": 1,
+  "formal_model_run_frozen_file_change_count": 0,
+  "input_sha256": {
+    "e04_raw_0": "d6b727174d40262bf13c411fef0c64b44f05de726031d03712b5b1a62eab192f",
+    "e04_raw_1": "796365c24e1ed2438a9372bd966dcec52a296da44dd84edc971052e17515c87d",
+    "e05_raw_0": "1b868dff2b2942803ef4ceccc4a7730fcc4f79a5df927aaf00c3724a934e6d99",
+    "e05_raw_1": "59c77ad458f5ecaa5e8be39f98794dbb609e954438a21758af92458038429414",
+    "e06_raw_0": "4185f1b46e1a2c9ff8b86104164c74f4a422f6cc8f83f78a4dc1a118ade4f410",
+    "e06_raw_1": "8336a037e9e2be1c74d9fc7a62159285d1d1ef5fff399ba44c25bee61054f949",
+    "formal_freeze": "341d09690d141df7b7b71023add0087b9ed8c2851a66d5312dee0d71abf6e3b9",
+    "protocol": "390b3fb9d4ede47ece2689b1b60394ecaf06982c228578511e39acf1900d0b58"
+  },
+  "integrity_status": "PASS",
+  "new_raw_record_count": 5400,
+  "output_sha256": {
+    "analysis_correction_manifest": "7f11f62903b8674fd1e474636b202f76486fc409f3fddcc430d6e4d6fdcf2030",
+    "figure_intervention_cost_curve.pdf": "45b32f7b3538a8acf28a0f967a39770a1e487663caa030bcbf82866b7fb833c5",
+    "figure_intervention_cost_curve.png": "e1ee897f540183f9cbe2d44c02d4ef244b7a0dc41a56ff77331289c246863b11",
+    "figure_stability_plasticity_coverage.pdf": "8fba4b299989e3867d7cc4f42c970a2da0d0152cbf1c34677e3561cb857ccfe3",
+    "figure_stability_plasticity_coverage.png": "461f97bed874bf8d0736df554cdc4add3eabc67d20a1535bc0dc8e323a5d66d4",
+    "figure_stability_plasticity_delay.pdf": "fb7a582da0d6e585ad1fcdd4709cfbf9859f3f62d8081899c38ff7db9adbb67e",
+    "figure_stability_plasticity_delay.png": "c43015b1c0aa7e144731357ac94ad7170e64314b58cd9fc26f93b3743297f490",
+    "no_drift_summary": "beb2e8b88e9c52f86ae775a2fc0f83213f17e613018a4d2d03fdb282a8658a10",
+    "report": "0395c2667d5b0a757677549787ba00408adf81de5e991335ce4f1b2048f7b0af",
+    "target_summary": "b6dc11322b245b461c0aa4a47eb47c84e58d419abc1c760236d778f2eb9d9de4",
+    "tradeoff_points": "dda3ea6250a5ab095eef3abc4e50657de94e8a3684d2c333e56180db371afdbd"
+  },
+  "post_run_analysis_correction_frozen_file_change_count": 1,
+  "reused_record_count": 6300,
+  "schema_version": 1,
+  "status": "COMPLETE"
+}

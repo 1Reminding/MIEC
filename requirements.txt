@@ -1,0 +1,9 @@
+# MIEC direct runtime dependencies.
+# Python is pinned separately by docs/MIEC_ENVIRONMENT.md.
+torch==2.9.1
+transformers==4.57.1
+accelerate==1.13.0
+matplotlib==3.10.5
+PyYAML==6.0.3
+openai==2.6.1
+anthropic==0.103.1

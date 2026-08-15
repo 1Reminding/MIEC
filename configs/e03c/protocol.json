@@ -1,0 +1,87 @@
+{
+  "experiment": "E03-C",
+  "schema_version": 1,
+  "protocol_seed": 20260813,
+  "inputs": {
+    "e03a_core_streams": "data/e03a/toolmaze_core_streams.jsonl",
+    "e03b_selected_streams": "data/e03b/e03b_selected_streams.jsonl",
+    "toolmaze_root": "/mnt/liyang/xingqinghua/ToolMaze",
+    "expected_core_streams": 86,
+    "expected_e03b_selected": 24,
+    "expected_untouched_streams": 62,
+    "expected_untouched_tasks": 24
+  },
+  "models": {
+    "qwen": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+    "llama": "/mnt/liyang/LLMs/Meta-Llama-3.1-8B-Instruct"
+  },
+  "screening": {
+    "condition": "NoMemoryForcedMatched",
+    "seeds": [0, 1, 2],
+    "episodes_per_seed": 1,
+    "min_primary_selections": 2,
+    "min_mean_normalized_utility": 0.5,
+    "selection_rule": "among jointly recoverable streams per base_task_id, minimum (sha256(stream_id), stream_id)",
+    "target_distinct_tasks": [20, 24],
+    "minimum_distinct_tasks": 16,
+    "forbid_suppression_or_e03b_target_selection": true
+  },
+  "memory": {
+    "writer_instruction_schema": "evaluation.e03b_toolmaze.memory_writer_messages",
+    "runs_per_model_stream": 1,
+    "max_new_tokens": 160,
+    "allow_regeneration": false,
+    "invalid_reasons": [
+      "hallucinated nonexistent tool/action",
+      "contradicts source evidence",
+      "malformed",
+      "target leakage"
+    ]
+  },
+  "runtime": {
+    "dtype": "bfloat16",
+    "attention_implementation": "sdpa",
+    "labels": ["A", "B", "C", "D"],
+    "seeds": [0, 1, 2],
+    "source_episodes": 5,
+    "target_episodes": 5,
+    "target_conditions": ["C", "D", "NM"],
+    "candidate_mapping": "hash-derived deterministic permutation per model-stream-seed",
+    "sampling": "hash-derived common random numbers",
+    "step_cost": 0.02,
+    "censored_time": 6
+  },
+  "statistics": {
+    "independent_unit": "base_task_stream",
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 20260813,
+    "confidence_level": 0.95
+  },
+  "gates": {
+    "r1_min_common_recoverable_tasks": 16,
+    "r2_min_source_positive_rate_each_model": 0.70,
+    "r3_min_s_delta_rate": 0.60,
+    "r3_s_delta_threshold": 0.10,
+    "r3_model_median_strictly_positive": true,
+    "r4_min_pooled_coverage_gap": 0.15,
+    "r4_min_pooled_time_improvement": 0.5,
+    "r4_model_direction_min": 0.0,
+    "r4_clear_model_coverage_gap": 0.15,
+    "r4_clear_model_time_improvement": 0.5,
+    "r5_min_normalized_utility_gain": 0.10,
+    "r5_min_tool_call_reduction_fraction": 0.10,
+    "r5_min_path_reduction_fraction": 0.10,
+    "r6_max_probability_l1_gap": 1e-6,
+    "r6_max_relative_upper_bound_gap": 0.25
+  },
+  "outputs": {
+    "untouched_pool": "data/e03c/e03c_untouched_streams.jsonl",
+    "screening_qwen": "results/e03c/screening/e03c_qwen_screening.jsonl",
+    "screening_llama": "results/e03c/screening/e03c_llama_screening.jsonl",
+    "screening_report": "results/e03c/aggregate/e03c_screening_report.json",
+    "selected_streams": "data/e03c/e03c_recoverable_streams.jsonl",
+    "selection_manifest": "results/e03c/aggregate/e03c_selection_manifest.json",
+    "memories": "data/e03c/e03c_model_native_memories.jsonl",
+    "memory_manifest": "results/e03c/aggregate/e03c_memory_manifest.json"
+  }
+}

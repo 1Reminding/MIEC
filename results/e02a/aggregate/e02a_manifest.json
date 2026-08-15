@@ -1,0 +1,108 @@
+{
+  "checkpoint_file_sha256": {
+    "config.json": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+    "generation_config.json": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f",
+    "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "model-00001-of-00004.safetensors": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+    "model-00002-of-00004.safetensors": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+    "model-00003-of-00004.safetensors": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+    "model-00004-of-00004.safetensors": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+    "model.safetensors.index.json": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028",
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "checkpoint_sha256": "9739ca809e78d9ae3c0f7662552070f1a9117b2720309af13559951ff88ab53b",
+  "command": [
+    "/root/miniconda3/envs/spec/bin/python",
+    "agentmemory/scripts/run_e02a.py",
+    "--config",
+    "agentmemory/configs/e02a/frozenlake_full.json"
+  ],
+  "compact_sequence_count": 54,
+  "compact_target_record_count": 270,
+  "config_path": "/mnt/liyang/xingqinghua/agentmemory/configs/e02a/frozenlake_full.json",
+  "config_sha256": "bafdc47a7d4aa3e8f7e1e8213a6c0e6683d52e6a68530136e3f64fdf70461bff",
+  "created_at_utc": "2026-08-12T14:41:53.374494+00:00",
+  "data_sha256": "ff80ba8b4c193d7d3a503b8938e54f486a000baeaaddab9e8ea93c19b6a8a82d",
+  "e01_raw_file_sha256": "3210b462d10c665f14c24907101aef42c4365e33b89ec495a6a7743a4f18b046",
+  "e01_raw_records_path": "/mnt/liyang/xingqinghua/agentmemory/results/e01/raw/e01_full_records.jsonl",
+  "experiment": "E02-A",
+  "implementation_sha256": "c506df4fe0dd4dd48aa55b08f9b66c4003fa43380ddf1b7d0dcec5497198d1a3",
+  "maps_file_sha256": "2b7da62801ffd51d43000b573e7f3cc4941a7b9ed80de075e0847a59c9ddf12e",
+  "maps_path": "/mnt/liyang/xingqinghua/agentmemory/data/e00/frozenlake_formal_maps.json",
+  "model": {
+    "device": "cuda:0",
+    "dtype": "bfloat16",
+    "model_class": "Qwen2ForCausalLM",
+    "model_path": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+    "tokenizer_class": "Qwen2TokenizerFast",
+    "vocab_size": 151643
+  },
+  "outputs": {
+    "compact_raw": {
+      "bytes": 2554569,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e02a/raw/e02a_compact_records.jsonl",
+      "sha256": "d1af4edccf6203e3876506eea381f7fdf96ea4908b45a1e4198ce2e041952e1c"
+    },
+    "compact_summary": {
+      "bytes": 917,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e02a/aggregate/e02a_compact_summary.csv",
+      "sha256": "ae7a4767a364863992f5dc110397b3d1bfb9bc6a8f1e2c3df58a14b8a38ffea3"
+    },
+    "dynamic_support": {
+      "bytes": 30793,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e02a/aggregate/e02a_dynamic_support.csv",
+      "sha256": "56605ce4bd13c40ca0f45d0bab3bffb5fa0e65ff8e292cc439066fb610664cda"
+    },
+    "replay_raw": {
+      "bytes": 1173948,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e02a/raw/e02a_replay_records.jsonl",
+      "sha256": "5429feee59d5313e6b182c5006377c230a8bf4bc92ac47799b6019ba1408f9c2"
+    },
+    "report": {
+      "bytes": 27510,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e02a/aggregate/e02a_report.json",
+      "sha256": "8b3c72df209964ce2aede7afd6d5e0ac2a60309b2583945100ffbf7df57ca807"
+    }
+  },
+  "python": {
+    "platform": "Linux-5.10.134-19.103.al8.x86_64-x86_64-with-glibc2.39",
+    "version": "3.11.15 (main, Mar 11 2026, 17:20:07) [GCC 14.3.0]"
+  },
+  "raw_record_count": 421,
+  "replay_record_count": 151,
+  "schema_version": 1,
+  "scoring_cache": {
+    "hits": 359,
+    "misses": 129
+  },
+  "selected_map_ids": [
+    "fl_formal_01",
+    "fl_formal_02",
+    "fl_formal_03",
+    "fl_formal_04",
+    "fl_formal_05",
+    "fl_formal_06"
+  ],
+  "source_file_sha256": {
+    "agents/candidate_scorer.py": "dbfc75dd6fd5dab27045390d855682d2d39dc3be95c08783d24654b5ad31e723",
+    "agents/local_llm.py": "2aff6ab778317fb75430a7e557e66fef559ad748926a4e42da923b699f6b4499",
+    "envs/compact_evidence_serializer.py": "5f5c7bb9ae0c2b56bdf5b2ca772c15ee3fe4ecc865d2499aa565d7fe73d27879",
+    "envs/evidence_serializer.py": "6494b9accaae028ec491700bf1fa78d3217aaaab8502a09bc11f3ee998ed9745",
+    "envs/frozenlake_drift.py": "741ed41728dd35ff9ba3c187da3fe1efed7091c2429d649559b46ae54f831765",
+    "envs/observation_models.py": "a17718d19fe8c16bf8a75eb98da42bcfc344ee2888e45f18b47e4aab86cd74ef",
+    "evaluation/e00_frozenlake.py": "3cc2f67a243f2ad744af6e495b4ff0df86c4f985383bfa8102824691be6bc391",
+    "evaluation/e00_micro.py": "676784dc2b0e76dc9cf14eeb1b04b4d2ccf55c23cfce4a490bd89c25a9c9f6e3",
+    "evaluation/e01_frozenlake.py": "3d9d51cfeacc57fbec731a72d686ca7352be9412b0d8dff392a6b2dc649f1b4c",
+    "evaluation/e01_metrics.py": "81e8187b61dcc8a11753f741f9af66a58d86854f61716b3fc3057b9eba1a2cfe",
+    "evaluation/e02a_frozenlake.py": "0513d2064083c3e05900ff85e9e34d4b0c8af22e8a7b7d99932409c60282f3c8",
+    "evaluation/e02a_metrics.py": "22806340451a049ce5af1ebe0f58b02b3b2084a7a1cdad9e0076020700b2b945",
+    "evaluation/provenance.py": "afafe2475468bf60469d421862a5c6b17eee52341766b0c01b81b24d8d09ff10",
+    "memory/oracle_revocation.py": "fbee0de0448e01820a086751df9125e3f95bb5b619b6112f0876c68abc7313da",
+    "scripts/run_e02a.py": "d4e7f9c2a125fd51be7bb826bb4a268fe69b33ec540d39238270ed67e5efbd62"
+  },
+  "source_memory_file_sha256": "20f535e64d709b7daa2950f956edae791200409a00622358db3ffaec52826356",
+  "source_memory_records_path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/raw/e00c_full_records.jsonl",
+  "status": "GO TO E02-B CROSS-MODEL"
+}

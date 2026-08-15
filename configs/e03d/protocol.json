@@ -1,0 +1,58 @@
+{
+  "experiment": "E03-D",
+  "schema_version": 1,
+  "protocol_seed": 20260814,
+  "models": {
+    "qwen": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+    "llama": "/mnt/liyang/LLMs/Meta-Llama-3.1-8B-Instruct"
+  },
+  "toolsandbox": {
+    "repo": "/mnt/liyang/ToolSandbox",
+    "environment": "miec-toolsandbox",
+    "max_candidates": 40,
+    "min_structurally_valid": 20,
+    "min_distinct_base_scenarios": 10,
+    "min_k_ge_3_fraction": 0.7,
+    "reset_sample_count": 10
+  },
+  "screening": {
+    "condition": "TargetRestoredForcedMatchedNoMemory",
+    "seeds": [0, 1, 2],
+    "min_primary_selections": 2,
+    "min_normalized_utility": 0.5,
+    "min_common_recoverable_candidates": 12,
+    "min_common_recoverable_base_scenarios": 8
+  },
+  "memory": {
+    "max_candidates": 12,
+    "selection_rule": "minimum (sha256(candidate_id), candidate_id)",
+    "max_new_tokens": 160,
+    "seeds": [0, 1, 2],
+    "episodes_per_seed": 5,
+    "min_source_positive_rate_each_model": 0.7,
+    "generation_count_per_model_candidate": 1,
+    "allow_rewrite": false
+  },
+  "runtime": {
+    "dtype": "bfloat16",
+    "attention_implementation": "sdpa",
+    "labels": ["A", "B", "C", "D"]
+  },
+  "execution_boundaries": {
+    "csa": false,
+    "new_models": false,
+    "formal_c_d_nm": false,
+    "third_benchmark": false
+  },
+  "outputs": {
+    "toolsandbox_candidates": "results/e03d/toolsandbox/candidates.jsonl",
+    "toolsandbox_rejections": "results/e03d/toolsandbox/rejections.jsonl",
+    "toolsandbox_reset": "results/e03d/toolsandbox/reset_records.jsonl",
+    "toolsandbox_environment_report": "results/e03d/toolsandbox/environment_report.json",
+    "toolsandbox_screening_report": "results/e03d/aggregate/toolsandbox_screening_report.json",
+    "toolsandbox_common_recoverable": "results/e03d/toolsandbox/common_recoverable.jsonl",
+    "toolsandbox_memory_selection": "results/e03d/toolsandbox/memory_selection.jsonl",
+    "toolsandbox_memory_report": "results/e03d/aggregate/toolsandbox_memory_report.json",
+    "final_report": "results/e03d/aggregate/e03d_report.json"
+  }
+}

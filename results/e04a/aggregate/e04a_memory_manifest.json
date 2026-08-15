@@ -1,0 +1,20 @@
+{
+  "all_valid": true,
+  "deterministic_recovery_count": 4,
+  "experiment": "E04-A-memory",
+  "input_hashes": {
+    "llama_memories": "2c9eb612d6f48276fcda004f6f67059ef66a9a735eff9f48e5aabc6b266244e9",
+    "llama_report": "2d1317e9746048a8e78d77b3ffb237659b484fc4ea6dfd6cb9fe3323ed7ad4cd",
+    "protocol": "0e1e43f8b9a1430ebe13c828fa21dcf453ad7bcf516b080ac8ea15fb9ed1a753",
+    "qwen_memories": "4b44652ed3713d34f8854463638cc9bdc946cbd971f3b8ed261798fc9f898a4a",
+    "qwen_report": "30714e17e8554f7544f26acbd7c02e8cecf73aae88b25a52538ee7c7ac8ee890"
+  },
+  "model_scenario_count": 30,
+  "new_generation_count": 8,
+  "output_sha256": "cce9e61c8171f47808251c9fca0b72838e25bbfb7b8dddde2386df6144f4245c",
+  "reused_count": 22,
+  "rewrite_count": 0,
+  "scenario_count": 15,
+  "schema_version": 1,
+  "status": "PASS_WITH_RECORDED_DETERMINISTIC_RECOVERY"
+}

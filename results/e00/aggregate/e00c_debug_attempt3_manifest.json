@@ -1,0 +1,99 @@
+{
+  "checkpoint_file_sha256": {
+    "config.json": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+    "generation_config.json": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f",
+    "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "model-00001-of-00004.safetensors": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+    "model-00002-of-00004.safetensors": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+    "model-00003-of-00004.safetensors": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+    "model-00004-of-00004.safetensors": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+    "model.safetensors.index.json": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028",
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "checkpoint_sha256": "9739ca809e78d9ae3c0f7662552070f1a9117b2720309af13559951ff88ab53b",
+  "command": [
+    "/root/miniconda3/envs/spec/bin/python",
+    "agentmemory/scripts/run_e00_frozenlake.py",
+    "--config",
+    "agentmemory/configs/e00/frozenlake_debug_attempt3.json"
+  ],
+  "config_path": "/mnt/liyang/xingqinghua/agentmemory/configs/e00/frozenlake_debug_attempt3.json",
+  "config_sha256": "e24b6c7f4cba67eb22c70412a1ccbbff7301103353991debe23b1d9093b4e755",
+  "created_at_utc": "2026-08-10T11:51:46.576035+00:00",
+  "data_path": "/mnt/liyang/xingqinghua/agentmemory/data/e00/frozenlake_debug_maps.json",
+  "data_sha256": "e99f85cfbe6cc1160e2598ca1b5be892c125ddef8d2f05df252261c7c5abd9d5",
+  "experiment": "E00-C-debug",
+  "implementation_sha256": "984a25536053aadfb7f9fb3743ec939af185efeefae81c7fcccb1d223a2e13f3",
+  "model": {
+    "device": "cuda:0",
+    "dtype": "bfloat16",
+    "model_class": "Qwen2ForCausalLM",
+    "model_path": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+    "tokenizer_class": "Qwen2TokenizerFast",
+    "vocab_size": 151643
+  },
+  "outputs": {
+    "evidence_figure": {
+      "bytes": 4086,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/fig_evidence_gap_debug_attempt3.svg",
+      "sha256": "30be305fed059744d4dec53b423cb736df928579c5f1b9886dc131d7d576fbc2"
+    },
+    "raw": {
+      "bytes": 1535298,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/raw/e00c_debug_attempt3_records.jsonl",
+      "sha256": "8cd9b6aa261b8ec3ad15911ebbcc22f62008b5ec9911f4f9adc8ab2a4b4a8d69"
+    },
+    "report": {
+      "bytes": 4226,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/aggregate/e00c_debug_attempt3_report.json",
+      "sha256": "3d0eb4401ca5d77c75d48ae521dc972d9f3d189ba37e94e0069ccab03c9906b7"
+    },
+    "sequences": {
+      "bytes": 5411,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/aggregate/e00c_debug_attempt3_sequences.csv",
+      "sha256": "b509c170c3498fda76831d0c174d8b104e1d1695f6940b3efc4b69cca058d5c5"
+    },
+    "summary": {
+      "bytes": 3218,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/aggregate/e00c_debug_attempt3_summary.csv",
+      "sha256": "dc63d7ad48060f0af9c6a07c33ecbff10eebfae46b1584ce11f5dcc7144ae0cd"
+    },
+    "trigger_figure": {
+      "bytes": 2415,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/fig_trigger_gap_debug_attempt3.svg",
+      "sha256": "ce4fd3c1ac0f3aeda36c8913ebe199d38b9d4807dcdad49e4dd3a8d71b4317bd"
+    }
+  },
+  "python": {
+    "platform": "Linux-5.10.134-19.103.al8.x86_64-x86_64-with-glibc2.39",
+    "version": "3.11.15 (main, Mar 11 2026, 17:20:07) [GCC 14.3.0]"
+  },
+  "raw_record_count": 126,
+  "schema_version": 1,
+  "scoring_cache": {
+    "hits": 77,
+    "misses": 50
+  },
+  "sequence_count": 25,
+  "source_file_sha256": {
+    "agents/candidate_scorer.py": "dbfc75dd6fd5dab27045390d855682d2d39dc3be95c08783d24654b5ad31e723",
+    "agents/local_llm.py": "2aff6ab778317fb75430a7e557e66fef559ad748926a4e42da923b699f6b4499",
+    "baselines/glove_style.py": "3e2301379b63f522605341f3b8797bfa3eae8451d3a1a7e288c625825b6f9254",
+    "baselines/no_memory.py": "219c4e96ba0ef471778574b2f63af49dbbff666b606fcf5f1973a1fd4886df91",
+    "baselines/oracle_targeted_audit.py": "d5ab4b6945093d75b4537263796c09e08de6b2aadd70fdcd71f5015ef30cedc1",
+    "baselines/random_audit.py": "fbe0d26f17f0f7915917d4910f944233e90483b4f5c4cd1b7804650d5a4792ee",
+    "envs/frozenlake_drift.py": "741ed41728dd35ff9ba3c187da3fe1efed7091c2429d649559b46ae54f831765",
+    "envs/observation_models.py": "a17718d19fe8c16bf8a75eb98da42bcfc344ee2888e45f18b47e4aab86cd74ef",
+    "evaluation/e00_frozenlake.py": "3cc2f67a243f2ad744af6e495b4ff0df86c4f985383bfa8102824691be6bc391",
+    "evaluation/metrics.py": "50f2edf2efda2684afbe16f5e23f86b87e52188595a6ec6677f97efb4561e848",
+    "evaluation/provenance.py": "afafe2475468bf60469d421862a5c6b17eee52341766b0c01b81b24d8d09ff10",
+    "memory/memory_writer.py": "af7c5b14cea1fbc636ad4be67350263e96285ac9ea4a17eed654fd2326569035",
+    "memory/procedural_memory.py": "056d46e41bd899cb8df6927f26aa6b364204dc8d6d0600b21f15b1f5bbbbee5d",
+    "scripts/run_e00_frozenlake.py": "c799ae31cd744d815cc7c4020da834894217caec79fc9f0ca32e70841d328eb9"
+  },
+  "source_record_count": 1,
+  "status": "DEBUG_FAIL",
+  "target_record_count": 125
+}

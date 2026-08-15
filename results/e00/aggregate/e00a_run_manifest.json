@@ -1,0 +1,51 @@
+{
+  "command": [
+    "/root/miniconda3/bin/python",
+    "agentmemory/scripts/run_e00_micro.py",
+    "--config",
+    "agentmemory/configs/e00/micro_pomdp.json",
+    "--overwrite"
+  ],
+  "config_path": "/mnt/liyang/xingqinghua/agentmemory/configs/e00/micro_pomdp.json",
+  "config_sha256": "03160b6ed73ecdf31ed153978aa89ea71bd2cdc9a299679855c0f484feb60e63",
+  "created_at_utc": "2026-08-10T10:33:53.388884+00:00",
+  "experiment": "E00-A",
+  "implementation_sha256": "eccb208a8a7779e6c897dfc8e5ccd6999b5849dab7cfc6bbe24caf9117c90649",
+  "outputs": {
+    "figure": {
+      "bytes": 236897,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/fig_k_scaling.png",
+      "sha256": "3714fefa8d7395f170ef026e92ab04ce223eaf4332656dac2713b28e32fa6d25"
+    },
+    "raw": {
+      "bytes": 101017008,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/raw/e00a_micro_runs.jsonl",
+      "sha256": "c27b7eca3ed97a15bdec7b4aaf245abe65dba6d85632989032c3c7e2084fd485"
+    },
+    "sanity": {
+      "bytes": 1427,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/aggregate/e00a_sanity_report.json",
+      "sha256": "1eb464ae759e360cc9445c7d48145fbb541ae0371d690f15d500e7910d7bfadb"
+    },
+    "summary": {
+      "bytes": 22627,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/aggregate/e00a_micro_summary.csv",
+      "sha256": "0c57bee4dc69930a3382aad5e9e160f5b55a89608453a40a51478a6cebcd9dd0"
+    }
+  },
+  "python": {
+    "platform": "Linux-5.10.134-19.103.al8.x86_64-x86_64-with-glibc2.39",
+    "version": "3.13.13 | packaged by Anaconda, Inc. | (main, Apr 14 2026, 06:19:41) [GCC 14.3.0]"
+  },
+  "raw_record_count": 30000,
+  "schema_version": 1,
+  "source_file_sha256": {
+    "baselines/e00_micro.py": "14496b79a18ac902b3ebf781b100892854d5e93b65223906b4289be7f9d6f7fb",
+    "envs/micro_pomdp.py": "28748efa0c61d81133cdb051403ebc1811b0fe6a141dc21d5072a17d2a764f20",
+    "evaluation/aggregate_e00.py": "1445a5c863a0030f49745939dccfbbd8d4cb4f41b0a3e83eaadbf7445a695799",
+    "evaluation/e00_micro.py": "676784dc2b0e76dc9cf14eeb1b04b4d2ccf55c23cfce4a490bd89c25a9c9f6e3",
+    "evaluation/provenance.py": "6ef0dfd49a4ab1c81c80e0a8eed6072210b12229815a8e2d3a71b7280144251e",
+    "scripts/run_e00_micro.py": "dbc1792371882d1cd20a9dc69040281ec977b6d701200bb45b9bc6ec3c0236f2"
+  },
+  "status": "PASS"
+}

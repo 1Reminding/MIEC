@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#222}.title{font-size:19px;font-weight:bold}.panel{font-size:15px;font-weight:bold}.tick{font-size:11px}.value{font-size:11px}.axis{font-size:13px}</style>
+<text class="title" x="400.0" y="30" text-anchor="middle">E00-C GLOVE-style trigger gap</text>
+<text class="panel" x="420.0" y="75" text-anchor="middle">Sequence-level rates</text>
+<line x1="110" y1="90" x2="110" y2="390" stroke="#222"/>
+<line x1="110" y1="390" x2="730" y2="390" stroke="#222"/>
+<line x1="110" y1="390.0" x2="730" y2="390.0" stroke="#e0e0e0"/>
+<text class="tick" x="102" y="394.0" text-anchor="end">0.00</text>
+<line x1="110" y1="330.0" x2="730" y2="330.0" stroke="#e0e0e0"/>
+<text class="tick" x="102" y="334.0" text-anchor="end">0.20</text>
+<line x1="110" y1="270.0" x2="730" y2="270.0" stroke="#e0e0e0"/>
+<text class="tick" x="102" y="274.0" text-anchor="end">0.40</text>
+<line x1="110" y1="210.0" x2="730" y2="210.0" stroke="#e0e0e0"/>
+<text class="tick" x="102" y="214.0" text-anchor="end">0.60</text>
+<line x1="110" y1="150.0" x2="730" y2="150.0" stroke="#e0e0e0"/>
+<text class="tick" x="102" y="154.0" text-anchor="end">0.80</text>
+<line x1="110" y1="90.0" x2="730" y2="90.0" stroke="#e0e0e0"/>
+<text class="tick" x="102" y="94.0" text-anchor="end">1.00</text>
+<rect x="141.0" y="90.0" width="93.0" height="300.0" fill="#e45756"/>
+<text class="value" x="187.5" y="85.0" text-anchor="middle">1.000</text>
+<text class="tick" x="187.5" y="409" text-anchor="middle">On-support</text>
+<rect x="296.0" y="90.0" width="93.0" height="300.0" fill="#4c78a8"/>
+<text class="value" x="342.5" y="85.0" text-anchor="middle">1.000</text>
+<text class="tick" x="342.5" y="409" text-anchor="middle">Off-support</text>
+<rect x="451.0" y="390.0" width="93.0" height="0.0" fill="#72b7b2"/>
+<text class="value" x="497.5" y="385.0" text-anchor="middle">0.000</text>
+<text class="tick" x="497.5" y="409" text-anchor="middle">Off pre-evidence</text>
+<rect x="606.0" y="390.0" width="93.0" height="0.0" fill="#54a24b"/>
+<text class="value" x="652.5" y="385.0" text-anchor="middle">NA</text>
+<text class="tick" x="652.5" y="409" text-anchor="middle">Fallback success</text>
+<text class="axis" transform="translate(55 240.0) rotate(-90)" text-anchor="middle">Rate</text>
+</svg>

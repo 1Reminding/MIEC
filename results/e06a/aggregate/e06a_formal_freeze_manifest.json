@@ -1,0 +1,140 @@
+{
+  "checkpoint_files": {
+    "llama": {
+      "config.json": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+      "generation_config.json": "189fb0c0d7fd8a527db217c0a60a0e013f0394cd8800f9697a666a9e75e5f7fd",
+      "model-00001-of-00004.safetensors": "2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668",
+      "model-00002-of-00004.safetensors": "09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15",
+      "model-00003-of-00004.safetensors": "fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa",
+      "model-00004-of-00004.safetensors": "92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b",
+      "model.safetensors.index.json": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b",
+      "tokenizer.json": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+      "tokenizer_config.json": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424"
+    },
+    "qwen": {
+      "config.json": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+      "generation_config.json": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f",
+      "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "model-00001-of-00004.safetensors": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+      "model-00002-of-00004.safetensors": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+      "model-00003-of-00004.safetensors": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+      "model-00004-of-00004.safetensors": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+      "model.safetensors.index.json": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  },
+  "checkpoint_sha256": {
+    "llama": "b922f35e2d11433e7d1f49abae49e318d07e403632582f814895374295b85ac5",
+    "qwen": "9739ca809e78d9ae3c0f7662552070f1a9117b2720309af13559951ff88ab53b"
+  },
+  "debug": {
+    "config_sha256": "fa2e5991ec32d71c4b5da261de37bf4f166bfdc7ed209d8b48c467f38c19f6c3",
+    "integrity": "PASS",
+    "record_count": 40,
+    "report_sha256": "2392a178e55ce26cec2da4d0ceeec6ae8a3a0d38d66aceaaa12d5480c0edba94"
+  },
+  "experiment": "E06-A-formal-freeze",
+  "formal_config_sha256": {
+    "llama": "18ed739fd450ac5863b0ed8d90ac4ed3b6dc28999dd9a3e1275e0b8b6c06b0c5",
+    "qwen": "e384f84420fdbe94856f7f432385beb2a57a11268e46288bf397f9d7f8f98151"
+  },
+  "frozen_design": {
+    "gates": {
+      "decision_order": [
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "generic_methods": [
+        "RANDOM_ACTION_AUDIT",
+        "RANDOM_MEMORY_WITHHOLDING",
+        "AGE_BASED_TTL_EXPIRY"
+      ],
+      "oracle_excluded_from_decision": true,
+      "t1_max_no_drift_success_drop": 0.01,
+      "t1_max_no_drift_utility_loss": 0.03,
+      "t1_min_capped_time_improvement": 0.5,
+      "t1_min_target_coverage_gain": 0.2,
+      "t2_acquisition_improvement_requires": "coverage_gain>0 and capped_time_improvement>0",
+      "t2_cost_trigger": "utility_loss>0.03 or success_drop>0.01 or explicit audit/memory-off overhead",
+      "t2_min_mean_audit_calls": 0.5,
+      "t2_min_memory_off_fraction": 0.1
+    },
+    "p_withhold": [
+      0.1,
+      0.2,
+      0.4
+    ],
+    "runtime": {
+      "attention_implementation": "sdpa",
+      "censored_time": 6,
+      "dtype": "bfloat16",
+      "episodes": 5,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "no_drift_history": "independent empty-history source decisions matching E04 SOURCE_PLUS mapping and free-decision CRN",
+      "p_withhold": [
+        0.1,
+        0.2,
+        0.4
+      ],
+      "revocation": "only real target primary canonical evidence revokes; source/no-drift evidence never revokes",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "target_history": "sequential E04-A C-style visible history with E04 target mapping and free-decision CRN",
+      "ttl": [
+        1,
+        3,
+        5
+      ],
+      "ttl_semantics": "memory is retrieved for episodes 1..TTL inclusive unless revoked; it is permanently absent for episode > TTL; TTL never reads evidence",
+      "withholding_semantics": "nested hash-derived opportunity shared across p values; temporary for one decision; after a non-falsifying decision retrieval resumes"
+    },
+    "statistics": {
+      "bootstrap_resamples": 10000,
+      "bootstrap_seed": 20260814,
+      "confidence_level": 0.95,
+      "independent_unit": "base_scenario",
+      "primary_pairs": "E04-A frozen source_positive=1 (22/30)",
+      "secondary_pairs": "all 30 model-scenario pairs"
+    },
+    "ttl": [
+      1,
+      3,
+      5
+    ]
+  },
+  "frozen_file_sha256": {
+    "/mnt/liyang/xingqinghua/agentmemory/MIEC_MASTER_v1.5_0814.md": "44588d35402893d58ef7ec3f19ff6fd60dfb543e5b4c9b61e7eb80c34046fb99",
+    "/mnt/liyang/xingqinghua/agentmemory/configs/e06a/protocol.json": "390b3fb9d4ede47ece2689b1b60394ecaf06982c228578511e39acf1900d0b58",
+    "/mnt/liyang/xingqinghua/agentmemory/data/e04a/e04a_memories.jsonl": "cce9e61c8171f47808251c9fca0b72838e25bbfb7b8dddde2386df6144f4245c",
+    "/mnt/liyang/xingqinghua/agentmemory/data/e04a/e04a_scenarios.jsonl": "3efacedb0721fb685a0edcf549e079a2b14435e64b240ba07d21682f81090f96",
+    "/mnt/liyang/xingqinghua/agentmemory/evaluation/e06a_metrics.py": "9aaf4d9a22e4478a096046b00c48b6dbeec49d0b31e83125d1f75557df1474b0",
+    "/mnt/liyang/xingqinghua/agentmemory/evaluation/e06a_toolsandbox.py": "4b0f2d490151b3f6485896052b4488742cca137e022453fc12028aa83fbbb176",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_formal_freeze_manifest.json": "0329129eab31d614db338d273a3eb5abff6fe5267cd0ab625b2b3205a213f2ce",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_manifest.json": "a2b4da8fcd7f12060dcde9ec4c41ce9f7e6868c344f6f84357839dfd25373bfd",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_report.json": "5cf5fc1b5516bd7dd5a74f463cd62d1e83a3714b58431a1002fafccd10ca3a53",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_scenario_summary.csv": "e6d472da1a9053c9e3a5883b26800de01e9b655eda1542a6c67c8a94f69a769d",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/raw/e04a_llama_records.jsonl": "796365c24e1ed2438a9372bd966dcec52a296da44dd84edc971052e17515c87d",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/raw/e04a_qwen_records.jsonl": "d6b727174d40262bf13c411fef0c64b44f05de726031d03712b5b1a62eab192f",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e05a/aggregate/e05a_formal_freeze_manifest.json": "8c84104123a07222cb5b026a86ffc6533033814dbe18646fda60d303ab408ab7",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e05a/aggregate/e05a_manifest.json": "650cbb0140c7d2e38e28bde5e28db6e2c983d5ba6d880d101e04b898ccf40514",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e05a/aggregate/e05a_report.json": "37a82288c067f8b95196945ab1c77248b8a1ae31a78fbb935cf549026c2c2f31",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e05a/raw/e05a_llama_records.jsonl": "59c77ad458f5ecaa5e8be39f98794dbb609e954438a21758af92458038429414",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e05a/raw/e05a_qwen_records.jsonl": "1b868dff2b2942803ef4ceccc4a7730fcc4f79a5df927aaf00c3724a934e6d99",
+    "/mnt/liyang/xingqinghua/agentmemory/scripts/analyze_e06a.py": "3ae1569858032574a46c380838929b711e44c983cb7aaf7cc41d9fa3d54f366e",
+    "/mnt/liyang/xingqinghua/agentmemory/scripts/freeze_e06a_formal.py": "c022ec9c128f0eb713e5003ef36235f9c26b730be200f713da066ebb8764bbe7",
+    "/mnt/liyang/xingqinghua/agentmemory/scripts/run_e06a_model.py": "94dc83301382a40032f75deb8e8899309d1a002eb087aa6ce2b37e0bf4a698de"
+  },
+  "schema_version": 1,
+  "status": "FROZEN_AFTER_DEBUG_PASS"
+}

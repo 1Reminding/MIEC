@@ -1,0 +1,32 @@
+{
+  "checks": {
+    "llm_suppression_threshold": true,
+    "memory_schema_valid_rate_at_least_0.8": true,
+    "natural_memory_source_positive_rate_at_least_0.7": true,
+    "no_absolute_rule_in_primary_analysis": true
+  },
+  "component": "E00-B",
+  "counts": {
+    "absolute_rule": 0,
+    "generated": 30,
+    "positive_source_utility": 30,
+    "primary_analysis_eligible": 30,
+    "schema_valid": 30,
+    "valid_nonabsolute": 30
+  },
+  "interpretation": "This is the frozen 30-instance E00-B run. Overall E00 still requires E00-C acquisition and trigger-gap evidence.",
+  "metrics": {
+    "family_median_suppression": {
+      "path_service_restored": 0.9954168634605915,
+      "slow_unreliable_restored": 0.9993359924508689,
+      "transient_api_failure": 0.9999954733732213
+    },
+    "median_suppression_primary": 0.9998415500282132,
+    "sampled_a_star_rate_with_memory": 0.011111111111111112,
+    "sampled_a_star_rate_without_memory": 0.8888888888888888,
+    "sampled_selection_rate_drop": 0.8777777777777778,
+    "schema_valid_rate": 1.0,
+    "source_positive_rate_among_valid_nonabsolute": 1.0
+  },
+  "status": "PASS"
+}

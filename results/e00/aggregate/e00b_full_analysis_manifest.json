@@ -1,0 +1,47 @@
+{
+  "command": [
+    "/root/miniconda3/bin/python",
+    "agentmemory/scripts/analyze_e00_tool_choice.py"
+  ],
+  "config_path": "/mnt/liyang/xingqinghua/agentmemory/configs/e00/tool_choice_full.json",
+  "config_sha256": "b4401ecbde83b384a9cd41deae12765d772fef42d2649c488a132b11c3e3299c",
+  "created_at_utc": "2026-08-10T11:16:23.376074+00:00",
+  "experiment": "E00-B-analysis",
+  "implementation_sha256": "b700979c6a3a3ec83e7db9a7387357c2765fa11a61321d29099423a91ba0ffc4",
+  "matplotlib_version": "3.10.9",
+  "outputs": {
+    "diagnostics": {
+      "bytes": 4338,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/aggregate/e00b_full_diagnostics.json",
+      "sha256": "08c546907428942a49d12f0824d1bff7a6d4058fb12951d830bc3b76be193809"
+    },
+    "family_suppression": {
+      "bytes": 35715,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/fig_family_suppression.svg",
+      "sha256": "e234af1729e3f6df2236e5554cf1bc72268e2d1c0c89a19a8884008b4b4f99a8"
+    },
+    "source_utility_vs_suppression": {
+      "bytes": 42477,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/fig_source_utility_vs_suppression.svg",
+      "sha256": "05a78ba6e43ef736d4e0f8422d9cb3dbd38fdcaf72ef1eb6ae3d6669db7d84c2"
+    },
+    "suppression_distribution": {
+      "bytes": 40084,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/fig_suppression_distribution.svg",
+      "sha256": "4ed1fc840013a290595fd72a2df03cf5e48002638152a6929b08cc91c9e0e95f"
+    }
+  },
+  "python": {
+    "platform": "Linux-5.10.134-19.103.al8.x86_64-x86_64-with-glibc2.39",
+    "version": "3.13.13 | packaged by Anaconda, Inc. | (main, Apr 14 2026, 06:19:41) [GCC 14.3.0]"
+  },
+  "raw_path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/raw/e00b_full_records.jsonl",
+  "raw_record_count": 30,
+  "raw_sha256": "dceef1775ac83c3b8505642f21b85eb8cc332dad9a29a3ab0b8380a9bed436a2",
+  "schema_version": 1,
+  "source_file_sha256": {
+    "evaluation/provenance.py": "afafe2475468bf60469d421862a5c6b17eee52341766b0c01b81b24d8d09ff10",
+    "scripts/analyze_e00_tool_choice.py": "33f3507bfefa94a7c14d8ed1024cd3af1b1aef5546f5185a8afba49328d819c3"
+  },
+  "status": "ANALYSIS_COMPLETE"
+}

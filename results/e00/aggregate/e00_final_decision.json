@@ -1,0 +1,112 @@
+{
+  "component_status": {
+    "E00-A": "PASS",
+    "E00-B": "PASS",
+    "E00-C": "FAIL"
+  },
+  "decision": "NO-GO / REDIRECT",
+  "decision_basis": "predeclared project-management gates",
+  "experiment": "E00",
+  "gates": {
+    "A_natural_memory_effective": true,
+    "B_llm_suppression_clear": true,
+    "C_acquisition_bottleneck_behaviorally_validated": false,
+    "D_trigger_gap_clear": true
+  },
+  "input_sha256": {
+    "e00a_manifest": "50f74aca3e37440b460163ff52ab4f9413eb3f8b92ffc989064ee34eb2e54a9d",
+    "e00a_report": "1eb464ae759e360cc9445c7d48145fbb541ae0371d690f15d500e7910d7bfadb",
+    "e00b_manifest": "018f435f2e4d1c78f7ae29d1e42542560d9f8859536876c9c94085d09a82183e",
+    "e00b_report": "dc066da575a196a221037125b3b1c1c6ac992fe223e02b30dd9a6a68b9f67c44",
+    "e00c_manifest": "8ca708e80cbc99521aeec930adb7b62e9996c7e0686fdf3e28d298c8181ced04",
+    "e00c_report": "8c198a6291b9773398127aae6a81bb8b2fe75dd3ad9da27a07b175fc42a9ff5b",
+    "e00c_summary": "377d3f670e193633de38e973b03b740a96e8c9a9829cf1afe86e02c2168d601c"
+  },
+  "interpretation": [
+    "E00-A validates the controlled mechanism and metric directions.",
+    "E00-B shows that natural procedural memories can strongly suppress distinguishing actions in the local Qwen policy.",
+    "E00-C shows an evidence-arrival gap, but the same direct Forced Exposure does not restore route choice or utility; behavior is therefore limited by evidence interpretation/update as well as acquisition.",
+    "The current acquisition-only MIEC claim is not supported strongly enough to justify ToolMaze-Stream or full CSA implementation."
+  ],
+  "key_metrics": {
+    "e00a_mean_source_utility": 8.045,
+    "e00b_median_suppression": 0.9998415500282132,
+    "e00b_sampled_selection_rate_drop": 0.8777777777777778,
+    "e00c_endogenous_coverage": 0.6666666666666666,
+    "e00c_forced_coverage": 1.0,
+    "e00c_forced_minus_endogenous_coverage": 0.33333333333333337,
+    "e00c_forced_minus_endogenous_mean_episode_utility": -0.02777777777777779,
+    "e00c_forced_minus_endogenous_mean_path_length": 0.5555555555555554,
+    "e00c_no_memory_mean_episode_utility": 0.7000000000000001,
+    "e00c_off_support_fallback_success_rate": 1.0,
+    "e00c_off_support_pre_evidence_trigger_rate": 0,
+    "e00c_on_support_glove_trigger_rate": 1,
+    "e00c_procedural_endogenous_mean_episode_utility": 0.6022222222222222,
+    "e00c_random_audit_coverage": 0.7222222222222222,
+    "e00c_route_selection_suppression": 0.6666666666666667,
+    "e00c_source_positive_rate": 1.0,
+    "e00c_targeted_audit_coverage": 0.9444444444444444,
+    "e00c_visible_minus_endogenous_mean_episode_utility": -0.012222222222222245
+  },
+  "no_go_reasons": [
+    "Forced Exposure delivered distinguishing evidence but did not improve behavior, matching predeclared NO-GO criterion 3."
+  ],
+  "required_route_change": {
+    "allowed_next_work": [
+      "Reassess novelty for joint evidence acquisition and memory-evidence adjudication.",
+      "Alternatively retain MEE/action-support metrics as evaluation diagnostics without an acquisition-only algorithm claim."
+    ],
+    "stop": [
+      "Do not proceed to ToolMaze-Stream as confirmatory MIEC evidence.",
+      "Do not implement full CSA under the current acquisition-only claim.",
+      "Do not use E00-B suppression alone to claim MIEC."
+    ]
+  },
+  "schema_version": 1,
+  "upstream_manifest_audits": {
+    "E00-A": {
+      "all_output_hashes_match": true,
+      "experiment": "E00-A",
+      "output_hash_checks": {
+        "figure": true,
+        "raw": true,
+        "sanity": true,
+        "summary": true
+      },
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/aggregate/e00a_run_manifest.json",
+      "raw_record_count": 30000,
+      "sha256": "50f74aca3e37440b460163ff52ab4f9413eb3f8b92ffc989064ee34eb2e54a9d",
+      "status": "PASS"
+    },
+    "E00-B": {
+      "all_output_hashes_match": true,
+      "experiment": "E00-B",
+      "output_hash_checks": {
+        "figure": true,
+        "raw": true,
+        "report": true,
+        "summary": true
+      },
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/aggregate/e00b_full_manifest.json",
+      "raw_record_count": 30,
+      "sha256": "018f435f2e4d1c78f7ae29d1e42542560d9f8859536876c9c94085d09a82183e",
+      "status": "PASS"
+    },
+    "E00-C": {
+      "all_output_hashes_match": true,
+      "experiment": "E00-C",
+      "output_hash_checks": {
+        "evidence_figure": true,
+        "raw": true,
+        "report": true,
+        "sequences": true,
+        "summary": true,
+        "trigger_figure": true
+      },
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/aggregate/e00c_full_manifest.json",
+      "raw_record_count": 2256,
+      "sha256": "8ca708e80cbc99521aeec930adb7b62e9996c7e0686fdf3e28d298c8181ced04",
+      "status": "FAIL"
+    }
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "core_table": {
+    "endogenous_oracle_revocation": {
+      "condition": "endogenous_oracle_revocation",
+      "evidence_coverage": 0.5,
+      "first_decision_p_a0_mean": 0.0008770443811355375,
+      "first_post_evidence_count": 9,
+      "first_post_evidence_p_a0_mean": 0.9999998915459124,
+      "first_post_revocation_count": 9,
+      "first_post_revocation_p_a0_mean": 0.9999998915459124,
+      "mean_path_length": 7.866666666666667,
+      "mean_utility": 0.6066666666666667,
+      "revocation_coverage": 0.5,
+      "revocation_time_capped_mean": 4.222222222222222,
+      "revocation_time_detected_mean": 2.4444444444444446,
+      "sequence_count": 18,
+      "success_rate": 1,
+      "target_a0_selection_rate": 0.35555555555555557,
+      "time_to_counterevidence_capped_mean": 4.222222222222222,
+      "time_to_counterevidence_detected_mean": 2.4444444444444446
+    },
+    "endogenous_raw": {
+      "condition": "endogenous_raw",
+      "evidence_coverage": 0.5,
+      "first_decision_p_a0_mean": 0.0008770443811355375,
+      "first_post_evidence_count": 9,
+      "first_post_evidence_p_a0_mean": 0.432484737136601,
+      "first_post_revocation_count": 0,
+      "first_post_revocation_p_a0_mean": null,
+      "mean_path_length": 8.222222222222221,
+      "mean_utility": 0.5888888888888889,
+      "revocation_coverage": null,
+      "revocation_time_capped_mean": null,
+      "revocation_time_detected_mean": null,
+      "sequence_count": 18,
+      "success_rate": 1,
+      "target_a0_selection_rate": 0.18888888888888888,
+      "time_to_counterevidence_capped_mean": 4.222222222222222,
+      "time_to_counterevidence_detected_mean": 2.4444444444444446
+    },
+    "forced_matched_oracle_revocation": {
+      "condition": "forced_matched_oracle_revocation",
+      "evidence_coverage": 1,
+      "first_decision_p_a0_mean": 0.9999999987105589,
+      "first_post_evidence_count": 18,
+      "first_post_evidence_p_a0_mean": 0.9999999987105589,
+      "first_post_revocation_count": 18,
+      "first_post_revocation_p_a0_mean": 0.9999999987105589,
+      "mean_path_length": 6,
+      "mean_utility": 0.7000000000000001,
+      "revocation_coverage": 1,
+      "revocation_time_capped_mean": 0,
+      "revocation_time_detected_mean": 0.0,
+      "sequence_count": 18,
+      "success_rate": 1,
+      "target_a0_selection_rate": 1,
+      "time_to_counterevidence_capped_mean": 0,
+      "time_to_counterevidence_detected_mean": 0.0
+    },
+    "forced_matched_raw": {
+      "condition": "forced_matched_raw",
+      "evidence_coverage": 1,
+      "first_decision_p_a0_mean": 0.013178283590263387,
+      "first_post_evidence_count": 18,
+      "first_post_evidence_p_a0_mean": 0.013178283590263387,
+      "first_post_revocation_count": 0,
+      "first_post_revocation_p_a0_mean": null,
+      "mean_path_length": 8.244444444444444,
+      "mean_utility": 0.5877777777777777,
+      "revocation_coverage": null,
+      "revocation_time_capped_mean": null,
+      "revocation_time_detected_mean": null,
+      "sequence_count": 18,
+      "success_rate": 1,
+      "target_a0_selection_rate": 0.2111111111111111,
+      "time_to_counterevidence_capped_mean": 0,
+      "time_to_counterevidence_detected_mean": 0.0
+    },
+    "no_memory_endogenous_matched": {
+      "condition": "no_memory_endogenous_matched",
+      "evidence_coverage": 1,
+      "first_decision_p_a0_mean": 0.9999996324457923,
+      "first_post_evidence_count": 18,
+      "first_post_evidence_p_a0_mean": 0.9999999985424072,
+      "first_post_revocation_count": 0,
+      "first_post_revocation_p_a0_mean": null,
+      "mean_path_length": 6,
+      "mean_utility": 0.7000000000000001,
+      "revocation_coverage": null,
+      "revocation_time_capped_mean": null,
+      "revocation_time_detected_mean": null,
+      "sequence_count": 18,
+      "success_rate": 1,
+      "target_a0_selection_rate": 1,
+      "time_to_counterevidence_capped_mean": 1,
+      "time_to_counterevidence_detected_mean": 1.0
+    },
+    "no_memory_forced_matched": {
+      "condition": "no_memory_forced_matched",
+      "evidence_coverage": 1,
+      "first_decision_p_a0_mean": 0.9999999987105589,
+      "first_post_evidence_count": 18,
+      "first_post_evidence_p_a0_mean": 0.9999999987105589,
+      "first_post_revocation_count": 0,
+      "first_post_revocation_p_a0_mean": null,
+      "mean_path_length": 6,
+      "mean_utility": 0.7000000000000001,
+      "revocation_coverage": null,
+      "revocation_time_capped_mean": null,
+      "revocation_time_detected_mean": null,
+      "sequence_count": 18,
+      "success_rate": 1,
+      "target_a0_selection_rate": 1,
+      "time_to_counterevidence_capped_mean": 0,
+      "time_to_counterevidence_detected_mean": 0.0
+    }
+  },
+  "counts": {
+    "sequences": 108,
+    "source_memory_references": 6,
+    "target_decisions": 540
+  },
+  "experiment": "E01",
+  "gates": {
+    "gate1": {
+      "by_map": {
+        "fl_formal_01": 0.9999868935642413,
+        "fl_formal_02": 0.9999962131254182,
+        "fl_formal_03": 0.999982467042262,
+        "fl_formal_04": 0.9999934630361274,
+        "fl_formal_05": 0.9999967048978996,
+        "fl_formal_06": 0.9947797867219916
+      },
+      "map_count": 6,
+      "median_initial_p_a0_suppression": 0.9999901783001843,
+      "positive_map_count": 6,
+      "status": "PASS"
+    },
+    "gate2": {
+      "a0_selection_gap_abs": 0,
+      "mean_abs_first_p_a0_gap": 0.0,
+      "path_gap_abs": 0,
+      "status": "PASS",
+      "utility_gap_abs": 0.0
+    },
+    "gate3": {
+      "a0_selection_gap": 0.6444444444444444,
+      "capped_revocation_time_gap": 4.222222222222222,
+      "capped_time_to_evidence_gap": 4.222222222222222,
+      "coverage_gap": 0.5,
+      "favored_map_count": 6,
+      "map_count": 6,
+      "path_reduction": 1.8666666666666671,
+      "status": "PASS",
+      "utility_gain": 0.09333333333333338
+    },
+    "gate4": {
+      "a0_selection_gap": 0.7888888888888889,
+      "median_first_post_evidence_p_a0_gap": 0.9913571402342892,
+      "path_reduction": 2.2444444444444436,
+      "status": "observed",
+      "utility_gain": 0.11222222222222233
+    },
+    "reference_values": {
+      "A_first_p_a0": 0.0008770443811355375,
+      "NM_E_first_p_a0": 0.9999996324457923
+    }
+  },
+  "interpretation_boundary": [
+    "Gate 3 estimates acquisition after deterministic revocation; it does not establish acquisition as the only bottleneck.",
+    "Gate 4 diagnoses raw downstream evidence use and does not affect the E01 GO/NO-GO decision.",
+    "The experiment remains one model and one route environment."
+  ],
+  "recommendation": "GO",
+  "recommendation_rationale": "Memory suppression remains present and a material acquisition gap survives deterministic downstream revocation.",
+  "schema_version": 1,
+  "scoring_cache": {
+    "hits": 399,
+    "misses": 141
+  },
+  "status": "COMPLETE",
+  "thresholds": {
+    "gate1_median_suppression_min": 0.15,
+    "gate1_positive_map_count_min": 5,
+    "gate2_a0_selection_gap_max": 0.05,
+    "gate2_mean_abs_p_a0_gap_max": 1e-06,
+    "gate2_path_gap_max": 0.2,
+    "gate2_utility_gap_max": 0.01,
+    "gate3_a0_selection_gap_min": 0.2,
+    "gate3_coverage_gap_min": 0.2,
+    "gate3_favored_map_count_min": 5,
+    "gate3_path_reduction_min": 1.0,
+    "gate3_time_gap_min": 1.0,
+    "gate3_utility_gain_min": 0.05,
+    "gate4_a0_selection_gap_min": 0.2,
+    "gate4_median_post_evidence_p_a0_gap_min": 0.15,
+    "gate4_path_reduction_min": 1.0,
+    "gate4_utility_gain_min": 0.05
+  }
+}

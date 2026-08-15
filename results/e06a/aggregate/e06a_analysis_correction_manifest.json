@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "experiment": "E06-A-analysis-correction",
+  "status": "PASS_ANALYSIS_ONLY_CORRECTION",
+  "detected_after_initial_aggregation": true,
+  "model_rerun": false,
+  "raw_changed": false,
+  "config_or_gate_changed": false,
+  "decision_changed": false,
+  "reason": "Initial aggregate compared E05 sequential audit no-drift outcomes against E04 empty-history Static Memory instead of the exact E05 paired no-audit shadow.",
+  "scope": "Only the E06 metric comparator for reused E05 B2/B3 no-drift records changed.",
+  "pre_correction": {
+    "metrics_sha256": "9aaf4d9a22e4478a096046b00c48b6dbeec49d0b31e83125d1f75557df1474b0",
+    "report_sha256": "ad05a9f0e9eccae8dabb3aea037c4e19aee6307204f253ee7d6720080cfdc3d3",
+    "random_audit_pooled_no_drift_loss": 0.1515151515151515
+  },
+  "post_correction": {
+    "metrics_sha256": "1e9e6d6795c09c92f3e25d9bbbc2efd217790371fa7c5e9c1b4019a52cd51aec",
+    "analyzer_sha256": "3ae1569858032574a46c380838929b711e44c983cb7aaf7cc41d9fa3d54f366e",
+    "report_sha256": "0395c2667d5b0a757677549787ba00408adf81de5e991335ce4f1b2048f7b0af",
+    "random_audit_pooled_no_drift_loss": 0.01818181818181818
+  },
+  "regression_tests": {
+    "passed": 99,
+    "failed": 0
+  }
+}

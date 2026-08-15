@@ -1,0 +1,12 @@
+{
+  "experiment": "E03-C-screening",
+  "protocol": "configs/e03c/protocol.json",
+  "model_key": "llama",
+  "model_id": "/mnt/liyang/LLMs/Meta-Llama-3.1-8B-Instruct",
+  "device": "cuda:1",
+  "outputs": {
+    "raw": "results/e03c/screening/e03c_llama_screening.jsonl",
+    "report": "results/e03c/screening/e03c_llama_screening_report.json",
+    "manifest": "results/e03c/screening/e03c_llama_screening_manifest.json"
+  }
+}

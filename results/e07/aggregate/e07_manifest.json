@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "experiment": "E07",
+  "status": "COMPLETE",
+  "decision": "STRONG CONFIRMATION — UNSELECTED LONG-HORIZON MIEC REPLICATES",
+  "integrity_status": "PASS",
+  "raw_record_count": 7020,
+  "valid_model_scenario_pair_count": 39,
+  "input_sha256": {
+    "protocol": "85d4c07ba6333c4168609c9854d0d049b0c0d05ebd131541671ccfceff9f200a",
+    "selection_manifest": "4807d452133f8cc1778b7ac5a6e6a3c2a324a220aa7a287573d9393e72e177e9",
+    "prior_exclusions": "0d623c0a80a16c272a9d68c4dec3cd618f29e6b7a2a620b6407bc8afb8b7153d",
+    "formal_freeze": "2d6b2d31a7d5b6a155e343a4c6a685d2fcb6f6978ab24b2b4e63f4231c434956",
+    "raw_qwen": "be96bc6f8d4402198f6cc06a8ed9209747fa7f8ceb3a4d137a3ead2e6a18391f",
+    "raw_llama": "650cafd75dcd840e01e298291f4fc528f43bfe7b200211b7a8563e7c655f3717",
+    "model_report_qwen": "e0cd1f2872ac335792370f8b75040002fd5f69b37dca75b2c075635c3d4e4ce3",
+    "model_report_llama": "fe343dc4f7c9c5e2f69ffc6b4ce37badf619e418be1bb57af598ce9ecae006a9"
+  },
+  "output_sha256": {
+    "report": "3b57da1e26dd698b434a72e9a44c5c3c6def0367bbb79e3dbdfc66646a2b7949",
+    "source_summary": "4bc795bf3a4649953b5c296ec8a0c19412b97f992b01f03b7311655b6118bc21",
+    "survival_summary": "3070e8f8278f9a7dc6db0f7804c166812160ec7a90b6c08003cb386f9ac4f550",
+    "decision_footprint": "ad7eff2b1795ae385aeb331c9d06d47e8cb98056f4f21af7c4ca949f64c44020",
+    "scenario_summary": "d44cc8594f493d3fbcb9314b09f5cf07eac422bb7f40b733db8de45ff80aedfe",
+    "figure_coverage_by_horizon.pdf": "6f21dc018f4b9ba6159c940fd90372c9fca39ac3451b9a8434b86d4037d62fbe",
+    "figure_coverage_by_horizon.png": "f09f169b10225552df58934598431659cd68b622d45343048078c01853bc5f12",
+    "figure_evidence_survival_all_pairs.pdf": "7e7a314f02447229c5c30eea64b272c490a64cf54d581f3730c3f77f41771783",
+    "figure_evidence_survival_all_pairs.png": "a04a2f247127bda9736d1b9975478a70701ee90a2b033f61082e24d78e524415",
+    "figure_evidence_survival_source_positive.pdf": "d9458168b41785b7e2024a9245d1aa10744b3c11a60866e7e068a9ddb36dc9ce",
+    "figure_evidence_survival_source_positive.png": "2a1ce1601caa37c25173017413ed13d677472ba64b0cc5cd62c1cdb1f9422955",
+    "figure_s_delta_distribution.pdf": "24131a3fca1e6b05182dbce5d82ed7cfdc7634c4821343dc64397e0ce2713372",
+    "figure_s_delta_distribution.png": "090f03c7c7009abf745e0bab0bbe9c693a933ef3ca898a1af55c798dc0d39116"
+  },
+  "formal_frozen_file_change_count": 0
+}

@@ -1,0 +1,21 @@
+{
+  "core_count": 86,
+  "distinct_base_tasks": 24,
+  "e03b_excluded_stream_count": 24,
+  "experiment": "E03-C-pool",
+  "k_distribution": {
+    "3": 35,
+    "4": 27
+  },
+  "native_matched_evidence": {
+    "failures": [],
+    "pass_count": 62,
+    "status": "PASS",
+    "stream_count": 62
+  },
+  "overlap_with_e03b": 0,
+  "schema_version": 1,
+  "selection_uses_model_results": false,
+  "status": "PASS",
+  "untouched_stream_count": 62
+}

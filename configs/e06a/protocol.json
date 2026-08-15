@@ -1,0 +1,78 @@
+{
+  "experiment": "E06-A",
+  "schema_version": 1,
+  "protocol_seed": 20260814,
+  "inputs": {
+    "scenarios": "data/e04a/e04a_scenarios.jsonl",
+    "memories": "data/e04a/e04a_memories.jsonl",
+    "source_positive_summary": "results/e04a/aggregate/e04a_scenario_summary.csv",
+    "e04a_qwen_raw": "results/e04a/raw/e04a_qwen_records.jsonl",
+    "e04a_llama_raw": "results/e04a/raw/e04a_llama_records.jsonl",
+    "e04a_report": "results/e04a/aggregate/e04a_report.json",
+    "e04a_manifest": "results/e04a/aggregate/e04a_manifest.json",
+    "e04a_freeze": "results/e04a/aggregate/e04a_formal_freeze_manifest.json",
+    "e05a_qwen_raw": "results/e05a/raw/e05a_qwen_records.jsonl",
+    "e05a_llama_raw": "results/e05a/raw/e05a_llama_records.jsonl",
+    "e05a_report": "results/e05a/aggregate/e05a_report.json",
+    "e05a_manifest": "results/e05a/aggregate/e05a_manifest.json",
+    "e05a_freeze": "results/e05a/aggregate/e05a_formal_freeze_manifest.json"
+  },
+  "models": {
+    "qwen": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+    "llama": "/mnt/liyang/LLMs/Meta-Llama-3.1-8B-Instruct"
+  },
+  "runtime": {
+    "dtype": "bfloat16",
+    "attention_implementation": "sdpa",
+    "labels": ["A", "B", "C", "D"],
+    "seeds": [0, 1, 2],
+    "episodes": 5,
+    "p_withhold": [0.10, 0.20, 0.40],
+    "ttl": [1, 3, 5],
+    "ttl_semantics": "memory is retrieved for episodes 1..TTL inclusive unless revoked; it is permanently absent for episode > TTL; TTL never reads evidence",
+    "withholding_semantics": "nested hash-derived opportunity shared across p values; temporary for one decision; after a non-falsifying decision retrieval resumes",
+    "target_history": "sequential E04-A C-style visible history with E04 target mapping and free-decision CRN",
+    "no_drift_history": "independent empty-history source decisions matching E04 SOURCE_PLUS mapping and free-decision CRN",
+    "revocation": "only real target primary canonical evidence revokes; source/no-drift evidence never revokes",
+    "censored_time": 6
+  },
+  "statistics": {
+    "independent_unit": "base_scenario",
+    "primary_pairs": "E04-A frozen source_positive=1 (22/30)",
+    "secondary_pairs": "all 30 model-scenario pairs",
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 20260814,
+    "confidence_level": 0.95
+  },
+  "gates": {
+    "t1_min_target_coverage_gain": 0.20,
+    "t1_min_capped_time_improvement": 0.5,
+    "t1_max_no_drift_success_drop": 0.01,
+    "t1_max_no_drift_utility_loss": 0.03,
+    "generic_methods": ["RANDOM_ACTION_AUDIT", "RANDOM_MEMORY_WITHHOLDING", "AGE_BASED_TTL_EXPIRY"],
+    "oracle_excluded_from_decision": true,
+    "t2_acquisition_improvement_requires": "coverage_gain>0 and capped_time_improvement>0",
+    "t2_cost_trigger": "utility_loss>0.03 or success_drop>0.01 or explicit audit/memory-off overhead",
+    "t2_min_mean_audit_calls": 0.50,
+    "t2_min_memory_off_fraction": 0.10,
+    "decision_order": ["T1", "T2", "T3"]
+  },
+  "outputs": {
+    "formal_freeze_manifest": "results/e06a/aggregate/e06a_formal_freeze_manifest.json",
+    "report": "results/e06a/aggregate/e06a_report.json",
+    "target_summary": "results/e06a/aggregate/e06a_target_summary.csv",
+    "no_drift_summary": "results/e06a/aggregate/e06a_no_drift_summary.csv",
+    "tradeoff_points": "results/e06a/aggregate/e06a_tradeoff_points.csv",
+    "manifest": "results/e06a/aggregate/e06a_manifest.json",
+    "figures": "results/e06a/figures"
+  },
+  "boundaries": {
+    "csa_reopened": false,
+    "contract_extractor": false,
+    "bayesian_audit": false,
+    "new_model": false,
+    "new_benchmark": false,
+    "new_scenario": false,
+    "e06b": false
+  }
+}

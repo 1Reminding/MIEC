@@ -1,0 +1,35 @@
+{
+  "experiment": "E00-A",
+  "schema_version": 1,
+  "seed": 20260810,
+  "parameters": {
+    "k_values": [2, 4, 8, 16, 32],
+    "source_steps": 20,
+    "target_steps": 100,
+    "exploration_budgets": [0.01, 0.05, 0.1],
+    "evidence_success_probabilities": [1.0, 0.8],
+    "replicates": 200
+  },
+  "environment": {
+    "source_a0_success_probability": 0.2,
+    "success_reward": 1.0,
+    "failure_reward": 0.0,
+    "fallback_reward": 0.6,
+    "distractor_reward": 0.3
+  },
+  "methods": [
+    "no_memory",
+    "deterministic_memory",
+    "epsilon_random_exploration",
+    "periodic_revalidation",
+    "oracle_targeted_audit"
+  ],
+  "outputs": {
+    "root": "results/e00",
+    "raw_file": "raw/e00a_micro_runs.jsonl",
+    "summary_file": "aggregate/e00a_micro_summary.csv",
+    "sanity_file": "aggregate/e00a_sanity_report.json",
+    "figure_file": "fig_k_scaling.png",
+    "manifest_file": "aggregate/e00a_run_manifest.json"
+  }
+}

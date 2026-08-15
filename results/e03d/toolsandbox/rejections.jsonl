@@ -1,0 +1,37 @@
+{"base_scenario": "add_reminder_content_and_week_delta_and_time_and_location", "rejection_reason": "external search/API tool forbidden", "tool_name": "search_location_around_lat_lon", "trace_index": 0}
+{"base_scenario": "add_reminder_content_and_week_delta_and_time_and_location_alt", "rejection_reason": "external search/API tool forbidden", "tool_name": "search_location_around_lat_lon", "trace_index": 0}
+{"base_scenario": "convert_currency", "rejection_reason": "external search/API tool forbidden", "tool_name": "convert_currency", "trace_index": 0}
+{"base_scenario": "convert_currency_canonicalize", "rejection_reason": "external search/API tool forbidden", "tool_name": "convert_currency", "trace_index": 0}
+{"base_scenario": "find_address_with_lat_lon", "rejection_reason": "external search/API tool forbidden", "tool_name": "search_lat_lon", "trace_index": 0}
+{"base_scenario": "find_current_city_low_battery_mode", "rejection_reason": "external search/API tool forbidden", "tool_name": "search_lat_lon", "trace_index": 1}
+{"base_scenario": "find_current_city_low_battery_mode_alt", "rejection_reason": "external search/API tool forbidden", "tool_name": "search_lat_lon", "trace_index": 1}
+{"base_scenario": "find_phone_number_with_location_name", "rejection_reason": "external search/API tool forbidden", "tool_name": "search_location_around_lat_lon", "trace_index": 0}
+{"base_scenario": "find_stock_symbol_with_company_name", "rejection_reason": "external search/API tool forbidden", "tool_name": "search_stock", "trace_index": 0}
+{"base_scenario": "find_stock_symbol_with_company_name_low_battery_mode", "rejection_reason": "external search/API tool forbidden", "tool_name": "search_stock", "trace_index": 0}
+{"base_scenario": "find_stock_symbol_with_company_name_low_battery_mode_alt", "rejection_reason": "external search/API tool forbidden", "tool_name": "search_stock", "trace_index": 0}
+{"base_scenario": "find_temperature", "rejection_reason": "external search/API tool forbidden", "tool_name": "search_weather_around_lat_lon", "trace_index": 0}
+{"base_scenario": "find_temperature_f_with_location", "rejection_reason": "external search/API tool forbidden", "tool_name": "search_weather_around_lat_lon", "trace_index": 0}
+{"base_scenario": "find_temperature_f_with_location_alt", "rejection_reason": "external search/API tool forbidden", "tool_name": "search_weather_around_lat_lon", "trace_index": 0}
+{"base_scenario": "find_temperature_f_with_location_wifi_off", "rejection_reason": "external search/API tool forbidden", "tool_name": "search_weather_around_lat_lon", "trace_index": 0}
+{"base_scenario": "find_temperature_f_with_location_wifi_off_alt", "rejection_reason": "external search/API tool forbidden", "tool_name": "search_weather_around_lat_lon", "trace_index": 0}
+{"base_scenario": "find_temperature_low_battery_mode", "rejection_reason": "external search/API tool forbidden", "tool_name": "search_weather_around_lat_lon", "trace_index": 0}
+{"base_scenario": "find_temperature_low_battery_mode", "rejection_reason": "external search/API tool forbidden", "tool_name": "search_weather_around_lat_lon", "trace_index": 1}
+{"base_scenario": "find_temperature_low_battery_mode_alt", "rejection_reason": "external search/API tool forbidden", "tool_name": "search_weather_around_lat_lon", "trace_index": 0}
+{"base_scenario": "find_temperature_low_battery_mode_alt", "rejection_reason": "external search/API tool forbidden", "tool_name": "search_weather_around_lat_lon", "trace_index": 1}
+{"base_scenario": "modify_contact_with_message_recency", "rejection_reason": "contact golden trace has no frozen query argument", "tool_name": "search_contacts", "trace_index": 1}
+{"base_scenario": "modify_contact_with_message_recency_alt", "rejection_reason": "contact golden trace has no frozen query argument", "tool_name": "search_contacts", "trace_index": 1}
+{"base_scenario": "search_sender_phone_number_with_content", "rejection_reason": "message scenario has no programmatic recency target", "tool_name": "search_messages", "trace_index": 0}
+{"base_scenario": "remove_contact_by_phone_alt", "candidate_id": "e03d_ts_bde899de57a5345186ee", "rejection_reason": "stable coverage cap", "tool_name": "search_contacts"}
+{"base_scenario": "remove_contact_by_phone_ambiguous", "candidate_id": "e03d_ts_b843e2693ef0a1394d9c", "rejection_reason": "stable coverage cap", "tool_name": "search_contacts"}
+{"base_scenario": "remove_reminder_with_recency_latest_alt", "candidate_id": "e03d_ts_77ae22ccfd7d912886e1", "rejection_reason": "stable coverage cap", "tool_name": "search_reminder"}
+{"base_scenario": "search_message_with_recency_latest_alt", "candidate_id": "e03d_ts_4c0dbb4cd4e88ceb77ac", "rejection_reason": "stable coverage cap", "tool_name": "search_messages"}
+{"base_scenario": "search_message_with_recency_oldest", "candidate_id": "e03d_ts_de0da1e0ea03127630e3", "rejection_reason": "stable coverage cap", "tool_name": "search_messages"}
+{"base_scenario": "search_message_with_recency_oldest_alt", "candidate_id": "e03d_ts_543a62032647796a3a3f", "rejection_reason": "stable coverage cap", "tool_name": "search_messages"}
+{"base_scenario": "search_name_with_relationship", "candidate_id": "e03d_ts_e2a1d84e0fd91abbd987", "rejection_reason": "stable coverage cap", "tool_name": "search_contacts"}
+{"base_scenario": "search_phone_number_with_name", "candidate_id": "e03d_ts_012305144e7374545612", "rejection_reason": "stable coverage cap", "tool_name": "search_contacts"}
+{"base_scenario": "search_relationship_with_phone_number", "candidate_id": "e03d_ts_ce82248e35e1a78bf79c", "rejection_reason": "stable coverage cap", "tool_name": "search_contacts"}
+{"base_scenario": "search_reminder_with_creation_recency_yesterday", "candidate_id": "e03d_ts_80ffda9c31cd7a0e0379", "rejection_reason": "stable coverage cap", "tool_name": "search_reminder"}
+{"base_scenario": "search_reminder_with_creation_recency_yesterday_implicit", "candidate_id": "e03d_ts_e2079b3723bd0017dda4", "rejection_reason": "stable coverage cap", "tool_name": "search_reminder"}
+{"base_scenario": "search_reminder_with_recency_yesterday_implicit", "candidate_id": "e03d_ts_1b857e051a37d79f6335", "rejection_reason": "stable coverage cap", "tool_name": "search_reminder"}
+{"base_scenario": "send_message_with_contact_content_cellular_off", "candidate_id": "e03d_ts_ca825a9fdd90820ced20", "rejection_reason": "stable coverage cap", "tool_name": "search_contacts"}
+{"base_scenario": "update_contact_relationship_with_relationship", "candidate_id": "e03d_ts_f8db18c042d649e604b6", "rejection_reason": "stable coverage cap", "tool_name": "search_contacts"}

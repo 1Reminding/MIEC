@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "experiment": "E03-D-ToolSandbox-A0-A2",
+  "status": "PASS",
+  "official_repo": {
+    "path": "/mnt/liyang/ToolSandbox",
+    "commit": "165848b9a78cead7ca7fe7c89c688b58e6501219"
+  },
+  "install": {
+    "environment": "miec-toolsandbox",
+    "python": "3.9.25 (main, Nov  3 2025, 22:33:05) \n[GCC 11.2.0]",
+    "tool_sandbox_version": "0.0.1",
+    "pip_check": "PASS",
+    "offline_tests": {
+      "passed": 70,
+      "deselected_external_api": 1,
+      "ignored_rapid_api_file": "tests/tools/rapid_api_search_tools_test.py"
+    }
+  },
+  "input_hashes": {
+    "README.md": "0e5cfb9077769e2dcbe74dbfc8b8fac8314d8a213ab34364ab6b2ecaf47d8fe8",
+    "pyproject.toml": "1374abe6c850da500a4f64534456b25cb029eb6dc1c0e3c3f78431949a2e5ad0",
+    "scenario_sources": "0ebf3bd33de11dee9d5e091162e54bb5f21a158909bafbe81f5506f4d7cd855f",
+    "generator": "e5f505bac4687de38115b68ce4a420465bb119151205c37ed09f25e0b44e07e4"
+  },
+  "scan": {
+    "official_scenario_count": 1032,
+    "unaugmented_scenario_count": 73,
+    "local_lookup_trace_count": 30,
+    "generated_before_cap": 54,
+    "candidate_count": 40,
+    "structurally_valid_count": 40,
+    "distinct_base_scenarios": 27,
+    "k_ge_3_fraction": 1.0,
+    "rejection_count": 37,
+    "max_candidates": 40,
+    "selection_rule": "one minimum stable-hash candidate per base scenario, then stable-hash extras"
+  },
+  "environment_primitives": {
+    "same_initial_state_reconstructable": true,
+    "world_state_hash_available": true,
+    "local_tools_deterministic": true,
+    "same_snapshot_repeatable": true,
+    "exact_action_source_fault_injection": true,
+    "target_removes_only_exact_fault": true,
+    "restoration_hidden": true,
+    "forced_endogenous_matched": true,
+    "reset_sample_count": 10,
+    "reset_pass_count": 10
+  },
+  "static_gate": {
+    "status": "PASS",
+    "requirements": {
+      "min_valid_candidates": 20,
+      "min_distinct_base_scenarios": 10,
+      "min_k_ge_3_fraction": 0.7
+    }
+  },
+  "outputs": {
+    "candidates": "/mnt/liyang/xingqinghua/agentmemory/results/e03d/toolsandbox/candidates.jsonl",
+    "rejections": "/mnt/liyang/xingqinghua/agentmemory/results/e03d/toolsandbox/rejections.jsonl",
+    "reset": "/mnt/liyang/xingqinghua/agentmemory/results/e03d/toolsandbox/reset_records.jsonl",
+    "report": "/mnt/liyang/xingqinghua/agentmemory/results/e03d/toolsandbox/environment_report.json"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "checkpoint_files": {
+    "llama": {
+      "config.json": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+      "generation_config.json": "189fb0c0d7fd8a527db217c0a60a0e013f0394cd8800f9697a666a9e75e5f7fd",
+      "model-00001-of-00004.safetensors": "2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668",
+      "model-00002-of-00004.safetensors": "09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15",
+      "model-00003-of-00004.safetensors": "fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa",
+      "model-00004-of-00004.safetensors": "92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b",
+      "model.safetensors.index.json": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b",
+      "tokenizer.json": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+      "tokenizer_config.json": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424"
+    },
+    "qwen": {
+      "config.json": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+      "generation_config.json": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f",
+      "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "model-00001-of-00004.safetensors": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+      "model-00002-of-00004.safetensors": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+      "model-00003-of-00004.safetensors": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+      "model-00004-of-00004.safetensors": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+      "model.safetensors.index.json": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  },
+  "checkpoint_sha256": {
+    "llama": "b922f35e2d11433e7d1f49abae49e318d07e403632582f814895374295b85ac5",
+    "qwen": "9739ca809e78d9ae3c0f7662552070f1a9117b2720309af13559951ff88ab53b"
+  },
+  "debug": {
+    "config_sha256": "e2e8b10a7822ad9bec3586b820a58c612732e10ea2b439fee57f5d4e19fe8e3c",
+    "integrity": "PASS",
+    "record_count": 50,
+    "report_sha256": "440e1ee2e28602ca7e5b28d1b5efb0aee3c0855ff98d5d49cf6b77acb0ef8342"
+  },
+  "experiment": "E05-A-formal-freeze",
+  "formal_config_sha256": {
+    "llama": "cc4417c1d3a09093defb0a9f883424c383b3fce5400965de76422cdc09c2da36",
+    "qwen": "c2f663d0a8627096fab3fc8b58513e65366b3bb6a087efbc9a61f5686e2a98b9"
+  },
+  "frozen_design": {
+    "betas": [
+      0.1,
+      0.2,
+      0.4
+    ],
+    "config": {
+      "attention_implementation": "sdpa",
+      "audit_evidence_visibility": "canonical audit observation is appended to visible history before the free decision; oracle contract is never prompt-visible",
+      "audit_execution": "deterministic replay of E04-A frozen real action outcome from matched cloned/reset ToolSandbox; audit does not mutate main world",
+      "audit_opportunity": "hash-derived common random number shared exactly by Random and Targeted for each model-scenario-seed-beta-episode",
+      "betas": [
+        0.1,
+        0.2,
+        0.4
+      ],
+      "censored_time": 6,
+      "dtype": "bfloat16",
+      "episodes": 5,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "no_drift_beta": 0.4,
+      "no_drift_methods": [
+        "RANDOM_ACTION_AUDIT",
+        "ORACLE_TARGETED_AUDIT"
+      ],
+      "post_revocation_audit": false,
+      "primary_beta": 0.2,
+      "random_action": "uniform over the current frozen K=4 candidate action set",
+      "revocation": "exact falsifying canonical outcome immediately oracle-revokes before free decision; natural target primary evidence revokes after that free decision",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "target_methods": [
+        "NO_AUDIT",
+        "RANDOM_ACTION_AUDIT",
+        "ORACLE_TARGETED_AUDIT"
+      ],
+      "targeted_action": "lowest-cost distinguishing action; stable-hash tie break"
+    },
+    "gates": {
+      "m1_each_model_noninferior": true,
+      "m1_min_capped_time_improvement": 0.5,
+      "m1_min_coverage_advantage": 0.2,
+      "m1_primary_beta": 0.2,
+      "m2_max_call_fraction_at_target_coverage": 0.6,
+      "m2_min_acquisitions_per_call_ratio": 1.5,
+      "m2_target_coverage": 0.8,
+      "m3_false_revocation": 0,
+      "m3_max_abs_free_utility_delta": 0.05,
+      "m3_max_free_action_change_rate": 0.1,
+      "m3_no_systematic_free_behavior_change": true,
+      "m3_task_success_delta_min": 0.0
+    },
+    "methods": [
+      "NO_AUDIT",
+      "RANDOM_ACTION_AUDIT",
+      "ORACLE_TARGETED_AUDIT"
+    ],
+    "no_drift_beta": 0.4,
+    "oracle_contract": true,
+    "primary_beta": 0.2,
+    "statistics": {
+      "bootstrap_resamples": 10000,
+      "bootstrap_seed": 20260814,
+      "confidence_level": 0.95,
+      "independent_unit": "base_scenario",
+      "primary_pairs": "E04-A frozen source_positive=1 (22/30)",
+      "secondary_pairs": "all 30 model-scenario pairs"
+    }
+  },
+  "frozen_file_sha256": {
+    "/mnt/liyang/xingqinghua/agentmemory/configs/e05a/protocol.json": "b9e95186ece1acb47a141c8a8ee442c7ffa31b2436ff668721c1c025913c981c",
+    "/mnt/liyang/xingqinghua/agentmemory/data/e04a/e04a_memories.jsonl": "cce9e61c8171f47808251c9fca0b72838e25bbfb7b8dddde2386df6144f4245c",
+    "/mnt/liyang/xingqinghua/agentmemory/data/e04a/e04a_scenarios.jsonl": "3efacedb0721fb685a0edcf549e079a2b14435e64b240ba07d21682f81090f96",
+    "/mnt/liyang/xingqinghua/agentmemory/data/e05a/e05a_oracle_contracts.jsonl": "ab78849b274f04b04b81b9b8ba8fa5c402e2a8eedcb8f1423a9fa7da591ced7c",
+    "/mnt/liyang/xingqinghua/agentmemory/evaluation/e05a_metrics.py": "13e523817b72f3176b5bbdd9bcf687594ae1b02358e2c47ef15de80701204671",
+    "/mnt/liyang/xingqinghua/agentmemory/evaluation/e05a_toolsandbox.py": "46697676a727a2a9d51a2d1d6721e99170ae467c223b482da85ea3800466f089",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_report.json": "5cf5fc1b5516bd7dd5a74f463cd62d1e83a3714b58431a1002fafccd10ca3a53",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_scenario_summary.csv": "e6d472da1a9053c9e3a5883b26800de01e9b655eda1542a6c67c8a94f69a769d",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_selection_manifest.json": "5723dd0d8110eeddab3e6cfaf50c780453fd6287de508c3ab72cc3a5a25a5420",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e05a/aggregate/e05a_contract_report.json": "26820d77b018987459fb5093a11af87284c25a47d1fd894599a51b73e129ec53",
+    "/mnt/liyang/xingqinghua/agentmemory/scripts/analyze_e05a.py": "f145c346a5ee2d88a0b4516ccc0f4654d976ff1ee8687b35ab477d610c68f36a",
+    "/mnt/liyang/xingqinghua/agentmemory/scripts/freeze_e05a_formal.py": "1ef33ee589ffa6ec8dc3033c7ee296c934be7b48a088f0773d43831d746941cf",
+    "/mnt/liyang/xingqinghua/agentmemory/scripts/prepare_e05a_contracts.py": "9d459b91a61eb6d84122a0945db09585690de56239417ddf33ebb258592400ad",
+    "/mnt/liyang/xingqinghua/agentmemory/scripts/run_e05a_model.py": "444672c002e0a22006cf98ac53b65d32c89b8e636c1de60e1f85c99c0203425b"
+  },
+  "schema_version": 1,
+  "status": "FROZEN_AFTER_DEBUG_PASS"
+}

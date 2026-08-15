@@ -1,0 +1,29 @@
+{
+  "by_model": {
+    "llama": {
+      "candidate_count": 12,
+      "source_positive_count": 11,
+      "source_positive_rate": 0.9166666666666666
+    },
+    "qwen": {
+      "candidate_count": 12,
+      "source_positive_count": 12,
+      "source_positive_rate": 1.0
+    }
+  },
+  "experiment": "E03-D-ToolSandbox-TS-M",
+  "gate": {
+    "min_source_positive_rate_each_model": 0.7,
+    "name": "TS-M",
+    "status": "PASS"
+  },
+  "input_hashes": {
+    "environment": "264e49bed8402c8b2313ef896a247a9f240a2aab8bf58a2c388ce816d84807f8",
+    "llama_memory_report": "d884a63a58ce95798236e8ea10806c11e522ad752b8acb44777e058bf984f3a3",
+    "protocol": "e108d5339fbec9d21870a6d5c1966968d2dd3b7f307aca00dc83b5c985304c4f",
+    "qwen_memory_report": "caf9b8f27c499006111e93b5906ab59ff5b9abd810fbbff5754677ca7b2988a8",
+    "screening": "06386a28273fbfa5b93d7eb1aaef3b3c516611195c53de9af5023143b164909b"
+  },
+  "schema_version": 1,
+  "status": "PASS"
+}

@@ -1,0 +1,11 @@
+{
+  "experiment": "E04-A-memory",
+  "protocol": "configs/e04a/protocol.json",
+  "model_key": "llama",
+  "model_id": "/mnt/liyang/LLMs/Meta-Llama-3.1-8B-Instruct",
+  "device": "cuda:1",
+  "outputs": {
+    "memories": "data/e04a/e04a_llama_memories.jsonl",
+    "report": "results/e04a/aggregate/e04a_llama_memory_report.json"
+  }
+}

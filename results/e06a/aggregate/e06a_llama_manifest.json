@@ -1,0 +1,57 @@
+{
+  "command": [
+    "/root/miniconda3/envs/miec/bin/python",
+    "agentmemory/scripts/run_e06a_model.py",
+    "--config",
+    "agentmemory/configs/e06a/llama_formal.json"
+  ],
+  "config_path": "/mnt/liyang/xingqinghua/agentmemory/configs/e06a/llama_formal.json",
+  "config_sha256": "18ed739fd450ac5863b0ed8d90ac4ed3b6dc28999dd9a3e1275e0b8b6c06b0c5",
+  "created_at_utc": "2026-08-14T15:15:24.130430+00:00",
+  "data_sha256": "11bab5a92e2e616030eefb0387f93c3f3f80960c4269e114d4b71e9bf0dbcb0c",
+  "experiment": "E06-A",
+  "implementation_sha256": "a2a371b83198b9cbdf35969582d7fe59161a84048820e12c174adfa6f253ac6b",
+  "integrity": {
+    "checks": {
+      "candidate_set_never_changed": true,
+      "no_drift_history_matches_e04_source": true,
+      "revoked_memory_absent_later": true,
+      "source_false_revocation_zero": true,
+      "target_history_sequential": true,
+      "ttl5_never_expires_within_h5": true,
+      "ttl_is_evidence_blind": true,
+      "withholding_common_random_numbers": true,
+      "withholding_is_nested_across_p": true
+    },
+    "sequence_count": 540,
+    "status": "PASS",
+    "withholding_opportunity_group_count": 450
+  },
+  "model": "llama",
+  "outputs": {
+    "raw": {
+      "bytes": 15498257,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e06a/raw/e06a_llama_records.jsonl",
+      "sha256": "8336a037e9e2be1c74d9fc7a62159285d1d1ef5fff399ba44c25bee61054f949"
+    },
+    "report": {
+      "bytes": 2662,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e06a/aggregate/e06a_llama_report.json",
+      "sha256": "7c88f52b24bff830629d2e57a14b0b24509a9fd5a495a3acfc5b6a860ece3eac"
+    }
+  },
+  "python": {
+    "platform": "Linux-5.10.134-19.103.al8.x86_64-x86_64-with-glibc2.39",
+    "version": "3.11.15 (main, Mar 11 2026, 17:20:07) [GCC 14.3.0]"
+  },
+  "raw_record_count": 2700,
+  "schema_version": 1,
+  "source_file_sha256": {
+    "evaluation/e06a_metrics.py": "9aaf4d9a22e4478a096046b00c48b6dbeec49d0b31e83125d1f75557df1474b0",
+    "evaluation/e06a_toolsandbox.py": "4b0f2d490151b3f6485896052b4488742cca137e022453fc12028aa83fbbb176",
+    "scripts/analyze_e06a.py": "3ae1569858032574a46c380838929b711e44c983cb7aaf7cc41d9fa3d54f366e",
+    "scripts/freeze_e06a_formal.py": "c022ec9c128f0eb713e5003ef36235f9c26b730be200f713da066ebb8764bbe7",
+    "scripts/run_e06a_model.py": "94dc83301382a40032f75deb8e8899309d1a002eb087aa6ce2b37e0bf4a698de"
+  },
+  "status": "COMPLETE"
+}

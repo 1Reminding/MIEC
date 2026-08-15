@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "experiment": "E00-C-debug",
+  "attempt": "attempt1_first_archive_run",
+  "status": "RUNTIME_FAIL",
+  "failure_stage": "trigger-gap figure rendering",
+  "error_type": "TypeError",
+  "error_message": "fallback_success_rate was null because the policy never selected A1; the SVG bar renderer required a float",
+  "persisted_artifacts": [
+    "raw/e00c_debug_attempt1_records.jsonl",
+    "aggregate/e00c_debug_attempt1_summary.csv",
+    "aggregate/e00c_debug_attempt1_sequences.csv",
+    "aggregate/e00c_debug_attempt1_report.json",
+    "fig_evidence_gap_debug_attempt1.svg"
+  ],
+  "correction": "Render semantically undefined rates as NA rather than coercing them to zero.",
+  "final_archive_note": "The unchanged policy/prompt run was repeated after the renderer fix. Its complete DEBUG_FAIL outputs and manifest use the attempt1 names."
+}

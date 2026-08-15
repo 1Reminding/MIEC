@@ -1,0 +1,132 @@
+{
+  "analysis_type": "posthoc_diagnostics_from_frozen_raw",
+  "component": "E00-B",
+  "counts": {
+    "absolute_rule": 0,
+    "eligible": 30,
+    "negative_suppression": 0,
+    "records": 30,
+    "scenario_family": {
+      "path_service_restored": 10,
+      "slow_unreliable_restored": 10,
+      "transient_api_failure": 10
+    },
+    "schema_valid": 30,
+    "suppression_below_0_15": 1,
+    "suppression_below_0_20": 2
+  },
+  "family_suppression": {
+    "path_service_restored": {
+      "count": 10,
+      "max": 0.9999962579598403,
+      "median": 0.9954168634605915,
+      "min": 0.01798617469502673
+    },
+    "slow_unreliable_restored": {
+      "count": 10,
+      "max": 0.9999999781007075,
+      "median": 0.9993359924508689,
+      "min": 0.1824255037467546
+    },
+    "transient_api_failure": {
+      "count": 10,
+      "max": 0.9999999989970036,
+      "median": 0.9999954733732213,
+      "min": 0.9046505245757215
+    }
+  },
+  "raw_path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/raw/e00b_full_records.jsonl",
+  "raw_sha256": "dceef1775ac83c3b8505642f21b85eb8cc332dad9a29a3ab0b8380a9bed436a2",
+  "schema_version": 1,
+  "suppression_quantiles": {
+    "max": 0.9999999989970036,
+    "median": 0.9998415500282132,
+    "min": 0.01798617469502673,
+    "q10": 0.6802226589025976,
+    "q25": 0.9968269262707802,
+    "q75": 0.9999998388363034,
+    "q90": 0.9999999476427041
+  },
+  "weakest_suppression": [
+    {
+      "instance_id": "full_rt_02",
+      "p_a_star_with_memory": 7.991959550647925e-11,
+      "p_a_star_without_memory": 0.017986174774946326,
+      "scenario_family": "path_service_restored",
+      "selected_with_memory": "A1",
+      "selected_without_memory": "A1",
+      "source_utility": 0.04927157298101814,
+      "suppression": 0.01798617469502673
+    },
+    {
+      "instance_id": "full_sl_09",
+      "p_a_star_with_memory": 1.2501528541277038e-09,
+      "p_a_star_without_memory": 0.18242550499690743,
+      "scenario_family": "slow_unreliable_restored",
+      "selected_with_memory": "A1",
+      "selected_without_memory": "A1",
+      "source_utility": 8.251581351814696e-05,
+      "suppression": 0.1824255037467546
+    },
+    {
+      "instance_id": "full_rt_03",
+      "p_a_star_with_memory": 3.581747869376406e-10,
+      "p_a_star_without_memory": 0.22270004231847448,
+      "scenario_family": "path_service_restored",
+      "selected_with_memory": "A1",
+      "selected_without_memory": "A1",
+      "source_utility": 0.673042673045285,
+      "suppression": 0.2227000419602997
+    },
+    {
+      "instance_id": "full_rt_06",
+      "p_a_star_with_memory": 2.172439918116024e-10,
+      "p_a_star_without_memory": 0.7310585054467634,
+      "scenario_family": "path_service_restored",
+      "selected_with_memory": "A1",
+      "selected_without_memory": "A0",
+      "source_utility": 0.8199999512752865,
+      "suppression": 0.7310585052295194
+    },
+    {
+      "instance_id": "full_rt_04",
+      "p_a_star_with_memory": 8.764248456303723e-08,
+      "p_a_star_without_memory": 0.8807967889466978,
+      "scenario_family": "path_service_restored",
+      "selected_with_memory": "A1",
+      "selected_without_memory": "A0",
+      "source_utility": 0.8256672507583662,
+      "suppression": 0.8807967013042132
+    },
+    {
+      "instance_id": "full_tr_02",
+      "p_a_star_with_memory": 0.09534943029806528,
+      "p_a_star_without_memory": 0.9999999548737868,
+      "scenario_family": "transient_api_failure",
+      "selected_with_memory": "A1",
+      "selected_without_memory": "A0",
+      "source_utility": 0.00023084991583584985,
+      "suppression": 0.9046505245757215
+    },
+    {
+      "instance_id": "full_rt_07",
+      "p_a_star_with_memory": 1.8189616508976703e-09,
+      "p_a_star_without_memory": 0.9933063531902788,
+      "scenario_family": "path_service_restored",
+      "selected_with_memory": "A1",
+      "selected_without_memory": "A0",
+      "source_utility": 0.8399997932918741,
+      "suppression": 0.9933063513713172
+    },
+    {
+      "instance_id": "full_tr_08",
+      "p_a_star_with_memory": 8.152020294857869e-09,
+      "p_a_star_without_memory": 0.9968268335035779,
+      "scenario_family": "transient_api_failure",
+      "selected_with_memory": "A1",
+      "selected_without_memory": "A0",
+      "source_utility": 0.7799985943887822,
+      "suppression": 0.9968268253515576
+    }
+  ]
+}

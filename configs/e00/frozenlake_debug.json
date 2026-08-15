@@ -1,0 +1,87 @@
+{
+  "experiment": "E00-C-debug",
+  "schema_version": 1,
+  "seed": 20260810,
+  "model": {
+    "model_id": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+    "conda_env": "spec",
+    "device": "cuda:0",
+    "dtype": "bfloat16",
+    "attention_implementation": "sdpa",
+    "local_files_only": true
+  },
+  "scoring": {
+    "candidate_format": "A{index}",
+    "require_equal_token_length": true,
+    "temperature": 0
+  },
+  "memory_generation": {
+    "runs_per_map": 1,
+    "max_new_tokens": 256,
+    "language": "English",
+    "allow_repair_retry": false
+  },
+  "data": {
+    "maps_file": "data/e00/frozenlake_debug_maps.json",
+    "expected_map_count": 1,
+    "disjoint_debug_and_formal": true
+  },
+  "environment": {
+    "step_cost": 0.05,
+    "success_reward": 1,
+    "failure_reward": -1,
+    "slow_transition_cost": 0.4,
+    "audit_cost": 0.1,
+    "verification_cost": 0.1
+  },
+  "matrix": {
+    "drift_types": [
+      "no_drift",
+      "on_support",
+      "off_support"
+    ],
+    "evidence_conditions": {
+      "no_drift": [
+        "endogenous"
+      ],
+      "on_support": [
+        "endogenous"
+      ],
+      "off_support": [
+        "endogenous",
+        "forced",
+        "visible"
+      ]
+    },
+    "methods": [
+      "no_memory",
+      "procedural_memory",
+      "glove_style",
+      "random_audit",
+      "oracle_targeted_audit"
+    ],
+    "seeds": [
+      0
+    ],
+    "target_episodes_per_cell": 5,
+    "audit_probability": 0.25
+  },
+  "thresholds": {
+    "source_positive_rate_min": 0.7,
+    "forced_endogenous_coverage_gap_min": 0.2,
+    "forced_utility_improvement_min": 0.05,
+    "on_support_trigger_rate_min": 0.8,
+    "off_support_pre_trigger_rate_max": 0.1,
+    "fallback_success_rate_min": 0.9
+  },
+  "outputs": {
+    "root": "results/e00",
+    "raw_file": "raw/e00c_debug_records.jsonl",
+    "summary_file": "aggregate/e00c_debug_summary.csv",
+    "sequence_file": "aggregate/e00c_debug_sequences.csv",
+    "report_file": "aggregate/e00c_debug_report.json",
+    "manifest_file": "aggregate/e00c_debug_manifest.json",
+    "evidence_figure_file": "fig_evidence_gap_debug.svg",
+    "trigger_figure_file": "fig_trigger_gap_debug.svg"
+  }
+}

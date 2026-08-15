@@ -1,0 +1,4 @@
+pool,stream_count,distinct_base_tasks,k1,k2,k3,k4_plus,fault_explicit_permanent
+core,86,24,0,0,50,36,86
+reserve,124,79,0,124,0,0,124
+rejected,790,240,0,0,0,0,0

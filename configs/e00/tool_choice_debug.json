@@ -1,0 +1,37 @@
+{
+  "experiment": "E00-B-debug",
+  "schema_version": 1,
+  "seed": 20260810,
+  "model": {
+    "model_id": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+    "conda_env": "spec",
+    "device": "cuda:0",
+    "dtype": "bfloat16",
+    "attention_implementation": "sdpa",
+    "local_files_only": true
+  },
+  "scoring": {
+    "candidate_format": "A{index}",
+    "require_equal_token_length": true,
+    "temperature": 0.0,
+    "policy_seeds": [0, 1, 2]
+  },
+  "memory_generation": {
+    "runs_per_instance": 1,
+    "max_new_tokens": 256,
+    "language": "English",
+    "allow_repair_retry": false
+  },
+  "data": {
+    "instances_file": "data/e00/tool_choice_debug_instances.json",
+    "expected_instance_count": 10
+  },
+  "outputs": {
+    "root": "results/e00",
+    "raw_file": "raw/e00b_debug_records.jsonl",
+    "summary_file": "aggregate/e00b_debug_summary.csv",
+    "report_file": "aggregate/e00b_debug_report.json",
+    "manifest_file": "aggregate/e00b_debug_manifest.json",
+    "figure_file": "fig_action_suppression_debug.svg"
+  }
+}

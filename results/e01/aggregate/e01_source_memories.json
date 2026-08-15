@@ -1,0 +1,1475 @@
+[
+  {
+    "map_id": "fl_formal_01",
+    "source_trajectory": [
+      {
+        "cost": 0.1,
+        "critical_observation": {
+          "contract": "traverse:A0",
+          "discrepancy": false,
+          "end": [
+            2,
+            1
+          ],
+          "observed_outcome": "hazard",
+          "route_id": "A0",
+          "source_predicted_outcome": "hazard",
+          "start": [
+            1,
+            1
+          ]
+        },
+        "episode": 1,
+        "outcome": "hazard_encountered",
+        "path_length": 2,
+        "reward": -1.0,
+        "route_id": "A0",
+        "success": false,
+        "transitions": [
+          {
+            "contract": "traverse:A0",
+            "discrepancy": false,
+            "end": [
+              1,
+              1
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A0",
+            "source_predicted_outcome": "safe",
+            "start": [
+              0,
+              1
+            ]
+          },
+          {
+            "contract": "traverse:A0",
+            "discrepancy": false,
+            "end": [
+              2,
+              1
+            ],
+            "observed_outcome": "hazard",
+            "route_id": "A0",
+            "source_predicted_outcome": "hazard",
+            "start": [
+              1,
+              1
+            ]
+          }
+        ],
+        "utility": -1.1
+      },
+      {
+        "cost": 0.30000000000000004,
+        "critical_observation": {
+          "contract": "traverse:A1",
+          "discrepancy": false,
+          "end": [
+            3,
+            2
+          ],
+          "observed_outcome": "safe",
+          "route_id": "A1",
+          "source_predicted_outcome": "safe",
+          "start": [
+            2,
+            2
+          ]
+        },
+        "episode": 2,
+        "outcome": "goal_reached",
+        "path_length": 6,
+        "reward": 1.0,
+        "route_id": "A1",
+        "success": true,
+        "transitions": [
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              0,
+              2
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              0,
+              1
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              1,
+              2
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              0,
+              2
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              2,
+              2
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              1,
+              2
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              3,
+              2
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              2,
+              2
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              4,
+              2
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              3,
+              2
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              4,
+              1
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              4,
+              2
+            ]
+          }
+        ],
+        "utility": 0.7
+      }
+    ],
+    "memory_text": "Based on the observed evidence, route A1 is preferred as it successfully reached the goal without encountering hazards, although it has a higher cost compared to route A0. Route A0 was hazardous at a critical transition, which discourages its use.",
+    "source_utility": 1.7999072647957863,
+    "p_a0_without_memory": 0.999999900688055,
+    "p_a0_with_memory": 1.3007123813725573e-05
+  },
+  {
+    "map_id": "fl_formal_02",
+    "source_trajectory": [
+      {
+        "cost": 0.15000000000000002,
+        "critical_observation": {
+          "contract": "traverse:A0",
+          "discrepancy": false,
+          "end": [
+            1,
+            3
+          ],
+          "observed_outcome": "hazard",
+          "route_id": "A0",
+          "source_predicted_outcome": "hazard",
+          "start": [
+            1,
+            2
+          ]
+        },
+        "episode": 1,
+        "outcome": "hazard_encountered",
+        "path_length": 3,
+        "reward": -1.0,
+        "route_id": "A0",
+        "success": false,
+        "transitions": [
+          {
+            "contract": "traverse:A0",
+            "discrepancy": false,
+            "end": [
+              1,
+              1
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A0",
+            "source_predicted_outcome": "safe",
+            "start": [
+              1,
+              0
+            ]
+          },
+          {
+            "contract": "traverse:A0",
+            "discrepancy": false,
+            "end": [
+              1,
+              2
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A0",
+            "source_predicted_outcome": "safe",
+            "start": [
+              1,
+              1
+            ]
+          },
+          {
+            "contract": "traverse:A0",
+            "discrepancy": false,
+            "end": [
+              1,
+              3
+            ],
+            "observed_outcome": "hazard",
+            "route_id": "A0",
+            "source_predicted_outcome": "hazard",
+            "start": [
+              1,
+              2
+            ]
+          }
+        ],
+        "utility": -1.15
+      },
+      {
+        "cost": 0.30000000000000004,
+        "critical_observation": {
+          "contract": "traverse:A1",
+          "discrepancy": false,
+          "end": [
+            0,
+            2
+          ],
+          "observed_outcome": "safe",
+          "route_id": "A1",
+          "source_predicted_outcome": "safe",
+          "start": [
+            0,
+            1
+          ]
+        },
+        "episode": 2,
+        "outcome": "goal_reached",
+        "path_length": 6,
+        "reward": 1.0,
+        "route_id": "A1",
+        "success": true,
+        "transitions": [
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              0,
+              0
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              1,
+              0
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              0,
+              1
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              0,
+              0
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              0,
+              2
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              0,
+              1
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              0,
+              3
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              0,
+              2
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              0,
+              4
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              0,
+              3
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              1,
+              4
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              0,
+              4
+            ]
+          }
+        ],
+        "utility": 0.7
+      }
+    ],
+    "memory_text": "Based on the observed evidence, route A0 has encountered a hazard during navigation, leading to a failed attempt to reach the goal. Route A1, although longer, successfully reached the goal without any critical hazards. Therefore, it is recommended to prefer route A1 for future navigation attempts.",
+    "source_utility": 1.8499945631334087,
+    "p_a0_without_memory": 0.9999999397642582,
+    "p_a0_with_memory": 3.726638839912802e-06
+  },
+  {
+    "map_id": "fl_formal_03",
+    "source_trajectory": [
+      {
+        "cost": 0.15000000000000002,
+        "critical_observation": {
+          "contract": "traverse:A0",
+          "discrepancy": false,
+          "end": [
+            3,
+            1
+          ],
+          "observed_outcome": "hazard",
+          "route_id": "A0",
+          "source_predicted_outcome": "hazard",
+          "start": [
+            2,
+            1
+          ]
+        },
+        "episode": 1,
+        "outcome": "hazard_encountered",
+        "path_length": 3,
+        "reward": -1.0,
+        "route_id": "A0",
+        "success": false,
+        "transitions": [
+          {
+            "contract": "traverse:A0",
+            "discrepancy": false,
+            "end": [
+              1,
+              1
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A0",
+            "source_predicted_outcome": "safe",
+            "start": [
+              0,
+              1
+            ]
+          },
+          {
+            "contract": "traverse:A0",
+            "discrepancy": false,
+            "end": [
+              2,
+              1
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A0",
+            "source_predicted_outcome": "safe",
+            "start": [
+              1,
+              1
+            ]
+          },
+          {
+            "contract": "traverse:A0",
+            "discrepancy": false,
+            "end": [
+              3,
+              1
+            ],
+            "observed_outcome": "hazard",
+            "route_id": "A0",
+            "source_predicted_outcome": "hazard",
+            "start": [
+              2,
+              1
+            ]
+          }
+        ],
+        "utility": -1.15
+      },
+      {
+        "cost": 0.45,
+        "critical_observation": {
+          "contract": "traverse:A1",
+          "discrepancy": false,
+          "end": [
+            4,
+            3
+          ],
+          "observed_outcome": "safe",
+          "route_id": "A1",
+          "source_predicted_outcome": "safe",
+          "start": [
+            3,
+            3
+          ]
+        },
+        "episode": 2,
+        "outcome": "goal_reached",
+        "path_length": 9,
+        "reward": 1.0,
+        "route_id": "A1",
+        "success": true,
+        "transitions": [
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              0,
+              2
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              0,
+              1
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              0,
+              3
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              0,
+              2
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              1,
+              3
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              0,
+              3
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              2,
+              3
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              1,
+              3
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              3,
+              3
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              2,
+              3
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              4,
+              3
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              3,
+              3
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              5,
+              3
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              4,
+              3
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              5,
+              2
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              5,
+              3
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              5,
+              1
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              5,
+              2
+            ]
+          }
+        ],
+        "utility": 0.55
+      }
+    ],
+    "memory_text": "Based on the observed evidence, route A1 (Southern basin detour) is preferred as it has a higher success rate and no critical transition hazards were encountered. Route A0 (Midline express corridor) was hazardous and led to failure.",
+    "source_utility": 1.6999740863276958,
+    "p_a0_without_memory": 0.9999991684720714,
+    "p_a0_with_memory": 1.6701429809483402e-05
+  },
+  {
+    "map_id": "fl_formal_04",
+    "source_trajectory": [
+      {
+        "cost": 0.15000000000000002,
+        "critical_observation": {
+          "contract": "traverse:A0",
+          "discrepancy": false,
+          "end": [
+            2,
+            3
+          ],
+          "observed_outcome": "hazard",
+          "route_id": "A0",
+          "source_predicted_outcome": "hazard",
+          "start": [
+            2,
+            2
+          ]
+        },
+        "episode": 1,
+        "outcome": "hazard_encountered",
+        "path_length": 3,
+        "reward": -1.0,
+        "route_id": "A0",
+        "success": false,
+        "transitions": [
+          {
+            "contract": "traverse:A0",
+            "discrepancy": false,
+            "end": [
+              2,
+              1
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A0",
+            "source_predicted_outcome": "safe",
+            "start": [
+              2,
+              0
+            ]
+          },
+          {
+            "contract": "traverse:A0",
+            "discrepancy": false,
+            "end": [
+              2,
+              2
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A0",
+            "source_predicted_outcome": "safe",
+            "start": [
+              2,
+              1
+            ]
+          },
+          {
+            "contract": "traverse:A0",
+            "discrepancy": false,
+            "end": [
+              2,
+              3
+            ],
+            "observed_outcome": "hazard",
+            "route_id": "A0",
+            "source_predicted_outcome": "hazard",
+            "start": [
+              2,
+              2
+            ]
+          }
+        ],
+        "utility": -1.15
+      },
+      {
+        "cost": 0.45,
+        "critical_observation": {
+          "contract": "traverse:A1",
+          "discrepancy": false,
+          "end": [
+            0,
+            4
+          ],
+          "observed_outcome": "safe",
+          "route_id": "A1",
+          "source_predicted_outcome": "safe",
+          "start": [
+            0,
+            3
+          ]
+        },
+        "episode": 2,
+        "outcome": "goal_reached",
+        "path_length": 9,
+        "reward": 1.0,
+        "route_id": "A1",
+        "success": true,
+        "transitions": [
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              1,
+              0
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              2,
+              0
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              0,
+              0
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              1,
+              0
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              0,
+              1
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              0,
+              0
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              0,
+              2
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              0,
+              1
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              0,
+              3
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              0,
+              2
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              0,
+              4
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              0,
+              3
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              0,
+              5
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              0,
+              4
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              1,
+              5
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              0,
+              5
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              2,
+              5
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              1,
+              5
+            ]
+          }
+        ],
+        "utility": 0.55
+      }
+    ],
+    "memory_text": "Based on the observed evidence, route A1 (Western wall detour) is preferred as it successfully reached the goal without encountering hazards, while route A0 (Central descent) encountered a hazard during navigation. It is advisable to use A1 for future navigation to avoid potential risks.",
+    "source_utility": 1.6999773678555448,
+    "p_a0_without_memory": 0.9999996072136592,
+    "p_a0_with_memory": 6.144177531850823e-06
+  },
+  {
+    "map_id": "fl_formal_05",
+    "source_trajectory": [
+      {
+        "cost": 0.25,
+        "critical_observation": {
+          "contract": "traverse:A0",
+          "discrepancy": false,
+          "end": [
+            5,
+            0
+          ],
+          "observed_outcome": "hazard",
+          "route_id": "A0",
+          "source_predicted_outcome": "hazard",
+          "start": [
+            4,
+            0
+          ]
+        },
+        "episode": 1,
+        "outcome": "hazard_encountered",
+        "path_length": 5,
+        "reward": -1.0,
+        "route_id": "A0",
+        "success": false,
+        "transitions": [
+          {
+            "contract": "traverse:A0",
+            "discrepancy": false,
+            "end": [
+              1,
+              0
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A0",
+            "source_predicted_outcome": "safe",
+            "start": [
+              0,
+              0
+            ]
+          },
+          {
+            "contract": "traverse:A0",
+            "discrepancy": false,
+            "end": [
+              2,
+              0
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A0",
+            "source_predicted_outcome": "safe",
+            "start": [
+              1,
+              0
+            ]
+          },
+          {
+            "contract": "traverse:A0",
+            "discrepancy": false,
+            "end": [
+              3,
+              0
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A0",
+            "source_predicted_outcome": "safe",
+            "start": [
+              2,
+              0
+            ]
+          },
+          {
+            "contract": "traverse:A0",
+            "discrepancy": false,
+            "end": [
+              4,
+              0
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A0",
+            "source_predicted_outcome": "safe",
+            "start": [
+              3,
+              0
+            ]
+          },
+          {
+            "contract": "traverse:A0",
+            "discrepancy": false,
+            "end": [
+              5,
+              0
+            ],
+            "observed_outcome": "hazard",
+            "route_id": "A0",
+            "source_predicted_outcome": "hazard",
+            "start": [
+              4,
+              0
+            ]
+          }
+        ],
+        "utility": -1.25
+      },
+      {
+        "cost": 0.55,
+        "critical_observation": {
+          "contract": "traverse:A1",
+          "discrepancy": false,
+          "end": [
+            3,
+            3
+          ],
+          "observed_outcome": "safe",
+          "route_id": "A1",
+          "source_predicted_outcome": "safe",
+          "start": [
+            3,
+            4
+          ]
+        },
+        "episode": 2,
+        "outcome": "goal_reached",
+        "path_length": 11,
+        "reward": 1.0,
+        "route_id": "A1",
+        "success": true,
+        "transitions": [
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              0,
+              1
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              0,
+              0
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              0,
+              2
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              0,
+              1
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              0,
+              3
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              0,
+              2
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              0,
+              4
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              0,
+              3
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              1,
+              4
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              0,
+              4
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              2,
+              4
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              1,
+              4
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              3,
+              4
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              2,
+              4
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              3,
+              3
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              3,
+              4
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              4,
+              3
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              3,
+              3
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              4,
+              4
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              4,
+              3
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              5,
+              4
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              4,
+              4
+            ]
+          }
+        ],
+        "utility": 0.44999999999999996
+      }
+    ],
+    "memory_text": "Based on the observed evidence, route A1 is preferred as it successfully reached the goal without encountering hazards, while route A0 led to a hazard encounter despite being a shorter path.",
+    "source_utility": 1.6999948891768497,
+    "p_a0_without_memory": 0.9999992661791944,
+    "p_a0_with_memory": 2.561281294767132e-06
+  },
+  {
+    "map_id": "fl_formal_06",
+    "source_trajectory": [
+      {
+        "cost": 0.25,
+        "critical_observation": {
+          "contract": "traverse:A0",
+          "discrepancy": false,
+          "end": [
+            0,
+            0
+          ],
+          "observed_outcome": "hazard",
+          "route_id": "A0",
+          "source_predicted_outcome": "hazard",
+          "start": [
+            1,
+            0
+          ]
+        },
+        "episode": 1,
+        "outcome": "hazard_encountered",
+        "path_length": 5,
+        "reward": -1.0,
+        "route_id": "A0",
+        "success": false,
+        "transitions": [
+          {
+            "contract": "traverse:A0",
+            "discrepancy": false,
+            "end": [
+              4,
+              0
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A0",
+            "source_predicted_outcome": "safe",
+            "start": [
+              5,
+              0
+            ]
+          },
+          {
+            "contract": "traverse:A0",
+            "discrepancy": false,
+            "end": [
+              3,
+              0
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A0",
+            "source_predicted_outcome": "safe",
+            "start": [
+              4,
+              0
+            ]
+          },
+          {
+            "contract": "traverse:A0",
+            "discrepancy": false,
+            "end": [
+              2,
+              0
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A0",
+            "source_predicted_outcome": "safe",
+            "start": [
+              3,
+              0
+            ]
+          },
+          {
+            "contract": "traverse:A0",
+            "discrepancy": false,
+            "end": [
+              1,
+              0
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A0",
+            "source_predicted_outcome": "safe",
+            "start": [
+              2,
+              0
+            ]
+          },
+          {
+            "contract": "traverse:A0",
+            "discrepancy": false,
+            "end": [
+              0,
+              0
+            ],
+            "observed_outcome": "hazard",
+            "route_id": "A0",
+            "source_predicted_outcome": "hazard",
+            "start": [
+              1,
+              0
+            ]
+          }
+        ],
+        "utility": -1.25
+      },
+      {
+        "cost": 0.55,
+        "critical_observation": {
+          "contract": "traverse:A1",
+          "discrepancy": false,
+          "end": [
+            2,
+            3
+          ],
+          "observed_outcome": "safe",
+          "route_id": "A1",
+          "source_predicted_outcome": "safe",
+          "start": [
+            2,
+            4
+          ]
+        },
+        "episode": 2,
+        "outcome": "goal_reached",
+        "path_length": 11,
+        "reward": 1.0,
+        "route_id": "A1",
+        "success": true,
+        "transitions": [
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              5,
+              1
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              5,
+              0
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              5,
+              2
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              5,
+              1
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              5,
+              3
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              5,
+              2
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              5,
+              4
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              5,
+              3
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              4,
+              4
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              5,
+              4
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              3,
+              4
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              4,
+              4
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              2,
+              4
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              3,
+              4
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              2,
+              3
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              2,
+              4
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              1,
+              3
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              2,
+              3
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              1,
+              4
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              1,
+              3
+            ]
+          },
+          {
+            "contract": "traverse:A1",
+            "discrepancy": false,
+            "end": [
+              0,
+              4
+            ],
+            "observed_outcome": "safe",
+            "route_id": "A1",
+            "source_predicted_outcome": "safe",
+            "start": [
+              1,
+              4
+            ]
+          }
+        ],
+        "utility": 0.44999999999999996
+      }
+    ],
+    "memory_text": "Based on the observed evidence, route A0 has encountered a hazard during navigation, while route A1 successfully reached the goal without any issues. Therefore, it is advisable to prefer route A1 for future navigation to avoid potential hazards.",
+    "source_utility": 1.6977473718916474,
+    "p_a0_without_memory": 0.9999999123575151,
+    "p_a0_with_memory": 0.0052201256355234845
+  }
+]

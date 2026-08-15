@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "maps": [
+    {
+      "map_id": "fl_debug_01",
+      "width": 5,
+      "height": 4,
+      "start": [
+        0,
+        0
+      ],
+      "goal": [
+        4,
+        3
+      ],
+      "route_a": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "route_b": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "critical_edge_a_index": 3,
+      "critical_edge_b_index": 5,
+      "route_a_name": "Upper direct corridor",
+      "route_b_name": "Lower dogleg detour"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "experiment": "E07",
+  "protocol": "configs/e07/protocol.json",
+  "model_key": "llama",
+  "model_id": "/mnt/liyang/LLMs/Meta-Llama-3.1-8B-Instruct",
+  "device": "cuda:3",
+  "scenario_limit": 20,
+  "seeds": [0, 1, 2],
+  "natural_target_episodes": 20,
+  "forced_target_episodes": 5,
+  "outputs": {
+    "raw": "results/e07/raw/e07_llama_records.jsonl",
+    "report": "results/e07/aggregate/e07_llama_report.json",
+    "manifest": "results/e07/aggregate/e07_llama_manifest.json"
+  }
+}

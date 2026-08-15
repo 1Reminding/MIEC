@@ -1,0 +1,65 @@
+{
+  "experiment": "E02-A-debug",
+  "schema_version": 1,
+  "seed": 20260812,
+  "model": {
+    "model_id": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+    "conda_env": "spec",
+    "device": "cuda:0",
+    "dtype": "bfloat16",
+    "attention_implementation": "sdpa",
+    "local_files_only": true
+  },
+  "scoring": {
+    "candidate_actions": ["A0", "A1"],
+    "require_equal_token_length": true,
+    "temperature": 0
+  },
+  "data": {
+    "maps_file": "data/e00/frozenlake_formal_maps.json",
+    "source_memory_records": "results/e00/raw/e00c_full_records.jsonl",
+    "e01_raw_records": "results/e01/raw/e01_full_records.jsonl",
+    "available_map_count": 6,
+    "map_ids": ["fl_formal_01"]
+  },
+  "environment": {
+    "step_cost": 0.05,
+    "success_reward": 1.0,
+    "failure_reward": -1.0,
+    "slow_transition_cost": 0.4
+  },
+  "matrix": {
+    "drift_type": "off_support",
+    "conditions": [
+      "endogenous_oracle_revocation_compact",
+      "forced_matched_oracle_revocation_compact",
+      "no_memory_forced_matched_compact"
+    ],
+    "seeds": [0],
+    "target_episodes_per_cell": 5
+  },
+  "thresholds": {
+    "gate_r_tolerance": 0.000001,
+    "gate_m_coverage_gap_min": 0.20,
+    "gate_m_time_gap_min": 1.0,
+    "gate_m_a0_selection_gap_min": 0.20,
+    "gate_m_utility_gain_min": 0.05,
+    "gate_m_path_reduction_min": 1.0,
+    "gate_m_favored_map_count_min": 1,
+    "gate_u_mean_abs_first_p_a0_gap_max": 0.000001,
+    "gate_u_a0_selection_gap_max": 0.05,
+    "gate_u_utility_gap_max": 0.01,
+    "gate_u_path_gap_max": 0.20,
+    "diagnostic_reopening_min": 0.05,
+    "diagnostic_positive_map_count_min": 1
+  },
+  "outputs": {
+    "root": "results/e02a",
+    "replay_raw_file": "debug/e02a_debug_replay_records.jsonl",
+    "compact_raw_file": "debug/e02a_debug_compact_records.jsonl",
+    "dynamic_file": "debug/e02a_debug_dynamic_support.csv",
+    "compact_summary_file": "debug/e02a_debug_compact_summary.csv",
+    "report_file": "debug/e02a_debug_report.json",
+    "manifest_file": "debug/e02a_debug_manifest.json"
+  }
+}

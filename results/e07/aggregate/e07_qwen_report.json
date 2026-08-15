@@ -1,0 +1,64 @@
+{
+  "cache": {
+    "hits": 792,
+    "misses": 2644,
+    "unique_prompts": 2644
+  },
+  "expected_record_count": 3420,
+  "experiment": "E07",
+  "frozen_scenario_count": 20,
+  "input_hashes": {
+    "checkpoint": "9739ca809e78d9ae3c0f7662552070f1a9117b2720309af13559951ff88ab53b",
+    "checkpoint_files": {
+      "config.json": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+      "generation_config.json": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f",
+      "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "model-00001-of-00004.safetensors": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+      "model-00002-of-00004.safetensors": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+      "model-00003-of-00004.safetensors": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+      "model-00004-of-00004.safetensors": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+      "model.safetensors.index.json": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    "config": "c0ef59437fdfde6aff5869ea2268b85e4b1851939ea1831e7a743139103ec2cd",
+    "memories": "33c16059e169c5a90ddc4d0fd82b8974fa12e3739c5d3d9ea5ad275e4c12486d",
+    "memory_manifest": "80d947bd6d4ab95f6db7bb9fb6cc12aa7d2b611fba2db5b6ffca38186af701e3",
+    "prior_exclusions": "0d623c0a80a16c272a9d68c4dec3cd618f29e6b7a2a620b6407bc8afb8b7153d",
+    "protocol": "85d4c07ba6333c4168609c9854d0d049b0c0d05ebd131541671ccfceff9f200a",
+    "scenarios": "d8de1e61180b917e149e32855c64153f407cf47e777ababfbaf8c2aa11ccd1b8",
+    "selection_manifest": "4807d452133f8cc1778b7ac5a6e6a3c2a324a220aa7a287573d9393e72e177e9"
+  },
+  "integrity": {
+    "C_E_crn": true,
+    "C_same_history_footprint_complete": true,
+    "D_NMF_exact_match": true,
+    "all_k4": true,
+    "mapping_fixed_within_model_scenario_seed": true,
+    "natural_evidence_is_primary_gated": true,
+    "revoked_memory_never_reappears": true,
+    "source_plus_minus_crn": true,
+    "status": "PASS",
+    "structural_scenario_integrity": true
+  },
+  "invalid_memory_candidate_ids": [
+    "e07_ts_5ca67576dfd91b5ba3f9"
+  ],
+  "invalid_memory_scenario_count": 1,
+  "model": "qwen",
+  "model_metadata": {
+    "device": "cuda:2",
+    "dtype": "bfloat16",
+    "model_class": "Qwen2ForCausalLM",
+    "model_path": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+    "tokenizer_class": "Qwen2TokenizerFast",
+    "vocab_size": 151643
+  },
+  "record_count": 3420,
+  "schema_version": 1,
+  "seed_count": 3,
+  "source_positive_count": 16,
+  "status": "PASS",
+  "valid_memory_scenario_count": 19
+}

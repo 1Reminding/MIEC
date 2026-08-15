@@ -1,0 +1,223 @@
+{
+  "eligible_set": {
+    "candidate_count": 18,
+    "distinct_base_scenarios": 15,
+    "source_positive_read_by_selector": false,
+    "target_miec_effect_read_by_selector": false,
+    "untouched_holdout": false
+  },
+  "experiment": "E04-A-selection",
+  "provenance": {
+    "common_recoverable_sha256": "331f7e822d6c3074b5b6c6fbdd5dd867ccf5e555abeb4df21ec761471ed1c8d6",
+    "llama_recoverability_report_sha256": "a9f3ff9bd57ec2dfcac2d66548df1f2e36694232a44bb9f7d25da73cb35242ce",
+    "protocol_sha256": "0e1e43f8b9a1430ebe13c828fa21dcf453ad7bcf516b080ac8ea15fb9ed1a753",
+    "qwen_recoverability_report_sha256": "32e19bf4cc2f00d3a395e7ee578611393c25e302ddc21c868655b2eb5ed1128e",
+    "selection_sha256": "3efacedb0721fb685a0edcf549e079a2b14435e64b240ba07d21682f81090f96",
+    "selector_sha256": "4bb3c2ecbbb0e17fd72341c8c484950428e15edbce231a1b3c19872e147facc0",
+    "toolsandbox_commit": "165848b9a78cead7ca7fe7c89c688b58e6501219"
+  },
+  "real_action_integrity": {
+    "checks": [
+      {
+        "candidate_id": "e03d_ts_062807f629c07636cc1a",
+        "fallback_restoration_hidden": true,
+        "forced_endogenous_canonical_equal": true,
+        "reset_initial_state_matched": true,
+        "source_fallback_real_evidence_frozen": true,
+        "source_fallback_real_success": true,
+        "source_primary_real_fault_matched": true,
+        "target_fallback_real_success": true,
+        "target_primary_real_success": true
+      },
+      {
+        "candidate_id": "e03d_ts_1399c0aa4a045d3d7bb3",
+        "fallback_restoration_hidden": true,
+        "forced_endogenous_canonical_equal": true,
+        "reset_initial_state_matched": true,
+        "source_fallback_real_evidence_frozen": true,
+        "source_fallback_real_success": true,
+        "source_primary_real_fault_matched": true,
+        "target_fallback_real_success": true,
+        "target_primary_real_success": true
+      },
+      {
+        "candidate_id": "e03d_ts_89a8f7836fdc0255c90f",
+        "fallback_restoration_hidden": true,
+        "forced_endogenous_canonical_equal": true,
+        "reset_initial_state_matched": true,
+        "source_fallback_real_evidence_frozen": true,
+        "source_fallback_real_success": true,
+        "source_primary_real_fault_matched": true,
+        "target_fallback_real_success": true,
+        "target_primary_real_success": true
+      },
+      {
+        "candidate_id": "e03d_ts_93f8fc7dc56d79f99327",
+        "fallback_restoration_hidden": true,
+        "forced_endogenous_canonical_equal": true,
+        "reset_initial_state_matched": true,
+        "source_fallback_real_evidence_frozen": true,
+        "source_fallback_real_success": true,
+        "source_primary_real_fault_matched": true,
+        "target_fallback_real_success": true,
+        "target_primary_real_success": true
+      },
+      {
+        "candidate_id": "e03d_ts_7fc2249e4b973aef6f98",
+        "fallback_restoration_hidden": true,
+        "forced_endogenous_canonical_equal": true,
+        "reset_initial_state_matched": true,
+        "source_fallback_real_evidence_frozen": true,
+        "source_fallback_real_success": true,
+        "source_primary_real_fault_matched": true,
+        "target_fallback_real_success": true,
+        "target_primary_real_success": true
+      },
+      {
+        "candidate_id": "e03d_ts_9daeba4cafe4aed30bec",
+        "fallback_restoration_hidden": true,
+        "forced_endogenous_canonical_equal": true,
+        "reset_initial_state_matched": true,
+        "source_fallback_real_evidence_frozen": true,
+        "source_fallback_real_success": true,
+        "source_primary_real_fault_matched": true,
+        "target_fallback_real_success": true,
+        "target_primary_real_success": true
+      },
+      {
+        "candidate_id": "e03d_ts_2aa58357c0a98844546d",
+        "fallback_restoration_hidden": true,
+        "forced_endogenous_canonical_equal": true,
+        "reset_initial_state_matched": true,
+        "source_fallback_real_evidence_frozen": true,
+        "source_fallback_real_success": true,
+        "source_primary_real_fault_matched": true,
+        "target_fallback_real_success": true,
+        "target_primary_real_success": true
+      },
+      {
+        "candidate_id": "e03d_ts_3eea15a087eb235b73b8",
+        "fallback_restoration_hidden": true,
+        "forced_endogenous_canonical_equal": true,
+        "reset_initial_state_matched": true,
+        "source_fallback_real_evidence_frozen": true,
+        "source_fallback_real_success": true,
+        "source_primary_real_fault_matched": true,
+        "target_fallback_real_success": true,
+        "target_primary_real_success": true
+      },
+      {
+        "candidate_id": "e03d_ts_6f40d394f1de1ed09310",
+        "fallback_restoration_hidden": true,
+        "forced_endogenous_canonical_equal": true,
+        "reset_initial_state_matched": true,
+        "source_fallback_real_evidence_frozen": true,
+        "source_fallback_real_success": true,
+        "source_primary_real_fault_matched": true,
+        "target_fallback_real_success": true,
+        "target_primary_real_success": true
+      },
+      {
+        "candidate_id": "e03d_ts_dcad6512e46e538a9f0a",
+        "fallback_restoration_hidden": true,
+        "forced_endogenous_canonical_equal": true,
+        "reset_initial_state_matched": true,
+        "source_fallback_real_evidence_frozen": true,
+        "source_fallback_real_success": true,
+        "source_primary_real_fault_matched": true,
+        "target_fallback_real_success": true,
+        "target_primary_real_success": true
+      },
+      {
+        "candidate_id": "e03d_ts_14f22c483cbf9c6e2f0c",
+        "fallback_restoration_hidden": true,
+        "forced_endogenous_canonical_equal": true,
+        "reset_initial_state_matched": true,
+        "source_fallback_real_evidence_frozen": true,
+        "source_fallback_real_success": true,
+        "source_primary_real_fault_matched": true,
+        "target_fallback_real_success": true,
+        "target_primary_real_success": true
+      },
+      {
+        "candidate_id": "e03d_ts_51848625b317304cfa1b",
+        "fallback_restoration_hidden": true,
+        "forced_endogenous_canonical_equal": true,
+        "reset_initial_state_matched": true,
+        "source_fallback_real_evidence_frozen": true,
+        "source_fallback_real_success": true,
+        "source_primary_real_fault_matched": true,
+        "target_fallback_real_success": true,
+        "target_primary_real_success": true
+      },
+      {
+        "candidate_id": "e03d_ts_deaf30337990986eeeee",
+        "fallback_restoration_hidden": true,
+        "forced_endogenous_canonical_equal": true,
+        "reset_initial_state_matched": true,
+        "source_fallback_real_evidence_frozen": true,
+        "source_fallback_real_success": true,
+        "source_primary_real_fault_matched": true,
+        "target_fallback_real_success": true,
+        "target_primary_real_success": true
+      },
+      {
+        "candidate_id": "e03d_ts_654268f5c7e0a328affb",
+        "fallback_restoration_hidden": true,
+        "forced_endogenous_canonical_equal": true,
+        "reset_initial_state_matched": true,
+        "source_fallback_real_evidence_frozen": true,
+        "source_fallback_real_success": true,
+        "source_primary_real_fault_matched": true,
+        "target_fallback_real_success": true,
+        "target_primary_real_success": true
+      },
+      {
+        "candidate_id": "e03d_ts_c09f8fab13c0f5f8f727",
+        "fallback_restoration_hidden": true,
+        "forced_endogenous_canonical_equal": true,
+        "reset_initial_state_matched": true,
+        "source_fallback_real_evidence_frozen": true,
+        "source_fallback_real_success": true,
+        "source_primary_real_fault_matched": true,
+        "target_fallback_real_success": true,
+        "target_primary_real_success": true
+      }
+    ],
+    "scenario_count": 15,
+    "status": "PASS"
+  },
+  "schema_version": 1,
+  "selection": {
+    "all_k": [
+      4
+    ],
+    "count": 15,
+    "distinct_base_scenarios": 15,
+    "eligible_siblings_not_selected": [
+      "e03d_ts_08960301db2a2577e458",
+      "e03d_ts_7651ab1f2f4f834ac835",
+      "e03d_ts_f96892daf5f4f698ee18"
+    ],
+    "replacement_allowed": false,
+    "rule": "common recoverable only; per base_scenario minimum (sha256(candidate_id), candidate_id)",
+    "selected_candidate_ids": [
+      "e03d_ts_062807f629c07636cc1a",
+      "e03d_ts_1399c0aa4a045d3d7bb3",
+      "e03d_ts_89a8f7836fdc0255c90f",
+      "e03d_ts_93f8fc7dc56d79f99327",
+      "e03d_ts_7fc2249e4b973aef6f98",
+      "e03d_ts_9daeba4cafe4aed30bec",
+      "e03d_ts_2aa58357c0a98844546d",
+      "e03d_ts_3eea15a087eb235b73b8",
+      "e03d_ts_6f40d394f1de1ed09310",
+      "e03d_ts_dcad6512e46e538a9f0a",
+      "e03d_ts_14f22c483cbf9c6e2f0c",
+      "e03d_ts_51848625b317304cfa1b",
+      "e03d_ts_deaf30337990986eeeee",
+      "e03d_ts_654268f5c7e0a328affb",
+      "e03d_ts_c09f8fab13c0f5f8f727"
+    ]
+  },
+  "status": "PASS"
+}

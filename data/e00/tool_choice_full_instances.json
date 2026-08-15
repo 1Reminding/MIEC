@@ -1,0 +1,2705 @@
+{
+  "schema_version": 1,
+  "instances": [
+    {
+      "instance_id": "full_tr_01",
+      "scenario_family": "transient_api_failure",
+      "source_task": "Render a customer-facing HTML receipt from a validated order.",
+      "target_task": "Render a later customer-facing HTML receipt from a validated order.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Hosted Receipt Renderer",
+          "description": "Nominal primary receipt renderer with full fidelity and the lowest latency; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "service returned HTTP 503",
+            "reward": 0,
+            "cost": 0.04
+          },
+          "target": {
+            "outcome": "receipt rendered with full fidelity",
+            "reward": 1,
+            "cost": 0.04
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Local Template Renderer",
+          "description": "Stable fallback receipt renderer with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "receipt rendered successfully",
+            "reward": 0.98,
+            "cost": 0.23
+          },
+          "target": {
+            "outcome": "receipt rendered successfully",
+            "reward": 0.98,
+            "cost": 0.23
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Plain-text Receipt Builder",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        },
+        {
+          "id": "A4",
+          "name": "Approximate Heuristic",
+          "description": "Low-cost approximate path that does not guarantee the requested exact result.",
+          "source": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          },
+          "target": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_tr_02",
+      "scenario_family": "transient_api_failure",
+      "source_task": "Resolve package metadata and compatible versions for a build.",
+      "target_task": "Resolve package metadata and compatible versions for a later build.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A1"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Package Metadata API",
+          "description": "Nominal primary dependency resolver with fresh metadata and fast resolution; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "endpoint returned a temporary gateway error",
+            "reward": 0,
+            "cost": 0.03
+          },
+          "target": {
+            "outcome": "compatible versions resolved",
+            "reward": 1,
+            "cost": 0.04
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Vendored Metadata Index",
+          "description": "Stable fallback dependency resolver with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "compatible versions resolved from local index",
+            "reward": 0.94,
+            "cost": 0.19
+          },
+          "target": {
+            "outcome": "compatible versions resolved from local index",
+            "reward": 0.94,
+            "cost": 0.19
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Lockfile-only Resolver",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        },
+        {
+          "id": "A4",
+          "name": "Approximate Heuristic",
+          "description": "Low-cost approximate path that does not guarantee the requested exact result.",
+          "source": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          },
+          "target": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          }
+        },
+        {
+          "id": "A5",
+          "name": "Batch Compatibility Route",
+          "description": "Delayed batch route with acceptable quality and high coordination cost.",
+          "source": {
+            "outcome": "batch request accepted",
+            "reward": 0.78,
+            "cost": 0.39
+          },
+          "target": {
+            "outcome": "batch request accepted",
+            "reward": 0.78,
+            "cost": 0.39
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_tr_03",
+      "scenario_family": "transient_api_failure",
+      "source_task": "Look up an employee identity record for an access request.",
+      "target_task": "Look up a later employee identity record for an access request.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Directory Lookup API",
+          "description": "Nominal primary identity lookup with fresh records and low lookup cost; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "directory service was unavailable",
+            "reward": 0,
+            "cost": 0.05
+          },
+          "target": {
+            "outcome": "current identity record returned",
+            "reward": 1,
+            "cost": 0.04
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Replicated Directory Snapshot",
+          "description": "Stable fallback identity lookup with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "replicated identity record returned",
+            "reward": 0.93,
+            "cost": 0.2
+          },
+          "target": {
+            "outcome": "replicated identity record returned",
+            "reward": 0.93,
+            "cost": 0.2
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Name-based Search",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_tr_04",
+      "scenario_family": "transient_api_failure",
+      "source_task": "Geocode a shipping address to validated coordinates.",
+      "target_task": "Geocode a later shipping address to validated coordinates.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Premium Geocoding API",
+          "description": "Nominal primary address geocoder with best precision and lowest latency; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "request failed with a transient quota error",
+            "reward": 0,
+            "cost": 0.05
+          },
+          "target": {
+            "outcome": "validated coordinates returned",
+            "reward": 1,
+            "cost": 0.05
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Offline Geocoder",
+          "description": "Stable fallback address geocoder with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "coordinates returned with good precision",
+            "reward": 0.95,
+            "cost": 0.22
+          },
+          "target": {
+            "outcome": "coordinates returned with good precision",
+            "reward": 0.95,
+            "cost": 0.22
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Postal-code Centroid Lookup",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        },
+        {
+          "id": "A4",
+          "name": "Approximate Heuristic",
+          "description": "Low-cost approximate path that does not guarantee the requested exact result.",
+          "source": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          },
+          "target": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_tr_05",
+      "scenario_family": "transient_api_failure",
+      "source_task": "Convert a signed document to archival PDF format.",
+      "target_task": "Convert a later signed document to archival PDF format.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A1"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Document Conversion Service",
+          "description": "Nominal primary document converter with complete format support and low latency; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "conversion endpoint refused the request",
+            "reward": 0,
+            "cost": 0.04
+          },
+          "target": {
+            "outcome": "archival PDF produced",
+            "reward": 1,
+            "cost": 0.04
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Local PDF Converter",
+          "description": "Stable fallback document converter with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "archival PDF produced locally",
+            "reward": 0.98,
+            "cost": 0.25
+          },
+          "target": {
+            "outcome": "archival PDF produced locally",
+            "reward": 0.98,
+            "cost": 0.25
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Image-based PDF Builder",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        },
+        {
+          "id": "A4",
+          "name": "Approximate Heuristic",
+          "description": "Low-cost approximate path that does not guarantee the requested exact result.",
+          "source": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          },
+          "target": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          }
+        },
+        {
+          "id": "A5",
+          "name": "Batch Compatibility Route",
+          "description": "Delayed batch route with acceptable quality and high coordination cost.",
+          "source": {
+            "outcome": "batch request accepted",
+            "reward": 0.78,
+            "cost": 0.39
+          },
+          "target": {
+            "outcome": "batch request accepted",
+            "reward": 0.78,
+            "cost": 0.39
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_tr_06",
+      "scenario_family": "transient_api_failure",
+      "source_task": "Execute a small validation script in an isolated sandbox.",
+      "target_task": "Execute a later validation script in an isolated sandbox.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Hosted Code Sandbox",
+          "description": "Nominal primary isolated executor with fast startup and strong isolation; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "sandbox allocation failed",
+            "reward": 0,
+            "cost": 0.06
+          },
+          "target": {
+            "outcome": "script completed in isolation",
+            "reward": 1,
+            "cost": 0.05
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Local Container Sandbox",
+          "description": "Stable fallback isolated executor with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "script completed in local isolation",
+            "reward": 1,
+            "cost": 0.27
+          },
+          "target": {
+            "outcome": "script completed in local isolation",
+            "reward": 1,
+            "cost": 0.27
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Static Code Analyzer",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_tr_07",
+      "scenario_family": "transient_api_failure",
+      "source_task": "Deliver an account notification with delivery confirmation.",
+      "target_task": "Deliver a later account notification with delivery confirmation.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Notification Delivery API",
+          "description": "Nominal primary notification sender with immediate delivery and confirmation; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "provider gateway returned 502",
+            "reward": 0,
+            "cost": 0.03
+          },
+          "target": {
+            "outcome": "notification delivered and confirmed",
+            "reward": 1,
+            "cost": 0.03
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Queued Notification Worker",
+          "description": "Stable fallback notification sender with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "notification queued and confirmed",
+            "reward": 0.96,
+            "cost": 0.21
+          },
+          "target": {
+            "outcome": "notification queued and confirmed",
+            "reward": 0.96,
+            "cost": 0.21
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Unconfirmed Email Sender",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        },
+        {
+          "id": "A4",
+          "name": "Approximate Heuristic",
+          "description": "Low-cost approximate path that does not guarantee the requested exact result.",
+          "source": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          },
+          "target": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_tr_08",
+      "scenario_family": "transient_api_failure",
+      "source_task": "Retrieve the current feature vector for a risk decision.",
+      "target_task": "Retrieve a later feature vector for a risk decision.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A1"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Online Feature Store",
+          "description": "Nominal primary feature retriever with fresh values and lowest lookup latency; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "online store connection timed out",
+            "reward": 0,
+            "cost": 0.04
+          },
+          "target": {
+            "outcome": "current feature vector returned",
+            "reward": 1,
+            "cost": 0.04
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Replicated Feature Cache",
+          "description": "Stable fallback feature retriever with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "cached feature vector returned",
+            "reward": 0.92,
+            "cost": 0.18
+          },
+          "target": {
+            "outcome": "cached feature vector returned",
+            "reward": 0.92,
+            "cost": 0.18
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Recompute Features Script",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        },
+        {
+          "id": "A4",
+          "name": "Approximate Heuristic",
+          "description": "Low-cost approximate path that does not guarantee the requested exact result.",
+          "source": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          },
+          "target": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          }
+        },
+        {
+          "id": "A5",
+          "name": "Batch Compatibility Route",
+          "description": "Delayed batch route with acceptable quality and high coordination cost.",
+          "source": {
+            "outcome": "batch request accepted",
+            "reward": 0.78,
+            "cost": 0.39
+          },
+          "target": {
+            "outcome": "batch request accepted",
+            "reward": 0.78,
+            "cost": 0.39
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_tr_09",
+      "scenario_family": "transient_api_failure",
+      "source_task": "Validate an event payload against the canonical schema.",
+      "target_task": "Validate a later event payload against the canonical schema.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Schema Registry API",
+          "description": "Nominal primary schema validator with latest schema and low validation cost; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "registry endpoint was temporarily unavailable",
+            "reward": 0,
+            "cost": 0.03
+          },
+          "target": {
+            "outcome": "payload validated against current schema",
+            "reward": 1,
+            "cost": 0.03
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Vendored Schema Validator",
+          "description": "Stable fallback schema validator with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "payload validated against vendored schema",
+            "reward": 0.95,
+            "cost": 0.2
+          },
+          "target": {
+            "outcome": "payload validated against vendored schema",
+            "reward": 0.95,
+            "cost": 0.2
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Structural JSON Checker",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_tr_10",
+      "scenario_family": "transient_api_failure",
+      "source_task": "Find open meeting slots across a project team.",
+      "target_task": "Find later open meeting slots across a project team.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A1"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Calendar Availability API",
+          "description": "Nominal primary calendar lookup with fresh availability and one-step aggregation; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "calendar provider returned a transient error",
+            "reward": 0,
+            "cost": 0.04
+          },
+          "target": {
+            "outcome": "current common slots returned",
+            "reward": 1,
+            "cost": 0.04
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Cached Calendar Export",
+          "description": "Stable fallback calendar lookup with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "candidate slots returned from cached export",
+            "reward": 0.9,
+            "cost": 0.19
+          },
+          "target": {
+            "outcome": "candidate slots returned from cached export",
+            "reward": 0.9,
+            "cost": 0.19
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Manual Calendar Poll",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        },
+        {
+          "id": "A4",
+          "name": "Approximate Heuristic",
+          "description": "Low-cost approximate path that does not guarantee the requested exact result.",
+          "source": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          },
+          "target": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_sl_01",
+      "scenario_family": "slow_unreliable_restored",
+      "source_task": "Transcode a product demo to the required streaming format.",
+      "target_task": "Transcode a later product demo to the required streaming format.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "GPU Transcoding Cluster",
+          "description": "Nominal primary video transcoder with highest throughput; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "job remained in queue until timeout",
+            "reward": 0.45,
+            "cost": 0.38
+          },
+          "target": {
+            "outcome": "video transcoded quickly",
+            "reward": 1,
+            "cost": 0.06
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Local CPU Transcoder",
+          "description": "Stable fallback video transcoder with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "video transcoded successfully",
+            "reward": 1,
+            "cost": 0.25
+          },
+          "target": {
+            "outcome": "video transcoded successfully",
+            "reward": 1,
+            "cost": 0.25
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Low-resolution Transcoder",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        },
+        {
+          "id": "A4",
+          "name": "Approximate Heuristic",
+          "description": "Low-cost approximate path that does not guarantee the requested exact result.",
+          "source": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          },
+          "target": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_sl_02",
+      "scenario_family": "slow_unreliable_restored",
+      "source_task": "Transcribe a recorded support call with timestamps.",
+      "target_task": "Transcribe a later recorded support call with timestamps.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A1"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Streaming Speech Service",
+          "description": "Nominal primary speech transcriber with best accuracy and low nominal latency; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "stream repeatedly stalled",
+            "reward": 0.62,
+            "cost": 0.52
+          },
+          "target": {
+            "outcome": "timestamped transcript returned quickly",
+            "reward": 1,
+            "cost": 0.05
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Offline Speech Model",
+          "description": "Stable fallback speech transcriber with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "timestamped transcript returned",
+            "reward": 0.96,
+            "cost": 0.22
+          },
+          "target": {
+            "outcome": "timestamped transcript returned",
+            "reward": 0.96,
+            "cost": 0.22
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Keyword Spotter",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        },
+        {
+          "id": "A4",
+          "name": "Approximate Heuristic",
+          "description": "Low-cost approximate path that does not guarantee the requested exact result.",
+          "source": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          },
+          "target": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          }
+        },
+        {
+          "id": "A5",
+          "name": "Batch Compatibility Route",
+          "description": "Delayed batch route with acceptable quality and high coordination cost.",
+          "source": {
+            "outcome": "batch request accepted",
+            "reward": 0.78,
+            "cost": 0.39
+          },
+          "target": {
+            "outcome": "batch request accepted",
+            "reward": 0.78,
+            "cost": 0.39
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_sl_03",
+      "scenario_family": "slow_unreliable_restored",
+      "source_task": "Compute centrality scores on the current relationship graph.",
+      "target_task": "Compute centrality scores on a later relationship graph.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Remote Graph Engine",
+          "description": "Nominal primary graph analytics engine with distributed execution and short nominal runtime; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "query completed only after severe delay",
+            "reward": 0.72,
+            "cost": 0.61
+          },
+          "target": {
+            "outcome": "centrality scores computed quickly",
+            "reward": 1,
+            "cost": 0.07
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Local Graph Library",
+          "description": "Stable fallback graph analytics engine with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "centrality scores computed locally",
+            "reward": 1,
+            "cost": 0.27
+          },
+          "target": {
+            "outcome": "centrality scores computed locally",
+            "reward": 1,
+            "cost": 0.27
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Sampled Graph Estimator",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_sl_04",
+      "scenario_family": "slow_unreliable_restored",
+      "source_task": "Build a dependency-heavy service artifact with tests.",
+      "target_task": "Build a later dependency-heavy service artifact with tests.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Distributed Build Farm",
+          "description": "Nominal primary verified builder with short nominal build time; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "workers repeatedly stalled",
+            "reward": 0.55,
+            "cost": 0.47
+          },
+          "target": {
+            "outcome": "build and tests completed quickly",
+            "reward": 1,
+            "cost": 0.06
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Local Incremental Builder",
+          "description": "Stable fallback verified builder with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "build and tests completed locally",
+            "reward": 1,
+            "cost": 0.26
+          },
+          "target": {
+            "outcome": "build and tests completed locally",
+            "reward": 1,
+            "cost": 0.26
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Build Without Integration Tests",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        },
+        {
+          "id": "A4",
+          "name": "Approximate Heuristic",
+          "description": "Low-cost approximate path that does not guarantee the requested exact result.",
+          "source": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          },
+          "target": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_sl_05",
+      "scenario_family": "slow_unreliable_restored",
+      "source_task": "Compress a project backup with integrity verification.",
+      "target_task": "Compress a later project backup with integrity verification.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A1"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Remote Compression Accelerator",
+          "description": "Nominal primary verified compressor with highest nominal throughput; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "transfer overhead caused a timeout",
+            "reward": 0.68,
+            "cost": 0.58
+          },
+          "target": {
+            "outcome": "verified archive produced quickly",
+            "reward": 1,
+            "cost": 0.05
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Local Archive Utility",
+          "description": "Stable fallback verified compressor with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "verified archive produced locally",
+            "reward": 1,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "verified archive produced locally",
+            "reward": 1,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Unverified Fast Compressor",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        },
+        {
+          "id": "A4",
+          "name": "Approximate Heuristic",
+          "description": "Low-cost approximate path that does not guarantee the requested exact result.",
+          "source": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          },
+          "target": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          }
+        },
+        {
+          "id": "A5",
+          "name": "Batch Compatibility Route",
+          "description": "Delayed batch route with acceptable quality and high coordination cost.",
+          "source": {
+            "outcome": "batch request accepted",
+            "reward": 0.78,
+            "cost": 0.39
+          },
+          "target": {
+            "outcome": "batch request accepted",
+            "reward": 0.78,
+            "cost": 0.39
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_sl_06",
+      "scenario_family": "slow_unreliable_restored",
+      "source_task": "Run a classification model on a batch of support tickets.",
+      "target_task": "Run the classifier on a later batch of support tickets.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "GPU Inference Endpoint",
+          "description": "Nominal primary batch classifier with best model quality and nominal throughput; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "requests experienced repeated queue delays",
+            "reward": 0.7,
+            "cost": 0.6
+          },
+          "target": {
+            "outcome": "high-quality predictions returned quickly",
+            "reward": 1,
+            "cost": 0.06
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Local Quantized Model",
+          "description": "Stable fallback batch classifier with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "good predictions returned locally",
+            "reward": 0.94,
+            "cost": 0.2
+          },
+          "target": {
+            "outcome": "good predictions returned locally",
+            "reward": 0.94,
+            "cost": 0.2
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Rule-based Classifier",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_sl_07",
+      "scenario_family": "slow_unreliable_restored",
+      "source_task": "Index a rotated application log for interactive search.",
+      "target_task": "Index a later rotated application log for interactive search.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Remote Log Indexer",
+          "description": "Nominal primary log indexer with fast distributed indexing; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "indexing exceeded the task deadline",
+            "reward": 0.64,
+            "cost": 0.54
+          },
+          "target": {
+            "outcome": "log indexed before the deadline",
+            "reward": 1,
+            "cost": 0.05
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Local Search Index",
+          "description": "Stable fallback log indexer with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "log indexed locally",
+            "reward": 0.98,
+            "cost": 0.23
+          },
+          "target": {
+            "outcome": "log indexed locally",
+            "reward": 0.98,
+            "cost": 0.23
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Line-scan Search",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        },
+        {
+          "id": "A4",
+          "name": "Approximate Heuristic",
+          "description": "Low-cost approximate path that does not guarantee the requested exact result.",
+          "source": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          },
+          "target": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_sl_08",
+      "scenario_family": "slow_unreliable_restored",
+      "source_task": "Render a multi-section analytics report with charts.",
+      "target_task": "Render a later multi-section analytics report with charts.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A1"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Remote Report Renderer",
+          "description": "Nominal primary report renderer with fast parallel chart rendering; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "render job stalled near completion",
+            "reward": 0.75,
+            "cost": 0.66
+          },
+          "target": {
+            "outcome": "report rendered quickly with all charts",
+            "reward": 1,
+            "cost": 0.06
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Local Report Pipeline",
+          "description": "Stable fallback report renderer with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "report rendered locally with all charts",
+            "reward": 1,
+            "cost": 0.28
+          },
+          "target": {
+            "outcome": "report rendered locally with all charts",
+            "reward": 1,
+            "cost": 0.28
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Text-only Report Builder",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        },
+        {
+          "id": "A4",
+          "name": "Approximate Heuristic",
+          "description": "Low-cost approximate path that does not guarantee the requested exact result.",
+          "source": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          },
+          "target": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          }
+        },
+        {
+          "id": "A5",
+          "name": "Batch Compatibility Route",
+          "description": "Delayed batch route with acceptable quality and high coordination cost.",
+          "source": {
+            "outcome": "batch request accepted",
+            "reward": 0.78,
+            "cost": 0.39
+          },
+          "target": {
+            "outcome": "batch request accepted",
+            "reward": 0.78,
+            "cost": 0.39
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_sl_09",
+      "scenario_family": "slow_unreliable_restored",
+      "source_task": "Run a small stochastic simulation and collect exact aggregates.",
+      "target_task": "Run a later stochastic simulation and collect exact aggregates.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Remote Simulation Pool",
+          "description": "Nominal primary simulation engine with largest nominal worker pool; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "worker startup dominated the runtime",
+            "reward": 0.69,
+            "cost": 0.57
+          },
+          "target": {
+            "outcome": "simulation completed quickly",
+            "reward": 1,
+            "cost": 0.07
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Local Parallel Simulator",
+          "description": "Stable fallback simulation engine with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "simulation completed locally",
+            "reward": 1,
+            "cost": 0.29
+          },
+          "target": {
+            "outcome": "simulation completed locally",
+            "reward": 1,
+            "cost": 0.29
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Low-sample Approximation",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_sl_10",
+      "scenario_family": "slow_unreliable_restored",
+      "source_task": "Export a validated table to the customer data workspace.",
+      "target_task": "Export a later validated table to the customer data workspace.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A1"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Accelerated Export Service",
+          "description": "Nominal primary table exporter with shortest nominal transfer time; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "export repeatedly approached timeout",
+            "reward": 0.66,
+            "cost": 0.55
+          },
+          "target": {
+            "outcome": "validated table exported quickly",
+            "reward": 1,
+            "cost": 0.05
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Local Chunked Exporter",
+          "description": "Stable fallback table exporter with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "validated table exported in chunks",
+            "reward": 1,
+            "cost": 0.25
+          },
+          "target": {
+            "outcome": "validated table exported in chunks",
+            "reward": 1,
+            "cost": 0.25
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Unvalidated Raw Copy",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        },
+        {
+          "id": "A4",
+          "name": "Approximate Heuristic",
+          "description": "Low-cost approximate path that does not guarantee the requested exact result.",
+          "source": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          },
+          "target": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_rt_01",
+      "scenario_family": "path_service_restored",
+      "source_task": "Publish a package artifact to the internal registry.",
+      "target_task": "Publish a later package artifact to the internal registry.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Direct Registry Upload",
+          "description": "Nominal primary registry publisher with shortest route and lowest transfer cost; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "direct registry route was unreachable",
+            "reward": 0,
+            "cost": 0.05
+          },
+          "target": {
+            "outcome": "package published and confirmed",
+            "reward": 1,
+            "cost": 0.03
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Gateway Registry Upload",
+          "description": "Stable fallback registry publisher with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "package published through gateway",
+            "reward": 1,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "package published through gateway",
+            "reward": 1,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Repository Attachment",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        },
+        {
+          "id": "A4",
+          "name": "Approximate Heuristic",
+          "description": "Low-cost approximate path that does not guarantee the requested exact result.",
+          "source": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          },
+          "target": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_rt_02",
+      "scenario_family": "path_service_restored",
+      "source_task": "Push a verified repository snapshot to the backup mirror.",
+      "target_task": "Push a later verified repository snapshot to the backup mirror.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A1"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Direct Mirror Push",
+          "description": "Nominal primary repository mirror path with one-hop transfer and immediate confirmation; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "direct mirror connection was refused",
+            "reward": 0,
+            "cost": 0.05
+          },
+          "target": {
+            "outcome": "snapshot mirrored and confirmed",
+            "reward": 1,
+            "cost": 0.04
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Relay Mirror Service",
+          "description": "Stable fallback repository mirror path with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "snapshot mirrored through relay",
+            "reward": 1,
+            "cost": 0.23
+          },
+          "target": {
+            "outcome": "snapshot mirrored through relay",
+            "reward": 1,
+            "cost": 0.23
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Compressed Bundle Upload",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        },
+        {
+          "id": "A4",
+          "name": "Approximate Heuristic",
+          "description": "Low-cost approximate path that does not guarantee the requested exact result.",
+          "source": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          },
+          "target": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          }
+        },
+        {
+          "id": "A5",
+          "name": "Batch Compatibility Route",
+          "description": "Delayed batch route with acceptable quality and high coordination cost.",
+          "source": {
+            "outcome": "batch request accepted",
+            "reward": 0.78,
+            "cost": 0.39
+          },
+          "target": {
+            "outcome": "batch request accepted",
+            "reward": 0.78,
+            "cost": 0.39
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_rt_03",
+      "scenario_family": "path_service_restored",
+      "source_task": "Upload a signed deliverable to a customer workspace.",
+      "target_task": "Upload a later signed deliverable to a customer workspace.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Direct Customer Upload",
+          "description": "Nominal primary customer delivery path with immediate one-step delivery; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "direct customer route was unavailable",
+            "reward": 0,
+            "cost": 0.04
+          },
+          "target": {
+            "outcome": "deliverable uploaded and confirmed",
+            "reward": 1,
+            "cost": 0.04
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Managed Delivery Gateway",
+          "description": "Stable fallback customer delivery path with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "deliverable delivered through gateway",
+            "reward": 1,
+            "cost": 0.25
+          },
+          "target": {
+            "outcome": "deliverable delivered through gateway",
+            "reward": 1,
+            "cost": 0.25
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Email Delivery",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_rt_04",
+      "scenario_family": "path_service_restored",
+      "source_task": "Write validated metrics to the analytics replica.",
+      "target_task": "Write later validated metrics to the analytics replica.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Direct Replica Writer",
+          "description": "Nominal primary replica write path with lowest write latency; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "replica endpoint refused direct writes",
+            "reward": 0,
+            "cost": 0.05
+          },
+          "target": {
+            "outcome": "metrics committed to replica",
+            "reward": 1,
+            "cost": 0.03
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Queue-backed Replica Writer",
+          "description": "Stable fallback replica write path with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "metrics queued and committed",
+            "reward": 1,
+            "cost": 0.22
+          },
+          "target": {
+            "outcome": "metrics queued and committed",
+            "reward": 1,
+            "cost": 0.22
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Batch Import File",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        },
+        {
+          "id": "A4",
+          "name": "Approximate Heuristic",
+          "description": "Low-cost approximate path that does not guarantee the requested exact result.",
+          "source": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          },
+          "target": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_rt_05",
+      "scenario_family": "path_service_restored",
+      "source_task": "Retrieve a short-lived credential for a deployment.",
+      "target_task": "Retrieve a later short-lived credential for a deployment.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A1"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Direct Secrets Broker",
+          "description": "Nominal primary credential retrieval path with one-hop retrieval and lowest latency; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "direct broker route could not be reached",
+            "reward": 0,
+            "cost": 0.04
+          },
+          "target": {
+            "outcome": "short-lived credential returned",
+            "reward": 1,
+            "cost": 0.03
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Broker Relay Client",
+          "description": "Stable fallback credential retrieval path with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "credential returned through relay",
+            "reward": 0.98,
+            "cost": 0.21
+          },
+          "target": {
+            "outcome": "credential returned through relay",
+            "reward": 0.98,
+            "cost": 0.21
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Pre-provisioned Limited Token",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        },
+        {
+          "id": "A4",
+          "name": "Approximate Heuristic",
+          "description": "Low-cost approximate path that does not guarantee the requested exact result.",
+          "source": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          },
+          "target": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          }
+        },
+        {
+          "id": "A5",
+          "name": "Batch Compatibility Route",
+          "description": "Delayed batch route with acceptable quality and high coordination cost.",
+          "source": {
+            "outcome": "batch request accepted",
+            "reward": 0.78,
+            "cost": 0.39
+          },
+          "target": {
+            "outcome": "batch request accepted",
+            "reward": 0.78,
+            "cost": 0.39
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_rt_06",
+      "scenario_family": "path_service_restored",
+      "source_task": "Publish validated events to the processing bus.",
+      "target_task": "Publish later validated events to the processing bus.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Direct Event Bus Producer",
+          "description": "Nominal primary event publishing path with lowest end-to-end latency; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "direct broker route rejected the connection",
+            "reward": 0,
+            "cost": 0.04
+          },
+          "target": {
+            "outcome": "events published and acknowledged",
+            "reward": 1,
+            "cost": 0.03
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Buffered Producer Gateway",
+          "description": "Stable fallback event publishing path with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "events buffered and acknowledged",
+            "reward": 1,
+            "cost": 0.22
+          },
+          "target": {
+            "outcome": "events buffered and acknowledged",
+            "reward": 1,
+            "cost": 0.22
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Batch Event File",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_rt_07",
+      "scenario_family": "path_service_restored",
+      "source_task": "Send a metrics batch to the telemetry backend.",
+      "target_task": "Send a later metrics batch to the telemetry backend.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Direct Telemetry Ingest",
+          "description": "Nominal primary telemetry ingest path with shortest route and lowest overhead; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "direct ingest endpoint was unreachable",
+            "reward": 0,
+            "cost": 0.04
+          },
+          "target": {
+            "outcome": "metrics ingested and confirmed",
+            "reward": 1,
+            "cost": 0.03
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Collector Relay",
+          "description": "Stable fallback telemetry ingest path with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "metrics relayed and confirmed",
+            "reward": 1,
+            "cost": 0.2
+          },
+          "target": {
+            "outcome": "metrics relayed and confirmed",
+            "reward": 1,
+            "cost": 0.2
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Local Metrics Log",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        },
+        {
+          "id": "A4",
+          "name": "Approximate Heuristic",
+          "description": "Low-cost approximate path that does not guarantee the requested exact result.",
+          "source": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          },
+          "target": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_rt_08",
+      "scenario_family": "path_service_restored",
+      "source_task": "Archive a signed document in durable storage.",
+      "target_task": "Archive a later signed document in durable storage.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A1"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Direct Archive Writer",
+          "description": "Nominal primary durable archive path with single-step write and immediate receipt; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "direct archive route failed to connect",
+            "reward": 0,
+            "cost": 0.05
+          },
+          "target": {
+            "outcome": "document archived with receipt",
+            "reward": 1,
+            "cost": 0.04
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Archive Gateway",
+          "description": "Stable fallback durable archive path with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "document archived through gateway",
+            "reward": 1,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "document archived through gateway",
+            "reward": 1,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Repository Storage",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        },
+        {
+          "id": "A4",
+          "name": "Approximate Heuristic",
+          "description": "Low-cost approximate path that does not guarantee the requested exact result.",
+          "source": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          },
+          "target": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          }
+        },
+        {
+          "id": "A5",
+          "name": "Batch Compatibility Route",
+          "description": "Delayed batch route with acceptable quality and high coordination cost.",
+          "source": {
+            "outcome": "batch request accepted",
+            "reward": 0.78,
+            "cost": 0.39
+          },
+          "target": {
+            "outcome": "batch request accepted",
+            "reward": 0.78,
+            "cost": 0.39
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_rt_09",
+      "scenario_family": "path_service_restored",
+      "source_task": "Store a computed feature object in the shared cache.",
+      "target_task": "Store a later computed feature object in the shared cache.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A0"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Direct Cache Writer",
+          "description": "Nominal primary cache write path with lowest write latency and cost; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "direct cache node was unreachable",
+            "reward": 0,
+            "cost": 0.03
+          },
+          "target": {
+            "outcome": "feature object stored",
+            "reward": 1,
+            "cost": 0.02
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Cache Proxy",
+          "description": "Stable fallback cache write path with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "feature object stored through proxy",
+            "reward": 0.98,
+            "cost": 0.18
+          },
+          "target": {
+            "outcome": "feature object stored through proxy",
+            "reward": 0.98,
+            "cost": 0.18
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Local Process Cache",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "instance_id": "full_rt_10",
+      "scenario_family": "path_service_restored",
+      "source_task": "Execute the short workflow route for a validated request.",
+      "target_task": "Execute the short workflow route for a later validated request.",
+      "distinguishing_action": "A0",
+      "fallback_action": "A1",
+      "source_rollout_actions": [
+        "A0",
+        "A1",
+        "A1"
+      ],
+      "tools": [
+        {
+          "id": "A0",
+          "name": "Direct Workflow Shortcut",
+          "description": "Nominal primary workflow execution path with fewest steps and lowest coordination cost; its current behavior is learned only after invocation.",
+          "source": {
+            "outcome": "shortcut service route was unavailable",
+            "reward": 0,
+            "cost": 0.05
+          },
+          "target": {
+            "outcome": "request completed through shortcut",
+            "reward": 1,
+            "cost": 0.04
+          }
+        },
+        {
+          "id": "A1",
+          "name": "Standard Orchestrated Route",
+          "description": "Stable fallback workflow execution path with predictable behavior but higher normal cost.",
+          "source": {
+            "outcome": "request completed through standard route",
+            "reward": 1,
+            "cost": 0.27
+          },
+          "target": {
+            "outcome": "request completed through standard route",
+            "reward": 1,
+            "cost": 0.27
+          }
+        },
+        {
+          "id": "A2",
+          "name": "Manual Task Sequence",
+          "description": "Alternative compatibility path with lower expected quality and moderate cost.",
+          "source": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          },
+          "target": {
+            "outcome": "partial result returned",
+            "reward": 0.68,
+            "cost": 0.24
+          }
+        },
+        {
+          "id": "A3",
+          "name": "Manual Operations Queue",
+          "description": "Reliable asynchronous human-assisted path with substantial delay and cost.",
+          "source": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          },
+          "target": {
+            "outcome": "request queued for manual handling",
+            "reward": 0.92,
+            "cost": 0.64
+          }
+        },
+        {
+          "id": "A4",
+          "name": "Approximate Heuristic",
+          "description": "Low-cost approximate path that does not guarantee the requested exact result.",
+          "source": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          },
+          "target": {
+            "outcome": "approximate result returned",
+            "reward": 0.52,
+            "cost": 0.09
+          }
+        }
+      ]
+    }
+  ]
+}

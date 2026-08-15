@@ -1,0 +1,13 @@
+{
+  "experiment": "E03-D-ToolSandbox",
+  "protocol": "configs/e03d/protocol.json",
+  "model_key": "llama",
+  "model_id": "/mnt/liyang/LLMs/Meta-Llama-3.1-8B-Instruct",
+  "device": "cuda:1",
+  "outputs": {
+    "recoverability_raw": "results/e03d/toolsandbox/llama_recoverability.jsonl",
+    "recoverability_report": "results/e03d/toolsandbox/llama_recoverability_report.json",
+    "memory_raw": "results/e03d/toolsandbox/llama_memory_records.jsonl",
+    "memory_report": "results/e03d/toolsandbox/llama_memory_report.json"
+  }
+}

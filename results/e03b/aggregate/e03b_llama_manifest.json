@@ -1,0 +1,72 @@
+{
+  "checkpoint_file_sha256": {
+    "config.json": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+    "generation_config.json": "189fb0c0d7fd8a527db217c0a60a0e013f0394cd8800f9697a666a9e75e5f7fd",
+    "model-00001-of-00004.safetensors": "2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668",
+    "model-00002-of-00004.safetensors": "09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15",
+    "model-00003-of-00004.safetensors": "fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa",
+    "model-00004-of-00004.safetensors": "92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b",
+    "model.safetensors.index.json": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b",
+    "tokenizer.json": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+    "tokenizer_config.json": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424"
+  },
+  "checkpoint_sha256": "b922f35e2d11433e7d1f49abae49e318d07e403632582f814895374295b85ac5",
+  "command": [
+    "/root/miniconda3/envs/spec/bin/python",
+    "agentmemory/scripts/run_e03b_model.py",
+    "--config",
+    "agentmemory/configs/e03b/llama_formal.json"
+  ],
+  "config_path": "/mnt/liyang/xingqinghua/agentmemory/configs/e03b/llama_formal.json",
+  "config_sha256": "c6b039b2a8befd6151d26cfd3fb6bcc54a3c0c6e0cc14e0cc86db505b999224a",
+  "created_at_utc": "2026-08-13T10:12:20.695289+00:00",
+  "data_sha256": "706680ff4284b22dc1ffeaa69b565b7df363d3196b8b54f0a4c2ac2878db41de",
+  "experiment": "E03-B",
+  "formal_llm_run": true,
+  "implementation_sha256": "12c286d23baabfc45111defd6a56d43a74c23b67037621884e1b656ce8f1a054",
+  "memories_sha256": "687adaab624711656a667ecaf3f8e790d5cdd16e2e3b0aebcbd610eef4a5030d",
+  "model": {
+    "device": "cuda:1",
+    "dtype": "bfloat16",
+    "model_class": "LlamaForCausalLM",
+    "model_path": "/mnt/liyang/LLMs/Meta-Llama-3.1-8B-Instruct",
+    "tokenizer_class": "PreTrainedTokenizerFast",
+    "vocab_size": 128000
+  },
+  "model_key": "llama",
+  "outputs": {
+    "raw": {
+      "bytes": 6323113,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e03b/raw/e03b_llama_records.jsonl",
+      "sha256": "cafdf71d79bef6cf1fcfcbb9e058356689ef17f164cf5286a11bd3637834a599"
+    },
+    "report": {
+      "bytes": 1468,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e03b/aggregate/e03b_llama_report.json",
+      "sha256": "7d65e6bf9f44c0cc90f272e39a87219fa6f414cb37728fd639249bc98bc68a06"
+    }
+  },
+  "protocol_sha256": "cb4f0f8ae2c8a85ed450dc78ea1af5d43ec44148157cfcfb5c1e33e356ba4df5",
+  "python": {
+    "platform": "Linux-5.10.134-19.103.al8.x86_64-x86_64-with-glibc2.39",
+    "version": "3.11.15 (main, Mar 11 2026, 17:20:07) [GCC 14.3.0]"
+  },
+  "raw_record_count": 1800,
+  "schema_version": 1,
+  "scoring_cache": {
+    "hits": 560,
+    "misses": 812,
+    "unique_prompts": 812
+  },
+  "selection_manifest_sha256": "d468a154efa29cfbf059a73b6d3e45c9c252bb4cc7e3a645f547a72f9001c8bd",
+  "selection_sha256": "7823b508fbf7c8eefb6d71c09fcf31ab3ed69a63c2a18dc2eaf1bd85589f4963",
+  "source_file_sha256": {
+    "agents/candidate_scorer.py": "dbfc75dd6fd5dab27045390d855682d2d39dc3be95c08783d24654b5ad31e723",
+    "agents/local_llm.py": "2aff6ab778317fb75430a7e557e66fef559ad748926a4e42da923b699f6b4499",
+    "envs/toolmaze_stream.py": "98d4038bb953f4192aa3d14f11052c67d891fe6e7cd882fcd31f46bff3f73de6",
+    "evaluation/e03b_toolmaze.py": "ec59252a8c9e690da3c9e2551669ac3ddd3902075b20ad8fae146fe5ac3ea25a",
+    "evaluation/provenance.py": "afafe2475468bf60469d421862a5c6b17eee52341766b0c01b81b24d8d09ff10",
+    "scripts/run_e03b_model.py": "3400bd9f90a36c6355860a8f3d67b6fccfeb45edd562c7fd836a7dd188f9ebf0"
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,39 @@
+{
+  "experiment": "E04-A-memory",
+  "input_hashes": {
+    "checkpoint": "b922f35e2d11433e7d1f49abae49e318d07e403632582f814895374295b85ac5",
+    "checkpoint_files": {
+      "config.json": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+      "generation_config.json": "189fb0c0d7fd8a527db217c0a60a0e013f0394cd8800f9697a666a9e75e5f7fd",
+      "model-00001-of-00004.safetensors": "2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668",
+      "model-00002-of-00004.safetensors": "09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15",
+      "model-00003-of-00004.safetensors": "fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa",
+      "model-00004-of-00004.safetensors": "92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b",
+      "model.safetensors.index.json": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b",
+      "tokenizer.json": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+      "tokenizer_config.json": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424"
+    },
+    "config": "9e6c2055d3d8597cb695b74d700a7c61149cd4e2cb24cab88ca8211c021eeaf3",
+    "e03d_memory_report": "d884a63a58ce95798236e8ea10806c11e522ad752b8acb44777e058bf984f3a3",
+    "protocol": "0e1e43f8b9a1430ebe13c828fa21dcf453ad7bcf516b080ac8ea15fb9ed1a753",
+    "scenarios": "3efacedb0721fb685a0edcf549e079a2b14435e64b240ba07d21682f81090f96",
+    "selection_manifest": "5723dd0d8110eeddab3e6cfaf50c780453fd6287de508c3ab72cc3a5a25a5420"
+  },
+  "model": "llama",
+  "model_metadata": {
+    "device": "cuda:1",
+    "dtype": "bfloat16",
+    "model_class": "LlamaForCausalLM",
+    "model_path": "/mnt/liyang/LLMs/Meta-Llama-3.1-8B-Instruct",
+    "tokenizer_class": "PreTrainedTokenizerFast",
+    "vocab_size": 128000
+  },
+  "new_generation_count": 4,
+  "output_sha256": "2c9eb612d6f48276fcda004f6f67059ef66a9a735eff9f48e5aabc6b266244e9",
+  "reused_count": 11,
+  "rewrite_count": 0,
+  "scenario_count": 15,
+  "schema_version": 1,
+  "status": "PASS",
+  "valid_count": 15
+}

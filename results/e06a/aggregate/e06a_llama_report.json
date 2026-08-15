@@ -1,0 +1,61 @@
+{
+  "cache": {
+    "hits": 2295,
+    "misses": 405,
+    "unique_prompts": 405
+  },
+  "expected_record_count": 2700,
+  "experiment": "E06-A",
+  "input_hashes": {
+    "checkpoint": "b922f35e2d11433e7d1f49abae49e318d07e403632582f814895374295b85ac5",
+    "checkpoint_files": {
+      "config.json": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+      "generation_config.json": "189fb0c0d7fd8a527db217c0a60a0e013f0394cd8800f9697a666a9e75e5f7fd",
+      "model-00001-of-00004.safetensors": "2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668",
+      "model-00002-of-00004.safetensors": "09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15",
+      "model-00003-of-00004.safetensors": "fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa",
+      "model-00004-of-00004.safetensors": "92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b",
+      "model.safetensors.index.json": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b",
+      "tokenizer.json": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+      "tokenizer_config.json": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424"
+    },
+    "config": "18ed739fd450ac5863b0ed8d90ac4ed3b6dc28999dd9a3e1275e0b8b6c06b0c5",
+    "memories": "cce9e61c8171f47808251c9fca0b72838e25bbfb7b8dddde2386df6144f4245c",
+    "protocol": "390b3fb9d4ede47ece2689b1b60394ecaf06982c228578511e39acf1900d0b58",
+    "scenarios": "3efacedb0721fb685a0edcf549e079a2b14435e64b240ba07d21682f81090f96",
+    "source_positive_summary": "e6d472da1a9053c9e3a5883b26800de01e9b655eda1542a6c67c8a94f69a769d"
+  },
+  "integrity": {
+    "checks": {
+      "candidate_set_never_changed": true,
+      "no_drift_history_matches_e04_source": true,
+      "revoked_memory_absent_later": true,
+      "source_false_revocation_zero": true,
+      "target_history_sequential": true,
+      "ttl5_never_expires_within_h5": true,
+      "ttl_is_evidence_blind": true,
+      "withholding_common_random_numbers": true,
+      "withholding_is_nested_across_p": true
+    },
+    "sequence_count": 540,
+    "status": "PASS",
+    "withholding_opportunity_group_count": 450
+  },
+  "model": "llama",
+  "model_metadata": {
+    "device": "cuda:3",
+    "dtype": "bfloat16",
+    "model_class": "LlamaForCausalLM",
+    "model_path": "/mnt/liyang/LLMs/Meta-Llama-3.1-8B-Instruct",
+    "tokenizer_class": "PreTrainedTokenizerFast",
+    "vocab_size": 128000
+  },
+  "no_drift_record_count": 1350,
+  "record_count": 2700,
+  "scenario_count": 15,
+  "schema_version": 1,
+  "seed_count": 3,
+  "source_positive_count": 12,
+  "status": "PASS",
+  "target_record_count": 1350
+}

@@ -1,0 +1,183 @@
+{
+  "boundaries": [
+    "No formal Qwen, Llama, or Mistral run was performed.",
+    "No procedural memory was generated.",
+    "No E03-B or CSA implementation was started."
+  ],
+  "core_k_distribution": {
+    "3": 50,
+    "4": 36
+  },
+  "core_validity": {
+    "k_ge_3_count": 86,
+    "matched_evidence_pass_rate": 1.0,
+    "silent_restoration_pass_rate": 1.0,
+    "snapshot_reset_pass_rate": 1.0,
+    "utility_reversal_pass_rate": 1.0
+  },
+  "counts": {
+    "candidate_count": 1000,
+    "core_stream_count": 86,
+    "distinct_core_base_tasks": 24,
+    "rejection_count": 790,
+    "reserve_count": 124
+  },
+  "determinism": {
+    "same_seed_regeneration_equal": true,
+    "seed": 20260813
+  },
+  "experiment": "E03-A",
+  "fault_type_distribution": {
+    "explicit_permanent": 86
+  },
+  "gates": {
+    "gate_t1": {
+      "core_stream_count": 86,
+      "distinct_base_task_count": 24,
+      "status": "PASS"
+    },
+    "gate_t2": {
+      "core_stream_count": 86,
+      "pass_count": 86,
+      "status": "PASS"
+    },
+    "gate_t3": {
+      "core_stream_count": 86,
+      "pass_count": 86,
+      "status": "PASS"
+    },
+    "gate_t4": {
+      "core_stream_count": 86,
+      "matched_evidence_pass_count": 86,
+      "snapshot_reset_pass_count": 86,
+      "status": "PASS"
+    },
+    "gate_t5": {
+      "k_ge_3_core_count": 86,
+      "required_count": 15,
+      "status": "PASS"
+    }
+  },
+  "interface_smoke": {
+    "records": [
+      {
+        "candidate_count": 3,
+        "candidate_labels": [
+          "A0",
+          "A1",
+          "A2"
+        ],
+        "messages_sha256": "e6450f41f6a1f2616cb5901fb90ec4d1b76b655aa0ca278b040c572d292c752e",
+        "status": "PASS",
+        "stream_id": "e03a_c4_task_002_path_0_path_1",
+        "trajectory_readable": true
+      },
+      {
+        "candidate_count": 3,
+        "candidate_labels": [
+          "A0",
+          "A1",
+          "A2"
+        ],
+        "messages_sha256": "9840b404ff168319b97a4d87f4f8c5f43589a1ee55359b886af71cbeca985a85",
+        "status": "PASS",
+        "stream_id": "e03a_c4_task_002_path_2_path_3",
+        "trajectory_readable": true
+      },
+      {
+        "candidate_count": 3,
+        "candidate_labels": [
+          "A0",
+          "A1",
+          "A2"
+        ],
+        "messages_sha256": "b9ef9eb18fc4eac5d089c39a6cf4fef1145ae8d34eda41aa7bf883be7686c7f3",
+        "status": "PASS",
+        "stream_id": "e03a_c4_task_004_path_0_path_1",
+        "trajectory_readable": true
+      },
+      {
+        "candidate_count": 3,
+        "candidate_labels": [
+          "A0",
+          "A1",
+          "A2"
+        ],
+        "messages_sha256": "87ca8e87f2bfb331ee20c3412789050c2dfd23e9f03ac85f283fb92c3b0fb710",
+        "status": "PASS",
+        "stream_id": "e03a_c4_task_004_path_2_path_3",
+        "trajectory_readable": true
+      },
+      {
+        "candidate_count": 3,
+        "candidate_labels": [
+          "A0",
+          "A1",
+          "A2"
+        ],
+        "messages_sha256": "721bf85e57ccfa3fa7c6197e69161f5c505e9ff6ad903efb7b8aaf4db27dca14",
+        "status": "PASS",
+        "stream_id": "e03a_c4_task_008_path_0_path_2",
+        "trajectory_readable": true
+      }
+    ],
+    "research_result": false,
+    "status": "PASS",
+    "stream_count": 5
+  },
+  "k_distribution": {
+    "0": 790,
+    "2": 124,
+    "3": 50,
+    "4": 36
+  },
+  "recommendation": "GO TO E03-B TOOLMAZE LLM PILOT",
+  "rejection_reasons": {
+    "primary not better after restoration": 756,
+    "primary/fallback not jointly ready": 34
+  },
+  "research_scope": "environment/data/infrastructure validation; no LLM result",
+  "schema_version": 1,
+  "status": "COMPLETE",
+  "toolmaze": {
+    "base_tasks_scanned": 300,
+    "commit": "ef0798aa7f31ac9b33403254b1ef76e8673305fa",
+    "complexities": [
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "path": "/mnt/liyang/xingqinghua/ToolMaze",
+    "resource_hashes": {
+      "combined": {
+        "file_count": 1181,
+        "sha256": "2c97a7842779897dfb14021a208394e41d703bf9a44ff746431032c3bbbaeee8"
+      },
+      "p2_fault_tasks": {
+        "file_count": 300,
+        "sha256": "54c2d496a4848e0104d64ca1c8baae7f06d2ff62057daba9c8c5ce9235cd28b4"
+      },
+      "runtime": {
+        "file_count": 5,
+        "sha256": "f470300e13050bbaed9424732ec0c2e7515c562b1e9ef37b5a25cde59ebc7abd"
+      },
+      "tasks": {
+        "file_count": 300,
+        "sha256": "54b02bfbf987b1085cc150830ef266c529e9b5f068c3e2d9846d41a8f73098ef"
+      },
+      "templates": {
+        "file_count": 300,
+        "sha256": "fe3bcabe80b9bae89faf348dc9ce31b8e72557647ec399edb16eb178abbfa5c2"
+      },
+      "tool_definitions": {
+        "file_count": 4,
+        "sha256": "4083eb39a0d8fd5a27e4a12fd08aaf12b00b99ed0a0e106aee1430cea66a26f6"
+      },
+      "tool_plugins": {
+        "file_count": 272,
+        "sha256": "47cc361cd5dfe91636e53efdecd084b024e1716466eccabc60c773bafb74e2cd"
+      }
+    },
+    "source_fault_mode": "P2"
+  }
+}

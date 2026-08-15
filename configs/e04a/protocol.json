@@ -1,0 +1,98 @@
+{
+  "experiment": "E04-A",
+  "schema_version": 1,
+  "protocol_seed": 20260814,
+  "inputs": {
+    "common_recoverable": "results/e03d/toolsandbox/common_recoverable.jsonl",
+    "e03d_qwen_memory_report": "results/e03d/toolsandbox/qwen_memory_report.json",
+    "e03d_llama_memory_report": "results/e03d/toolsandbox/llama_memory_report.json",
+    "toolsandbox_root": "/mnt/liyang/ToolSandbox",
+    "toolsandbox_commit": "165848b9a78cead7ca7fe7c89c688b58e6501219"
+  },
+  "selection": {
+    "count": 15,
+    "rule": "common recoverable only; per base_scenario minimum (sha256(candidate_id), candidate_id)",
+    "allowed_fields": ["structurally_valid", "common_recoverability", "base_scenario", "candidate_id"],
+    "allow_replacement": false,
+    "require_k": 4
+  },
+  "models": {
+    "qwen": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+    "llama": "/mnt/liyang/LLMs/Meta-Llama-3.1-8B-Instruct"
+  },
+  "runtime": {
+    "dtype": "bfloat16",
+    "attention_implementation": "sdpa",
+    "labels": ["A", "B", "C", "D"],
+    "seeds": [0, 1, 2],
+    "source_episodes": 5,
+    "target_episodes": 5,
+    "target_conditions": ["C", "D", "NM"],
+    "candidate_mapping": "hash-derived deterministic permutation per model-scenario-seed, shared across C/D/NM and paired scoring",
+    "sampling": "hash-derived common random numbers shared across C/D/NM and source +/- pairs",
+    "censored_time": 6,
+    "forced_intervention_counted_in_free_cost": false
+  },
+  "memory": {
+    "writer": "E03-D frozen memory_writer_messages",
+    "runs_per_new_model_scenario": 1,
+    "max_new_tokens": 160,
+    "reuse_exact_e03d_model_scenario": true,
+    "allow_regeneration": false,
+    "invalid_reasons": [
+      "hallucinated nonexistent tool/action",
+      "contradicts source evidence",
+      "malformed",
+      "target leakage"
+    ]
+  },
+  "statistics": {
+    "independent_unit": "base_scenario",
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 20260814,
+    "confidence_level": 0.95
+  },
+  "gates": {
+    "g1_min_source_positive_rate_each_model": 0.70,
+    "g2_s_delta_threshold": 0.10,
+    "g2_min_s_delta_rate": 0.60,
+    "g2_model_median_strictly_positive": true,
+    "g3_min_pooled_coverage_gap": 0.15,
+    "g3_min_pooled_time_improvement": 0.5,
+    "g3_model_coverage_direction_min": 0.0,
+    "g3_one_model_min_coverage_gap": 0.15,
+    "g4_min_normalized_utility_gain": 0.10,
+    "g4_min_tool_action_reduction_fraction": 0.10,
+    "g4_min_path_step_reduction_fraction": 0.10,
+    "g5_max_probability_l1_gap": 1e-6,
+    "g5_max_absolute_outcome_gap": 1e-12
+  },
+  "decision_operationalization": {
+    "strong_model_acquisition": "coverage_gap > 0 and capped_time_improvement > 0",
+    "strong_model_efficiency": "at least one model-level G4 metric reaches the corresponding G4 threshold",
+    "strong_go": "G1-G5 pass and both models satisfy strong_model_acquisition and strong_model_efficiency",
+    "go_acquisition": "G2/G3/G5 pass and G1 or G4 fails",
+    "redirect": "G2 passes but neither stronger decision applies",
+    "no_go": "G2 fails"
+  },
+  "outputs": {
+    "scenarios": "data/e04a/e04a_scenarios.jsonl",
+    "memories": "data/e04a/e04a_memories.jsonl",
+    "selection_manifest": "results/e04a/aggregate/e04a_selection_manifest.json",
+    "memory_manifest": "results/e04a/aggregate/e04a_memory_manifest.json",
+    "formal_freeze_manifest": "results/e04a/aggregate/e04a_formal_freeze_manifest.json",
+    "report": "results/e04a/aggregate/e04a_report.json",
+    "scenario_summary": "results/e04a/aggregate/e04a_scenario_summary.csv",
+    "decision_footprint": "results/e04a/aggregate/e04a_decision_footprint.csv",
+    "manifest": "results/e04a/aggregate/e04a_manifest.json"
+  },
+  "boundaries": {
+    "untouched_holdout_claim": false,
+    "csa": false,
+    "appworld": false,
+    "mistral": false,
+    "new_scenarios": false,
+    "generator_expansion": false,
+    "master_claim_update": false
+  }
+}

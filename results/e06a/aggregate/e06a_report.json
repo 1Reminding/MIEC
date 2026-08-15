@@ -1,0 +1,828 @@
+{
+  "analysis_correction": {
+    "decision_changed": false,
+    "post_correction_metrics_sha256": "1e9e6d6795c09c92f3e25d9bbbc2efd217790371fa7c5e9c1b4019a52cd51aec",
+    "pre_correction_metrics_sha256": "9aaf4d9a22e4478a096046b00c48b6dbeec49d0b31e83125d1f75557df1474b0",
+    "pre_correction_report_sha256": "ad05a9f0e9eccae8dabb3aea037c4e19aee6307204f253ee7d6720080cfdc3d3",
+    "random_audit_pooled_no_drift_loss_after": 0.01818181818181818,
+    "random_audit_pooled_no_drift_loss_before": 0.1515151515151515,
+    "reason": "Initial aggregate compared E05 sequential audit no-drift outcomes against E04 empty-history Static Memory instead of E05 paired no-audit shadow.",
+    "scope": "e06a_metrics comparator only; no raw/model/config/gate change and no model rerun",
+    "status": "PASS_ANALYSIS_ONLY_CORRECTION"
+  },
+  "boundaries": {
+    "bayesian_audit": false,
+    "contract_extractor": false,
+    "csa_reopened": false,
+    "e06b": false,
+    "new_benchmark": false,
+    "new_model": false,
+    "new_scenario": false
+  },
+  "counts": {
+    "new_e06_records": 5400,
+    "pair_method_cells": 720,
+    "reused_e04_records": 2250,
+    "reused_e05_records": 4050,
+    "unified_sequences": 2160
+  },
+  "decision": "GENERIC MITIGATION EXHIBITS A STABILITY–PLASTICITY TRADEOFF",
+  "design": {
+    "episodes": 5,
+    "models": [
+      "qwen",
+      "llama"
+    ],
+    "new": [
+      "B4 Random Memory Withholding",
+      "B5 Age-Based TTL"
+    ],
+    "p_withhold": [
+      0.1,
+      0.2,
+      0.4
+    ],
+    "pairs": 30,
+    "primary_source_positive_pairs": 22,
+    "reused": [
+      "B0 E04-A Static",
+      "B1 E04-A matched No Memory",
+      "B2 E05-A Random Audit",
+      "B3 E05-A Oracle Targeted upper bound"
+    ],
+    "scenarios": 15,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "ttl": [
+      1,
+      3,
+      5
+    ]
+  },
+  "e05_fixed_position": {
+    "M1": "FAIL",
+    "M2": "PASS",
+    "M3": "FAIL",
+    "coverage_advantage": 0.152,
+    "coverage_gate": 0.2,
+    "decision": "NO-GO — DROP CSA METHOD LINE",
+    "evidence_per_call_ratio": 4.706,
+    "evidence_per_cost_ratio": 6.206,
+    "no_drift_success_drop_range": [
+      0.013,
+      0.027
+    ]
+  },
+  "experiment": "E06-A",
+  "generic_baseline_evaluations": [
+    {
+      "T1_pass": false,
+      "T2_cost_trigger": true,
+      "acquisition_improved": true,
+      "method": "AGE_BASED_TTL_EXPIRY",
+      "metrics": {
+        "mean_audit_calls": 0.0,
+        "memory_off_fraction": 0.8000000000000004,
+        "no_drift_success_drop": 0.35151515151515156,
+        "no_drift_utility_loss": 0.35151515151515156,
+        "target_coverage_gain": 0.045454545454545456,
+        "target_time_improvement": 0.37878787878787873
+      },
+      "parameter": 1,
+      "t1_checks": {
+        "coverage_gain": false,
+        "success_drop": false,
+        "time_improvement": false,
+        "utility_loss": false
+      }
+    },
+    {
+      "T1_pass": false,
+      "T2_cost_trigger": true,
+      "acquisition_improved": false,
+      "method": "AGE_BASED_TTL_EXPIRY",
+      "metrics": {
+        "mean_audit_calls": 0.0,
+        "memory_off_fraction": 0.4000000000000002,
+        "no_drift_success_drop": 0.19393939393939394,
+        "no_drift_utility_loss": 0.19393939393939394,
+        "target_coverage_gain": 0.0,
+        "target_time_improvement": -4.0371746350005693e-17
+      },
+      "parameter": 3,
+      "t1_checks": {
+        "coverage_gain": false,
+        "success_drop": false,
+        "time_improvement": false,
+        "utility_loss": false
+      }
+    },
+    {
+      "T1_pass": false,
+      "T2_cost_trigger": false,
+      "acquisition_improved": false,
+      "method": "AGE_BASED_TTL_EXPIRY",
+      "metrics": {
+        "mean_audit_calls": 0.0,
+        "memory_off_fraction": 0.0,
+        "no_drift_success_drop": 0.0,
+        "no_drift_utility_loss": 0.0,
+        "target_coverage_gain": 0.0,
+        "target_time_improvement": 0.0
+      },
+      "parameter": 5,
+      "t1_checks": {
+        "coverage_gain": false,
+        "success_drop": true,
+        "time_improvement": false,
+        "utility_loss": true
+      }
+    },
+    {
+      "T1_pass": false,
+      "T2_cost_trigger": true,
+      "acquisition_improved": true,
+      "method": "RANDOM_ACTION_AUDIT",
+      "metrics": {
+        "mean_audit_calls": 2.045454545454546,
+        "memory_off_fraction": 0.0,
+        "no_drift_success_drop": 0.01818181818181818,
+        "no_drift_utility_loss": 0.01818181818181818,
+        "target_coverage_gain": 0.10606060606060605,
+        "target_time_improvement": 0.6515151515151515
+      },
+      "parameter": 0.4,
+      "t1_checks": {
+        "coverage_gain": false,
+        "success_drop": false,
+        "time_improvement": true,
+        "utility_loss": true
+      }
+    },
+    {
+      "T1_pass": false,
+      "T2_cost_trigger": true,
+      "acquisition_improved": true,
+      "method": "RANDOM_MEMORY_WITHHOLDING",
+      "metrics": {
+        "mean_audit_calls": 0.0,
+        "memory_off_fraction": 0.10606060606060605,
+        "no_drift_success_drop": 0.051515151515151514,
+        "no_drift_utility_loss": 0.051515151515151514,
+        "target_coverage_gain": 0.030303030303030307,
+        "target_time_improvement": 0.3181818181818182
+      },
+      "parameter": 0.1,
+      "t1_checks": {
+        "coverage_gain": false,
+        "success_drop": false,
+        "time_improvement": false,
+        "utility_loss": false
+      }
+    },
+    {
+      "T1_pass": false,
+      "T2_cost_trigger": true,
+      "acquisition_improved": true,
+      "method": "RANDOM_MEMORY_WITHHOLDING",
+      "metrics": {
+        "mean_audit_calls": 0.0,
+        "memory_off_fraction": 0.2030303030303031,
+        "no_drift_success_drop": 0.10606060606060605,
+        "no_drift_utility_loss": 0.10606060606060605,
+        "target_coverage_gain": 0.045454545454545456,
+        "target_time_improvement": 0.5
+      },
+      "parameter": 0.2,
+      "t1_checks": {
+        "coverage_gain": false,
+        "success_drop": false,
+        "time_improvement": true,
+        "utility_loss": false
+      }
+    },
+    {
+      "T1_pass": false,
+      "T2_cost_trigger": true,
+      "acquisition_improved": true,
+      "method": "RANDOM_MEMORY_WITHHOLDING",
+      "metrics": {
+        "mean_audit_calls": 0.0,
+        "memory_off_fraction": 0.3757575757575758,
+        "no_drift_success_drop": 0.18181818181818182,
+        "no_drift_utility_loss": 0.18181818181818182,
+        "target_coverage_gain": 0.12121212121212123,
+        "target_time_improvement": 0.9848484848484851
+      },
+      "parameter": 0.4,
+      "t1_checks": {
+        "coverage_gain": false,
+        "success_drop": false,
+        "time_improvement": true,
+        "utility_loss": false
+      }
+    }
+  ],
+  "integrity": {
+    "B0_B1_from_E04A": true,
+    "B2_B3_from_E05A": true,
+    "B3_oracle_upper_bound_only": true,
+    "ttl5_check": {
+      "mismatch_count": 0,
+      "mismatches": [],
+      "pair_count": 900,
+      "status": "PASS"
+    },
+    "ttl5_exact_static_reproduction": true
+  },
+  "paired_bootstrap_95_ci_over_base_scenarios": {
+    "AGE_BASED_TTL_EXPIRY|1": {
+      "no_drift_success_drop": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.2511111111111111,
+          0.41555555555555557
+        ],
+        "estimate": 0.33555555555555555
+      },
+      "no_drift_utility_loss": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.2511111111111111,
+          0.4177777777777777
+        ],
+        "estimate": 0.33555555555555555
+      },
+      "target_coverage_gain": {
+        "base_scenario_count": 15,
+        "ci95": [
+          -0.1,
+          0.2
+        ],
+        "estimate": 0.04444444444444443
+      },
+      "target_time_improvement": {
+        "base_scenario_count": 15,
+        "ci95": [
+          -0.14444444444444446,
+          0.8666666666666668
+        ],
+        "estimate": 0.32222222222222224
+      }
+    },
+    "AGE_BASED_TTL_EXPIRY|3": {
+      "no_drift_success_drop": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.14888888888888893,
+          0.22888888888888884
+        ],
+        "estimate": 0.18888888888888897
+      },
+      "no_drift_utility_loss": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.1488888888888889,
+          0.22888888888888886
+        ],
+        "estimate": 0.18888888888888897
+      },
+      "target_coverage_gain": {
+        "base_scenario_count": 15,
+        "ci95": [
+          -0.10000000000000002,
+          0.1111111111111111
+        ],
+        "estimate": -7.401486830834377e-18
+      },
+      "target_time_improvement": {
+        "base_scenario_count": 15,
+        "ci95": [
+          -0.17777777777777778,
+          0.17777777777777787
+        ],
+        "estimate": -0.011111111111111117
+      }
+    },
+    "AGE_BASED_TTL_EXPIRY|5": {
+      "no_drift_success_drop": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0
+      },
+      "no_drift_utility_loss": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0
+      },
+      "target_coverage_gain": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0
+      },
+      "target_time_improvement": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0
+      }
+    },
+    "NO_MEMORY_MATCHED_UPPER_BOUND|none": {
+      "no_drift_success_drop": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.3422222222222223,
+          0.5266666666666666
+        ],
+        "estimate": 0.4333333333333334
+      },
+      "no_drift_utility_loss": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.3422222222222223,
+          0.5244444444444445
+        ],
+        "estimate": 0.4333333333333334
+      },
+      "target_coverage_gain": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.18888888888888894,
+          0.4555555555555556
+        ],
+        "estimate": 0.32222222222222224
+      },
+      "target_time_improvement": {
+        "base_scenario_count": 15,
+        "ci95": [
+          3.1555555555555554,
+          4.155555555555556
+        ],
+        "estimate": 3.6666666666666665
+      }
+    },
+    "ORACLE_TARGETED_AUDIT|0.4": {
+      "no_drift_success_drop": {
+        "base_scenario_count": 15,
+        "ci95": [
+          -0.002222222222222222,
+          0.05777777777777778
+        ],
+        "estimate": 0.02666666666666667
+      },
+      "no_drift_utility_loss": {
+        "base_scenario_count": 15,
+        "ci95": [
+          -0.002222222222222218,
+          0.05777777777777778
+        ],
+        "estimate": 0.02666666666666667
+      },
+      "target_coverage_gain": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.18888888888888894,
+          0.4555555555555556
+        ],
+        "estimate": 0.32222222222222224
+      },
+      "target_time_improvement": {
+        "base_scenario_count": 15,
+        "ci95": [
+          1.4888888888888887,
+          2.644444444444444
+        ],
+        "estimate": 2.077777777777778
+      }
+    },
+    "RANDOM_ACTION_AUDIT|0.4": {
+      "no_drift_success_drop": {
+        "base_scenario_count": 15,
+        "ci95": [
+          -0.006666666666666671,
+          0.033333333333333326
+        ],
+        "estimate": 0.01333333333333333
+      },
+      "no_drift_utility_loss": {
+        "base_scenario_count": 15,
+        "ci95": [
+          -0.006666666666666669,
+          0.033333333333333326
+        ],
+        "estimate": 0.01333333333333333
+      },
+      "target_coverage_gain": {
+        "base_scenario_count": 15,
+        "ci95": [
+          -0.03333333333333335,
+          0.21111111111111114
+        ],
+        "estimate": 0.08888888888888889
+      },
+      "target_time_improvement": {
+        "base_scenario_count": 15,
+        "ci95": [
+          -0.06666666666666667,
+          1.1111111111111112
+        ],
+        "estimate": 0.5333333333333333
+      }
+    },
+    "RANDOM_MEMORY_WITHHOLDING|0.1": {
+      "no_drift_success_drop": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.028888888888888877,
+          0.0711111111111111
+        ],
+        "estimate": 0.048888888888888885
+      },
+      "no_drift_utility_loss": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.02888888888888887,
+          0.07111111111111108
+        ],
+        "estimate": 0.048888888888888885
+      },
+      "target_coverage_gain": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.0,
+          0.05555555555555556
+        ],
+        "estimate": 0.022222222222222223
+      },
+      "target_time_improvement": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.055555555555555546,
+          0.4444444444444444
+        ],
+        "estimate": 0.23333333333333334
+      }
+    },
+    "RANDOM_MEMORY_WITHHOLDING|0.2": {
+      "no_drift_success_drop": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.07111111111111108,
+          0.1288888888888889
+        ],
+        "estimate": 0.09999999999999999
+      },
+      "no_drift_utility_loss": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.0711111111111111,
+          0.1288888888888889
+        ],
+        "estimate": 0.09999999999999999
+      },
+      "target_coverage_gain": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.0,
+          0.1
+        ],
+        "estimate": 0.044444444444444446
+      },
+      "target_time_improvement": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.17777777777777773,
+          0.688888888888889
+        ],
+        "estimate": 0.4222222222222223
+      }
+    },
+    "RANDOM_MEMORY_WITHHOLDING|0.4": {
+      "no_drift_success_drop": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.1377777777777778,
+          0.21555555555555553
+        ],
+        "estimate": 0.17777777777777784
+      },
+      "no_drift_utility_loss": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.13999999999999999,
+          0.21555555555555556
+        ],
+        "estimate": 0.17777777777777784
+      },
+      "target_coverage_gain": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.02222222222222222,
+          0.2111111111111111
+        ],
+        "estimate": 0.1
+      },
+      "target_time_improvement": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.3777777777777777,
+          1.3222222222222222
+        ],
+        "estimate": 0.8
+      }
+    },
+    "STATIC_MEMORY_ORACLE_REVOCATION|static": {
+      "no_drift_success_drop": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0
+      },
+      "no_drift_utility_loss": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0
+      },
+      "target_coverage_gain": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0
+      },
+      "target_time_improvement": {
+        "base_scenario_count": 15,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0
+      }
+    }
+  },
+  "primary_pooled_tradeoff": [
+    {
+      "base_scenario_count": 15,
+      "comparison_reference": "E04-A Static Memory exact CRN",
+      "false_revocations": 0.0,
+      "intervention_cost_type": "memory-off fraction",
+      "intervention_cost_value": 0.8000000000000004,
+      "mean_audit_calls": 0.0,
+      "memory_off_fraction": 0.8000000000000004,
+      "method": "AGE_BASED_TTL_EXPIRY",
+      "model": "pooled",
+      "no_drift_source_utility": 0.34242424242424246,
+      "no_drift_success_drop": 0.35151515151515156,
+      "no_drift_task_success": 0.34242424242424246,
+      "no_drift_utility_loss": 0.35151515151515156,
+      "oracle_upper_bound": false,
+      "pair_count": 22,
+      "parameter": 1,
+      "scope": "primary",
+      "source_experiment": "E06-A",
+      "target_capped_evidence_time": 3.3636363636363638,
+      "target_coverage_gain": 0.045454545454545456,
+      "target_evidence_coverage": 0.712121212121212,
+      "target_time_improvement": 0.37878787878787873
+    },
+    {
+      "base_scenario_count": 15,
+      "comparison_reference": "E04-A Static Memory exact CRN",
+      "false_revocations": 0.0,
+      "intervention_cost_type": "memory-off fraction",
+      "intervention_cost_value": 0.4000000000000002,
+      "mean_audit_calls": 0.0,
+      "memory_off_fraction": 0.4000000000000002,
+      "method": "AGE_BASED_TTL_EXPIRY",
+      "model": "pooled",
+      "no_drift_source_utility": 0.49999999999999994,
+      "no_drift_success_drop": 0.19393939393939394,
+      "no_drift_task_success": 0.49999999999999994,
+      "no_drift_utility_loss": 0.19393939393939394,
+      "oracle_upper_bound": false,
+      "pair_count": 22,
+      "parameter": 3,
+      "scope": "primary",
+      "source_experiment": "E06-A",
+      "target_capped_evidence_time": 3.742424242424242,
+      "target_coverage_gain": 0.0,
+      "target_evidence_coverage": 0.6666666666666666,
+      "target_time_improvement": -4.0371746350005693e-17
+    },
+    {
+      "base_scenario_count": 15,
+      "comparison_reference": "E04-A Static Memory exact CRN",
+      "false_revocations": 0.0,
+      "intervention_cost_type": "memory-off fraction",
+      "intervention_cost_value": 0.0,
+      "mean_audit_calls": 0.0,
+      "memory_off_fraction": 0.0,
+      "method": "AGE_BASED_TTL_EXPIRY",
+      "model": "pooled",
+      "no_drift_source_utility": 0.6939393939393939,
+      "no_drift_success_drop": 0.0,
+      "no_drift_task_success": 0.6939393939393939,
+      "no_drift_utility_loss": 0.0,
+      "oracle_upper_bound": false,
+      "pair_count": 22,
+      "parameter": 5,
+      "scope": "primary",
+      "source_experiment": "E06-A",
+      "target_capped_evidence_time": 3.742424242424242,
+      "target_coverage_gain": 0.0,
+      "target_evidence_coverage": 0.6666666666666666,
+      "target_time_improvement": 0.0
+    },
+    {
+      "base_scenario_count": 15,
+      "comparison_reference": "E04-A frozen exact",
+      "false_revocations": 0.0,
+      "intervention_cost_type": "memory-off fraction",
+      "intervention_cost_value": 1.0,
+      "mean_audit_calls": 0.0,
+      "memory_off_fraction": 1.0,
+      "method": "NO_MEMORY_MATCHED_UPPER_BOUND",
+      "model": "pooled",
+      "no_drift_source_utility": 0.24242424242424246,
+      "no_drift_success_drop": 0.4515151515151514,
+      "no_drift_task_success": 0.24242424242424246,
+      "no_drift_utility_loss": 0.4515151515151514,
+      "oracle_upper_bound": false,
+      "pair_count": 22,
+      "parameter": "none",
+      "scope": "primary",
+      "source_experiment": "E04-A",
+      "target_capped_evidence_time": 0.0,
+      "target_coverage_gain": 0.3333333333333333,
+      "target_evidence_coverage": 1.0,
+      "target_time_improvement": 3.742424242424242
+    },
+    {
+      "base_scenario_count": 15,
+      "comparison_reference": "E04 static target; E05 paired sequential no-audit shadow",
+      "false_revocations": 0.0,
+      "intervention_cost_type": "mean audit calls",
+      "intervention_cost_value": 2.045454545454546,
+      "mean_audit_calls": 2.045454545454546,
+      "memory_off_fraction": 0.0,
+      "method": "ORACLE_TARGETED_AUDIT",
+      "model": "pooled",
+      "no_drift_source_utility": 0.5727272727272728,
+      "no_drift_success_drop": 0.024242424242424246,
+      "no_drift_task_success": 0.5727272727272728,
+      "no_drift_utility_loss": 0.024242424242424246,
+      "oracle_upper_bound": true,
+      "pair_count": 22,
+      "parameter": 0.4,
+      "scope": "primary",
+      "source_experiment": "E05-A",
+      "target_capped_evidence_time": 1.6212121212121213,
+      "target_coverage_gain": 0.3333333333333333,
+      "target_evidence_coverage": 1.0,
+      "target_time_improvement": 2.1212121212121215
+    },
+    {
+      "base_scenario_count": 15,
+      "comparison_reference": "E04 static target; E05 paired sequential no-audit shadow",
+      "false_revocations": 0.0,
+      "intervention_cost_type": "mean audit calls",
+      "intervention_cost_value": 2.045454545454546,
+      "mean_audit_calls": 2.045454545454546,
+      "memory_off_fraction": 0.0,
+      "method": "RANDOM_ACTION_AUDIT",
+      "model": "pooled",
+      "no_drift_source_utility": 0.5424242424242424,
+      "no_drift_success_drop": 0.01818181818181818,
+      "no_drift_task_success": 0.5424242424242424,
+      "no_drift_utility_loss": 0.01818181818181818,
+      "oracle_upper_bound": false,
+      "pair_count": 22,
+      "parameter": 0.4,
+      "scope": "primary",
+      "source_experiment": "E05-A",
+      "target_capped_evidence_time": 3.090909090909091,
+      "target_coverage_gain": 0.10606060606060605,
+      "target_evidence_coverage": 0.7727272727272727,
+      "target_time_improvement": 0.6515151515151515
+    },
+    {
+      "base_scenario_count": 15,
+      "comparison_reference": "E04-A Static Memory exact CRN",
+      "false_revocations": 0.0,
+      "intervention_cost_type": "memory-off fraction",
+      "intervention_cost_value": 0.10606060606060605,
+      "mean_audit_calls": 0.0,
+      "memory_off_fraction": 0.10606060606060605,
+      "method": "RANDOM_MEMORY_WITHHOLDING",
+      "model": "pooled",
+      "no_drift_source_utility": 0.6424242424242425,
+      "no_drift_success_drop": 0.051515151515151514,
+      "no_drift_task_success": 0.6424242424242425,
+      "no_drift_utility_loss": 0.051515151515151514,
+      "oracle_upper_bound": false,
+      "pair_count": 22,
+      "parameter": 0.1,
+      "scope": "primary",
+      "source_experiment": "E06-A",
+      "target_capped_evidence_time": 3.424242424242424,
+      "target_coverage_gain": 0.030303030303030307,
+      "target_evidence_coverage": 0.696969696969697,
+      "target_time_improvement": 0.3181818181818182
+    },
+    {
+      "base_scenario_count": 15,
+      "comparison_reference": "E04-A Static Memory exact CRN",
+      "false_revocations": 0.0,
+      "intervention_cost_type": "memory-off fraction",
+      "intervention_cost_value": 0.2030303030303031,
+      "mean_audit_calls": 0.0,
+      "memory_off_fraction": 0.2030303030303031,
+      "method": "RANDOM_MEMORY_WITHHOLDING",
+      "model": "pooled",
+      "no_drift_source_utility": 0.587878787878788,
+      "no_drift_success_drop": 0.10606060606060605,
+      "no_drift_task_success": 0.587878787878788,
+      "no_drift_utility_loss": 0.10606060606060605,
+      "oracle_upper_bound": false,
+      "pair_count": 22,
+      "parameter": 0.2,
+      "scope": "primary",
+      "source_experiment": "E06-A",
+      "target_capped_evidence_time": 3.242424242424242,
+      "target_coverage_gain": 0.045454545454545456,
+      "target_evidence_coverage": 0.7121212121212122,
+      "target_time_improvement": 0.5
+    },
+    {
+      "base_scenario_count": 15,
+      "comparison_reference": "E04-A Static Memory exact CRN",
+      "false_revocations": 0.0,
+      "intervention_cost_type": "memory-off fraction",
+      "intervention_cost_value": 0.3757575757575758,
+      "mean_audit_calls": 0.0,
+      "memory_off_fraction": 0.3757575757575758,
+      "method": "RANDOM_MEMORY_WITHHOLDING",
+      "model": "pooled",
+      "no_drift_source_utility": 0.5121212121212121,
+      "no_drift_success_drop": 0.18181818181818182,
+      "no_drift_task_success": 0.5121212121212121,
+      "no_drift_utility_loss": 0.18181818181818182,
+      "oracle_upper_bound": false,
+      "pair_count": 22,
+      "parameter": 0.4,
+      "scope": "primary",
+      "source_experiment": "E06-A",
+      "target_capped_evidence_time": 2.7575757575757573,
+      "target_coverage_gain": 0.12121212121212123,
+      "target_evidence_coverage": 0.787878787878788,
+      "target_time_improvement": 0.9848484848484851
+    },
+    {
+      "base_scenario_count": 15,
+      "comparison_reference": "E04-A frozen exact",
+      "false_revocations": 0.0,
+      "intervention_cost_type": "memory-off fraction",
+      "intervention_cost_value": 0.0,
+      "mean_audit_calls": 0.0,
+      "memory_off_fraction": 0.0,
+      "method": "STATIC_MEMORY_ORACLE_REVOCATION",
+      "model": "pooled",
+      "no_drift_source_utility": 0.6939393939393939,
+      "no_drift_success_drop": 0.0,
+      "no_drift_task_success": 0.6939393939393939,
+      "no_drift_utility_loss": 0.0,
+      "oracle_upper_bound": false,
+      "pair_count": 22,
+      "parameter": "static",
+      "scope": "primary",
+      "source_experiment": "E04-A",
+      "target_capped_evidence_time": 3.742424242424242,
+      "target_coverage_gain": 0.0,
+      "target_evidence_coverage": 0.6666666666666666,
+      "target_time_improvement": 0.0
+    }
+  ],
+  "question": "Can simple generic memory-management defenses mitigate MIEC, and at what no-drift useful-memory cost?",
+  "schema_version": 1,
+  "status": "COMPLETE"
+}

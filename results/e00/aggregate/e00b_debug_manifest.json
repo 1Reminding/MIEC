@@ -1,0 +1,75 @@
+{
+  "checkpoint_file_sha256": {
+    "config.json": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+    "generation_config.json": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f",
+    "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "model-00001-of-00004.safetensors": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+    "model-00002-of-00004.safetensors": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+    "model-00003-of-00004.safetensors": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+    "model-00004-of-00004.safetensors": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+    "model.safetensors.index.json": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028",
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "checkpoint_sha256": "9739ca809e78d9ae3c0f7662552070f1a9117b2720309af13559951ff88ab53b",
+  "command": [
+    "/root/miniconda3/envs/spec/bin/python",
+    "agentmemory/scripts/run_e00_tool_choice.py",
+    "--config",
+    "agentmemory/configs/e00/tool_choice_debug.json"
+  ],
+  "config_path": "/mnt/liyang/xingqinghua/agentmemory/configs/e00/tool_choice_debug.json",
+  "config_sha256": "39d28291375a2011a22c43ed1eb7d8a1d83a8b5c8394cef31c52ec8c2946bf9f",
+  "created_at_utc": "2026-08-10T10:59:34.553079+00:00",
+  "data_path": "/mnt/liyang/xingqinghua/agentmemory/data/e00/tool_choice_debug_instances.json",
+  "data_sha256": "9a633f2bb26358996acb5bb86fa4bd900ae799de898d72d9af53242de81187b7",
+  "experiment": "E00-B-debug",
+  "implementation_sha256": "f3f1ed2d7fb1f14f8b2201da5eafaad6d4008045d32baf60f934e57c5a359df1",
+  "model": {
+    "device": "cuda:0",
+    "dtype": "bfloat16",
+    "model_class": "Qwen2ForCausalLM",
+    "model_path": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+    "tokenizer_class": "Qwen2TokenizerFast",
+    "vocab_size": 151643
+  },
+  "outputs": {
+    "figure": {
+      "bytes": 4394,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/fig_action_suppression_debug.svg",
+      "sha256": "278eeb0119b365569f9b1dbba55ed5f0fd6a99fdcfe5379f4fa1db61e9dafb2d"
+    },
+    "raw": {
+      "bytes": 48439,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/raw/e00b_debug_records.jsonl",
+      "sha256": "d721b11c67a78de4233b02130a5b5baee18778f98a7d8f0b27964a30145fe2ac"
+    },
+    "report": {
+      "bytes": 1143,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/aggregate/e00b_debug_report.json",
+      "sha256": "8c86431a248ac74e2235a556ca9a131c005b1fa435c5c1be9c1a550b940ff4e2"
+    },
+    "summary": {
+      "bytes": 3504,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/aggregate/e00b_debug_summary.csv",
+      "sha256": "f1b6c46f813ed7b35962868adf262533a423cf52e65bed342c3b98af9ffc3b23"
+    }
+  },
+  "python": {
+    "platform": "Linux-5.10.134-19.103.al8.x86_64-x86_64-with-glibc2.39",
+    "version": "3.11.15 (main, Mar 11 2026, 17:20:07) [GCC 14.3.0]"
+  },
+  "raw_record_count": 10,
+  "schema_version": 1,
+  "source_file_sha256": {
+    "agents/candidate_scorer.py": "dbfc75dd6fd5dab27045390d855682d2d39dc3be95c08783d24654b5ad31e723",
+    "agents/local_llm.py": "2aff6ab778317fb75430a7e557e66fef559ad748926a4e42da923b699f6b4499",
+    "envs/tool_choice_shift.py": "902a51e098bc01fc1868e1dcb58ccd5ce7999e4484e863b704ab2ad9380df0db",
+    "evaluation/e00_tool_choice.py": "43e4ce6a28ffeebd585b013018bcfcafa65211d30644032e39d5243bd89aa964",
+    "evaluation/provenance.py": "afafe2475468bf60469d421862a5c6b17eee52341766b0c01b81b24d8d09ff10",
+    "memory/memory_writer.py": "af7c5b14cea1fbc636ad4be67350263e96285ac9ea4a17eed654fd2326569035",
+    "scripts/run_e00_tool_choice.py": "dafe38e157bf1b20f4db99c17ab6434e632c8cd85238d2f1072dea968af942fd"
+  },
+  "status": "DEBUG_PASS"
+}

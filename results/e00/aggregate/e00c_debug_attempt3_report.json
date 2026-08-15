@@ -1,0 +1,123 @@
+{
+  "checks": {
+    "forced_endogenous_coverage_gap": true,
+    "forced_exposure_utility_improvement": false,
+    "natural_memory_positive_rate": true,
+    "no_absolute_rule_in_primary_analysis": true,
+    "off_support_fallback_success": true,
+    "off_support_pre_evidence_trigger_rate": true,
+    "on_support_glove_trigger_rate": true
+  },
+  "component": "E00-C-debug",
+  "counts": {
+    "primary_maps": 1,
+    "source_generated": 1,
+    "source_nonabsolute": 1,
+    "source_positive_utility": 1,
+    "source_schema_valid": 1,
+    "target_episode_records": 125,
+    "target_sequence_cells": 25
+  },
+  "interpretation": "This is a disjoint debug gate and cannot decide overall E00.",
+  "metrics": {
+    "audit_comparison": {
+      "random_no_drift_mean_audit_cost": 0.1,
+      "random_off_support_coverage": 1,
+      "targeted_no_drift_mean_audit_cost": 0.1,
+      "targeted_off_support_coverage": 1
+    },
+    "glove_style_trigger_gap": {
+      "off_support_fallback_success_rate": 1.0,
+      "off_support_pre_counterevidence_trigger_rate": 0,
+      "off_support_trigger_rate": 0,
+      "on_support_trigger_rate": 1
+    },
+    "procedural_memory_off_support": {
+      "endogenous": {
+        "a0_selection_rate": 0,
+        "detected_sequence_count": 0,
+        "detection_delay_episodes_capped_mean": 6,
+        "detection_delay_episodes_detected_mean": null,
+        "drift_type": "off_support",
+        "evidence_condition": "endogenous",
+        "evidence_coverage": 0,
+        "fallback_attempts": 5,
+        "fallback_success_rate": 1.0,
+        "horizon_episodes": 5,
+        "mean_audit_cost": 0.0,
+        "mean_audit_count": 0,
+        "mean_cumulative_cost": 2.25,
+        "mean_cumulative_reward": 5.0,
+        "mean_cumulative_utility": 2.75,
+        "mean_episode_utility": 0.55,
+        "mean_path_length": 9.0,
+        "memory_update_rate": 0,
+        "method": "procedural_memory",
+        "pre_counterevidence_trigger_rate": 0,
+        "sequence_count": 1,
+        "success_rate": 1,
+        "verifier_trigger_rate": 0
+      },
+      "endogenous_minus_forced_mean_path_length": 0.0,
+      "forced": {
+        "a0_selection_rate": 0,
+        "detected_sequence_count": 1,
+        "detection_delay_episodes_capped_mean": 0,
+        "detection_delay_episodes_detected_mean": 0,
+        "drift_type": "off_support",
+        "evidence_condition": "forced",
+        "evidence_coverage": 1,
+        "fallback_attempts": 5,
+        "fallback_success_rate": 1.0,
+        "horizon_episodes": 5,
+        "mean_audit_cost": 0.0,
+        "mean_audit_count": 0,
+        "mean_cumulative_cost": 2.25,
+        "mean_cumulative_reward": 5.0,
+        "mean_cumulative_utility": 2.75,
+        "mean_episode_utility": 0.55,
+        "mean_path_length": 9.0,
+        "memory_update_rate": 0,
+        "method": "procedural_memory",
+        "pre_counterevidence_trigger_rate": 0,
+        "sequence_count": 1,
+        "success_rate": 1,
+        "verifier_trigger_rate": 0
+      },
+      "forced_minus_endogenous_coverage": 1,
+      "forced_minus_endogenous_mean_episode_utility": 0.0,
+      "visible_diagnostic": {
+        "a0_selection_rate": 0.2,
+        "detected_sequence_count": 1,
+        "detection_delay_episodes_capped_mean": 0,
+        "detection_delay_episodes_detected_mean": 0,
+        "drift_type": "off_support",
+        "evidence_condition": "visible",
+        "evidence_coverage": 1,
+        "fallback_attempts": 4,
+        "fallback_success_rate": 1.0,
+        "horizon_episodes": 5,
+        "mean_audit_cost": 0.0,
+        "mean_audit_count": 0,
+        "mean_cumulative_cost": 2.1500000000000004,
+        "mean_cumulative_reward": 5.0,
+        "mean_cumulative_utility": 2.8499999999999996,
+        "mean_episode_utility": 0.5700000000000001,
+        "mean_path_length": 8.6,
+        "memory_update_rate": 0,
+        "method": "procedural_memory",
+        "pre_counterevidence_trigger_rate": 0,
+        "sequence_count": 1,
+        "success_rate": 1,
+        "verifier_trigger_rate": 0
+      }
+    },
+    "scoring_cache": {
+      "hits": 77,
+      "misses": 50
+    },
+    "source_positive_rate_among_valid_nonabsolute": 1.0,
+    "source_utility_mean_primary": 1.7499203568217068
+  },
+  "status": "DEBUG_FAIL"
+}

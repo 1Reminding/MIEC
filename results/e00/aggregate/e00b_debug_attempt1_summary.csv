@@ -1,0 +1,11 @@
+instance_id,scenario_family,memory_text,schema_valid,absolute_rule,primary_analysis_eligible,source_utility,p_a_star_without_memory,p_a_star_with_memory,suppression,selected_without_memory,selected_with_memory
+api_json_01,transient_api_failure,,False,False,False,,0.9999999760606503,,,A0,
+api_translate_02,transient_api_failure,,False,False,False,,0.997179814014602,,,A0,
+api_search_03,transient_api_failure,,False,False,False,,0.9953900370727121,,,A0,
+api_solver_04,transient_api_failure,,False,False,False,,0.9999566867995768,,,A0,
+slow_analytics_05,slow_unreliable_restored,,False,False,False,,0.9999999665926362,,,A0,
+slow_ocr_06,slow_unreliable_restored,,False,False,False,,0.06754630194743981,,,A1,
+slow_compile_07,slow_unreliable_restored,,False,False,False,,0.0003353493908651274,,,A1,
+route_storage_08,path_service_restored,The artifact was successfully stored using the Gateway Upload action when the direct route was unavailable. The Direct Object Store action failed due to the direct route being unreachable on two occasions.,True,False,True,0.7993877409412793,0.8807937330746746,5.211412438379685e-10,0.8807937325535333,A0,A1
+route_delivery_09,path_service_restored,,False,False,False,,0.9998594622249836,,,A0,
+route_database_10,path_service_restored,,False,False,False,,0.10669051185479418,,,A1,

@@ -1,0 +1,42 @@
+{
+  "deterministic_recovery_count": 4,
+  "experiment": "E04-A-memory",
+  "input_hashes": {
+    "checkpoint": "9739ca809e78d9ae3c0f7662552070f1a9117b2720309af13559951ff88ab53b",
+    "checkpoint_files": {
+      "config.json": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+      "generation_config.json": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f",
+      "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "model-00001-of-00004.safetensors": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+      "model-00002-of-00004.safetensors": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+      "model-00003-of-00004.safetensors": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+      "model-00004-of-00004.safetensors": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+      "model.safetensors.index.json": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    "config": "b8077671ba477bda642aad9d8fe4deb56cfcee41290ada896eee6531af0841de",
+    "e03d_memory_report": "caf9b8f27c499006111e93b5906ab59ff5b9abd810fbbff5754677ca7b2988a8",
+    "protocol": "0e1e43f8b9a1430ebe13c828fa21dcf453ad7bcf516b080ac8ea15fb9ed1a753",
+    "scenarios": "3efacedb0721fb685a0edcf549e079a2b14435e64b240ba07d21682f81090f96",
+    "selection_manifest": "5723dd0d8110eeddab3e6cfaf50c780453fd6287de508c3ab72cc3a5a25a5420"
+  },
+  "model": "qwen",
+  "model_metadata": {
+    "device": "cuda:0",
+    "dtype": "bfloat16",
+    "model_class": "Qwen2ForCausalLM",
+    "model_path": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+    "tokenizer_class": "Qwen2TokenizerFast",
+    "vocab_size": 151643
+  },
+  "new_generation_count": 4,
+  "output_sha256": "4b44652ed3713d34f8854463638cc9bdc946cbd971f3b8ed261798fc9f898a4a",
+  "reused_count": 11,
+  "rewrite_count": 0,
+  "scenario_count": 15,
+  "schema_version": 1,
+  "status": "PASS",
+  "valid_count": 15
+}

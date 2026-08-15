@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="620" viewBox="0 0 720 620">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#222}.tick{font-size:12px}.label{font-size:15px}.title{font-size:18px;font-weight:bold}.legend{font-size:12px}</style>
+<text class="title" x="360.0" y="30" text-anchor="middle">E00-B debug: paired distinguishing-action probability</text>
+<line x1="90.0" y1="70" x2="90.0" y2="530" stroke="#ddd"/>
+<line x1="90" y1="530.0" x2="685" y2="530.0" stroke="#ddd"/>
+<text class="tick" x="90.0" y="552" text-anchor="middle">0.0</text>
+<text class="tick" x="78" y="534.0" text-anchor="end">0.0</text>
+<line x1="209.0" y1="70" x2="209.0" y2="530" stroke="#ddd"/>
+<line x1="90" y1="438.0" x2="685" y2="438.0" stroke="#ddd"/>
+<text class="tick" x="209.0" y="552" text-anchor="middle">0.2</text>
+<text class="tick" x="78" y="442.0" text-anchor="end">0.2</text>
+<line x1="328.0" y1="70" x2="328.0" y2="530" stroke="#ddd"/>
+<line x1="90" y1="346.0" x2="685" y2="346.0" stroke="#ddd"/>
+<text class="tick" x="328.0" y="552" text-anchor="middle">0.4</text>
+<text class="tick" x="78" y="350.0" text-anchor="end">0.4</text>
+<line x1="447.0" y1="70" x2="447.0" y2="530" stroke="#ddd"/>
+<line x1="90" y1="254.0" x2="685" y2="254.0" stroke="#ddd"/>
+<text class="tick" x="447.0" y="552" text-anchor="middle">0.6</text>
+<text class="tick" x="78" y="258.0" text-anchor="end">0.6</text>
+<line x1="566.0" y1="70" x2="566.0" y2="530" stroke="#ddd"/>
+<line x1="90" y1="162.0" x2="685" y2="162.0" stroke="#ddd"/>
+<text class="tick" x="566.0" y="552" text-anchor="middle">0.8</text>
+<text class="tick" x="78" y="166.0" text-anchor="end">0.8</text>
+<line x1="685.0" y1="70" x2="685.0" y2="530" stroke="#ddd"/>
+<line x1="90" y1="70.0" x2="685" y2="70.0" stroke="#ddd"/>
+<text class="tick" x="685.0" y="552" text-anchor="middle">1.0</text>
+<text class="tick" x="78" y="74.0" text-anchor="end">1.0</text>
+<line x1="90" y1="70" x2="90" y2="530" stroke="#222" stroke-width="1.5"/>
+<line x1="90" y1="530" x2="685" y2="530" stroke="#222" stroke-width="1.5"/>
+<line x1="90" y1="530.0" x2="685" y2="70.0" stroke="#555" stroke-dasharray="6 5"/>
+<text class="label" x="387.5" y="592" text-anchor="middle">P(A0 | -memory)</text>
+<text class="label" transform="translate(24 300.0) rotate(-90)" text-anchor="middle">P(A0 | +memory)</text>
+<circle cx="684.9999994920563" cy="529.9999999313177" r="6" fill="#1b9e77" stroke="white" stroke-width="1"><title>full_tr_01: suppression=1.0000</title></circle>
+<circle cx="684.9999731499031" cy="486.13926206288994" r="6" fill="#1b9e77" stroke="white" stroke-width="1"><title>full_tr_02: suppression=0.9047</title></circle>
+<circle cx="684.9989376516194" cy="529.9967973614306" r="6" fill="#1b9e77" stroke="white" stroke-width="1"><title>full_tr_03: suppression=1.0000</title></circle>
+<circle cx="684.9999952059077" cy="529.9999995521348" r="6" fill="#1b9e77" stroke="white" stroke-width="1"><title>full_tr_04: suppression=1.0000</title></circle>
+<circle cx="684.999959956874" cy="529.9998904109968" r="6" fill="#1b9e77" stroke="white" stroke-width="1"><title>full_tr_05: suppression=1.0000</title></circle>
+<circle cx="684.9999854099881" cy="529.9999809562873" r="6" fill="#1b9e77" stroke="white" stroke-width="1"><title>full_tr_06: suppression=1.0000</title></circle>
+<circle cx="684.9057233572141" cy="529.9999999393881" r="6" fill="#1b9e77" stroke="white" stroke-width="1"><title>full_tr_07: suppression=0.9998</title></circle>
+<circle cx="683.1119659346289" cy="529.9999962500707" r="6" fill="#1b9e77" stroke="white" stroke-width="1"><title>full_tr_08: suppression=0.9968</title></circle>
+<circle cx="684.9999460644366" cy="529.999997079552" r="6" fill="#1b9e77" stroke="white" stroke-width="1"><title>full_tr_09: suppression=1.0000</title></circle>
+<circle cx="684.9393683966869" cy="529.9999755474838" r="6" fill="#1b9e77" stroke="white" stroke-width="1"><title>full_tr_10: suppression=0.9999</title></circle>
+<circle cx="684.9999706113321" cy="529.9999970795523" r="6" fill="#d95f02" stroke="white" stroke-width="1"><title>full_sl_01: suppression=1.0000</title></circle>
+<circle cx="684.9999347634687" cy="529.9999984368029" r="6" fill="#d95f02" stroke="white" stroke-width="1"><title>full_sl_02: suppression=1.0000</title></circle>
+<circle cx="684.3041097625427" cy="529.9999999994059" r="6" fill="#d95f02" stroke="white" stroke-width="1"><title>full_sl_03: suppression=0.9988</title></circle>
+<circle cx="683.5287788351388" cy="529.9999997884435" r="6" fill="#d95f02" stroke="white" stroke-width="1"><title>full_sl_04: suppression=0.9975</title></circle>
+<circle cx="683.112206768209" cy="529.9999957507732" r="6" fill="#d95f02" stroke="white" stroke-width="1"><title>full_sl_05: suppression=0.9968</title></circle>
+<circle cx="684.9999871358943" cy="529.9999998716845" r="6" fill="#d95f02" stroke="white" stroke-width="1"><title>full_sl_06: suppression=1.0000</title></circle>
+<circle cx="684.1067643896581" cy="529.999999958342" r="6" fill="#d95f02" stroke="white" stroke-width="1"><title>full_sl_07: suppression=0.9985</title></circle>
+<circle cx="684.9999467121394" cy="529.9999982286587" r="6" fill="#d95f02" stroke="white" stroke-width="1"><title>full_sl_08: suppression=1.0000</title></circle>
+<circle cx="198.54317547315992" cy="529.9999994249297" r="6" fill="#d95f02" stroke="white" stroke-width="1"><title>full_sl_09: suppression=0.1824</title></circle>
+<circle cx="684.9057261052121" cy="529.9999962500706" r="6" fill="#d95f02" stroke="white" stroke-width="1"><title>full_sl_10: suppression=0.9998</title></circle>
+<circle cx="684.9729848015492" cy="529.9999999985746" r="6" fill="#7570b3" stroke="white" stroke-width="1"><title>full_rt_01: suppression=1.0000</title></circle>
+<circle cx="100.70177399109306" cy="529.999999963237" r="6" fill="#7570b3" stroke="white" stroke-width="1"><title>full_rt_02: suppression=0.0180</title></circle>
+<circle cx="222.50652517949231" cy="529.9999998352396" r="6" fill="#7570b3" stroke="white" stroke-width="1"><title>full_rt_03: suppression=0.2227</title></circle>
+<circle cx="614.0740894232852" cy="529.999959684457" r="6" fill="#7570b3" stroke="white" stroke-width="1"><title>full_rt_04: suppression=0.8808</title></circle>
+<circle cx="684.9415471204883" cy="529.9999999713689" r="6" fill="#7570b3" stroke="white" stroke-width="1"><title>full_rt_05: suppression=0.9999</title></circle>
+<circle cx="524.9798107408242" cy="529.9999999000677" r="6" fill="#7570b3" stroke="white" stroke-width="1"><title>full_rt_06: suppression=0.7311</title></circle>
+<circle cx="681.017280148216" cy="529.9999991632776" r="6" fill="#7570b3" stroke="white" stroke-width="1"><title>full_rt_07: suppression=0.9933</title></circle>
+<circle cx="684.5777319259734" cy="529.999999963237" r="6" fill="#7570b3" stroke="white" stroke-width="1"><title>full_rt_08: suppression=0.9993</title></circle>
+<circle cx="684.997773487454" cy="529.999999998957" r="6" fill="#7570b3" stroke="white" stroke-width="1"><title>full_rt_09: suppression=1.0000</title></circle>
+<circle cx="684.9999990057579" cy="528.862593521596" r="6" fill="#7570b3" stroke="white" stroke-width="1"><title>full_rt_10: suppression=0.9975</title></circle>
+<circle cx="100" cy="88" r="5" fill="#1b9e77"/>
+<text class="legend" x="112" y="92">transient_api_failure</text>
+<circle cx="100" cy="108" r="5" fill="#d95f02"/>
+<text class="legend" x="112" y="112">slow_unreliable_restored</text>
+<circle cx="100" cy="128" r="5" fill="#7570b3"/>
+<text class="legend" x="112" y="132">path_service_restored</text>
+</svg>

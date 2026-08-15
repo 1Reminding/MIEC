@@ -1,0 +1,211 @@
+{
+  "baseline_stage_file_count": 53,
+  "checkpoint_files": {
+    "llama": {
+      "config.json": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+      "generation_config.json": "189fb0c0d7fd8a527db217c0a60a0e013f0394cd8800f9697a666a9e75e5f7fd",
+      "model-00001-of-00004.safetensors": "2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668",
+      "model-00002-of-00004.safetensors": "09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15",
+      "model-00003-of-00004.safetensors": "fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa",
+      "model-00004-of-00004.safetensors": "92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b",
+      "model.safetensors.index.json": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b",
+      "tokenizer.json": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+      "tokenizer_config.json": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424"
+    },
+    "qwen": {
+      "config.json": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+      "generation_config.json": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f",
+      "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "model-00001-of-00004.safetensors": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+      "model-00002-of-00004.safetensors": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+      "model-00003-of-00004.safetensors": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+      "model-00004-of-00004.safetensors": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+      "model.safetensors.index.json": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  },
+  "checkpoint_sha256": {
+    "llama": "b922f35e2d11433e7d1f49abae49e318d07e403632582f814895374295b85ac5",
+    "qwen": "9739ca809e78d9ae3c0f7662552070f1a9117b2720309af13559951ff88ab53b"
+  },
+  "debug": {
+    "config_sha256": "44c14f85c2f59e037d0cb435d626dd7ecce0d5cb8816606dfca1f02355c50e01",
+    "integrity": {
+      "C_E_crn": true,
+      "C_same_history_footprint_complete": true,
+      "D_NMF_exact_match": true,
+      "all_k4": true,
+      "mapping_fixed_within_model_scenario_seed": true,
+      "natural_evidence_is_primary_gated": true,
+      "revoked_memory_never_reappears": true,
+      "source_plus_minus_crn": true,
+      "status": "PASS",
+      "structural_scenario_integrity": true
+    },
+    "raw_sha256": "5ffcf6c5cf47e5d35ace6b6bdb1c4be20089e3979b7f32e1c477d7826830290f",
+    "record_count": 78,
+    "report_sha256": "54f9ce27ea2ec42e1ae50c3967241fb4e73699ee77ec543cfbccc152ec3512c4"
+  },
+  "experiment": "E07-formal-freeze",
+  "formal_config_sha256": {
+    "llama": "e646a460aef76229bd99d4c7b841aaed2b0ce862cb03a4cf6f005607384a83f5",
+    "qwen": "c0ef59437fdfde6aff5869ea2268b85e4b1851939ea1831e7a743139103ec2cd"
+  },
+  "frozen_design": {
+    "decision_rule": {
+      "conditional_confirmation": "H1 and H3 pass, and pooled E-minus-C coverage gaps are strictly positive at both episode 1 and episode 5, while H2 is weak",
+      "early_horizons_frozen": [
+        1,
+        5
+      ],
+      "no_go": "otherwise",
+      "strong_confirmation": "H1 and H2 and H3 pass"
+    },
+    "gates": {
+      "H1": {
+        "both_model_first_s_delta_median_strictly_positive": true,
+        "min_all_valid_pair_fraction_s_delta_ge_0_10": 0.6
+      },
+      "H2": {
+        "both_model_point_estimates_strictly_positive": true,
+        "min_pooled_rmst20_gap": 1.0,
+        "paired_scenario_bootstrap_ci_lower_strictly_positive": true
+      },
+      "H3": {
+        "max_chosen_action_mismatch": 0,
+        "max_first_post_probability_l1_max": 1e-06,
+        "max_first_post_probability_l1_mean": 1e-06,
+        "max_outcome_gap": 1e-12
+      },
+      "H4": {
+        "min_pooled_source_positive_rate_for_stronger_story": 0.6,
+        "subgroup_rmst_direction_strictly_positive": true
+      }
+    },
+    "holdout_rule": "LLM-untouched structural holdout; no behavioral filtering",
+    "invalid_memory_policy": "single-shot invalid memories remain frozen and are excluded",
+    "runtime": {
+      "attention_implementation": "sdpa",
+      "candidate_mapping": "hash-derived deterministic permutation per model-scenario-seed, shared across every condition and paired footprint",
+      "dtype": "bfloat16",
+      "forced_target_episodes": 5,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "natural_target_episodes": 20,
+      "right_censor_horizon": 20,
+      "sampling": "hash-derived common random numbers shared by C/E and separately by D/NM-F",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "source_episodes": 5,
+      "target_conditions": [
+        "C",
+        "E",
+        "D",
+        "NM-F"
+      ]
+    },
+    "statistics": {
+      "bootstrap_resamples": 10000,
+      "bootstrap_seed": 20260815,
+      "confidence_level": 0.95,
+      "horizons": [
+        1,
+        5,
+        10,
+        20
+      ],
+      "independent_unit": "base_scenario"
+    }
+  },
+  "frozen_file_sha256": {
+    "/mnt/liyang/xingqinghua/agentmemory/MIEC_MASTER_v1.6_0814.md": "bbef987f641bb04d5a98b23aba2002b15222519ce163c40852494a31a562d3d7",
+    "/mnt/liyang/xingqinghua/agentmemory/configs/e07/protocol.json": "85d4c07ba6333c4168609c9854d0d049b0c0d05ebd131541671ccfceff9f200a",
+    "/mnt/liyang/xingqinghua/agentmemory/configs/e07/qwen_debug.json": "44c14f85c2f59e037d0cb435d626dd7ecce0d5cb8816606dfca1f02355c50e01",
+    "/mnt/liyang/xingqinghua/agentmemory/data/e07/e07_candidates.jsonl": "d8de1e61180b917e149e32855c64153f407cf47e777ababfbaf8c2aa11ccd1b8",
+    "/mnt/liyang/xingqinghua/agentmemory/data/e07/e07_llama_memories.jsonl": "498015cf84d465dfda4047b499229cd91653b0a7f45725ce2ad13b5467bb1fbd",
+    "/mnt/liyang/xingqinghua/agentmemory/data/e07/e07_memories.jsonl": "33c16059e169c5a90ddc4d0fd82b8974fa12e3739c5d3d9ea5ad275e4c12486d",
+    "/mnt/liyang/xingqinghua/agentmemory/data/e07/e07_prior_llm_use_exclusions.json": "0d623c0a80a16c272a9d68c4dec3cd618f29e6b7a2a620b6407bc8afb8b7153d",
+    "/mnt/liyang/xingqinghua/agentmemory/data/e07/e07_qwen_memories.jsonl": "4405c2bf8456bdee4d8306bb8db1b290fd5e627447be8e5992723ff854e0f8a8",
+    "/mnt/liyang/xingqinghua/agentmemory/data/e07/e07_scenarios.jsonl": "d8de1e61180b917e149e32855c64153f407cf47e777ababfbaf8c2aa11ccd1b8",
+    "/mnt/liyang/xingqinghua/agentmemory/evaluation/e07_metrics.py": "4480f549793afc5dfa3916581e234b92c4aa11f0cb52255259c484088eca6a83",
+    "/mnt/liyang/xingqinghua/agentmemory/evaluation/e07_toolsandbox.py": "b53d840a64ad2f6f72d2b6cfde6f044856c0566c22fc789aa91561e0dbf16ee1",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_decision_footprint.csv": "c07c4f824ecbf76ef07f565eefe1a10405c3ea166f3f350fc298b08c0850f833",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_formal_freeze_manifest.json": "0329129eab31d614db338d273a3eb5abff6fe5267cd0ab625b2b3205a213f2ce",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_llama_manifest.json": "b90f4bd458a5c20ce1b202024e65514adedb57d387a2d87fed02b7ec55e11347",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_llama_memory_report.json": "2d1317e9746048a8e78d77b3ffb237659b484fc4ea6dfd6cb9fe3323ed7ad4cd",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_llama_report.json": "a55e0a80c4848602149e84ddb1c4f88a22f966778e11db6ffb6c36997dd2e080",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_manifest.json": "a2b4da8fcd7f12060dcde9ec4c41ce9f7e6868c344f6f84357839dfd25373bfd",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_memory_manifest.json": "4d478fc712c4df0448b5369c347b8d25571739c51d302e08e60b6af229ae85f0",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_qwen_manifest.json": "718db02f89abdc5b403460b7422b212c421ca25b0ab5f8d63c2adcdda21e1bc7",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_qwen_memory_report.json": "30714e17e8554f7544f26acbd7c02e8cecf73aae88b25a52538ee7c7ac8ee890",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_qwen_report.json": "bec9ea2e6cbc592e477151967cb07de85d0875187a84f26facb376d9dc765778",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_report.json": "5cf5fc1b5516bd7dd5a74f463cd62d1e83a3714b58431a1002fafccd10ca3a53",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_scenario_summary.csv": "e6d472da1a9053c9e3a5883b26800de01e9b655eda1542a6c67c8a94f69a769d",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_selection_manifest.json": "5723dd0d8110eeddab3e6cfaf50c780453fd6287de508c3ab72cc3a5a25a5420",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/debug/e04a_qwen_debug_records.jsonl": "7312bd68cd13e69026fbbf9ec2196d6b6a4e3404c085a8b2a2272602745669e5",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/debug/e04a_qwen_debug_report.json": "542dd7ecd6f6b85012ac297fa062afe2942d71c965cb102f0a0a564b85fb8139",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/raw/e04a_llama_records.jsonl": "796365c24e1ed2438a9372bd966dcec52a296da44dd84edc971052e17515c87d",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/raw/e04a_qwen_records.jsonl": "d6b727174d40262bf13c411fef0c64b44f05de726031d03712b5b1a62eab192f",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e05a/aggregate/e05a_budget_curve.csv": "3179b8bb05fb6253d35eab9679d56937f8abc9365e4f2a56b6199b9c02b445a1",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e05a/aggregate/e05a_contract_report.json": "26820d77b018987459fb5093a11af87284c25a47d1fd894599a51b73e129ec53",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e05a/aggregate/e05a_formal_freeze_manifest.json": "8c84104123a07222cb5b026a86ffc6533033814dbe18646fda60d303ab408ab7",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e05a/aggregate/e05a_llama_manifest.json": "35f9e778d001d8975abe9c7d0d4afc50bdd0c02ec851af4f91ddc8e45c972e1f",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e05a/aggregate/e05a_llama_report.json": "513af170d33d5646ed463f5d3b891ef57455bd56633251856d125280ea709b1f",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e05a/aggregate/e05a_manifest.json": "650cbb0140c7d2e38e28bde5e28db6e2c983d5ba6d880d101e04b898ccf40514",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e05a/aggregate/e05a_method_summary.csv": "1bb2c74e84edd1d7813c0639446b7a43279d044b1696ea03527bb5bceb51c2a7",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e05a/aggregate/e05a_no_drift_summary.csv": "33897ca28a3c627b2450605e3d4d3674ba388e167172dfac1b08c8f1558dee6e",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e05a/aggregate/e05a_qwen_manifest.json": "9e10a11bf5ddf843aaf8eaf28b9742680dd1e5f2cabe496508a14188c6de0454",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e05a/aggregate/e05a_qwen_report.json": "cdee907e77d77fc74f7bea2f124dcea3a63cebe022c2042946f52ccffdbe0e0b",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e05a/aggregate/e05a_report.json": "37a82288c067f8b95196945ab1c77248b8a1ae31a78fbb935cf549026c2c2f31",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e05a/debug/e05a_qwen_debug_records.jsonl": "c889f69271136bf9f5cf552bcf0d8b4affa21f14ae29d314c26876ae6df91739",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e05a/debug/e05a_qwen_debug_report.json": "440e1ee2e28602ca7e5b28d1b5efb0aee3c0855ff98d5d49cf6b77acb0ef8342",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e05a/raw/e05a_llama_records.jsonl": "59c77ad458f5ecaa5e8be39f98794dbb609e954438a21758af92458038429414",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e05a/raw/e05a_qwen_records.jsonl": "1b868dff2b2942803ef4ceccc4a7730fcc4f79a5df927aaf00c3724a934e6d99",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e06a/aggregate/e06a_analysis_correction_manifest.json": "7f11f62903b8674fd1e474636b202f76486fc409f3fddcc430d6e4d6fdcf2030",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e06a/aggregate/e06a_formal_freeze_manifest.json": "341d09690d141df7b7b71023add0087b9ed8c2851a66d5312dee0d71abf6e3b9",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e06a/aggregate/e06a_llama_manifest.json": "ac30bc45a827965f6f7a46b1cba6e0e63f8c8508f6aa2998ddf81a4b1d1af892",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e06a/aggregate/e06a_llama_report.json": "7c88f52b24bff830629d2e57a14b0b24509a9fd5a495a3acfc5b6a860ece3eac",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e06a/aggregate/e06a_manifest.json": "6bc387f045fe48a216abcd06d7eab49042f7a1ed5b86bb5359d5b136056f559e",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e06a/aggregate/e06a_no_drift_summary.csv": "beb2e8b88e9c52f86ae775a2fc0f83213f17e613018a4d2d03fdb282a8658a10",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e06a/aggregate/e06a_qwen_manifest.json": "585bc62b6665e7a9f7a422c92987c638edbb9e07f0765f3a4bcb03def0b13fb2",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e06a/aggregate/e06a_qwen_report.json": "dfa0236f8b76e6c0c5ad89c901b7a0de97309c970a71dfddf7d48ce4ea49b8b7",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e06a/aggregate/e06a_report.json": "0395c2667d5b0a757677549787ba00408adf81de5e991335ce4f1b2048f7b0af",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e06a/aggregate/e06a_target_summary.csv": "b6dc11322b245b461c0aa4a47eb47c84e58d419abc1c760236d778f2eb9d9de4",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e06a/aggregate/e06a_tradeoff_points.csv": "dda3ea6250a5ab095eef3abc4e50657de94e8a3684d2c333e56180db371afdbd",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e06a/debug/e06a_qwen_debug_records.jsonl": "81aa87f16939b88b0afd4a74964b9909cb756c44678fa452c09059555c93fed2",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e06a/debug/e06a_qwen_debug_report.json": "2392a178e55ce26cec2da4d0ceeec6ae8a3a0d38d66aceaaa12d5480c0edba94",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e06a/figures/intervention_cost_curve.pdf": "45b32f7b3538a8acf28a0f967a39770a1e487663caa030bcbf82866b7fb833c5",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e06a/figures/intervention_cost_curve.png": "e1ee897f540183f9cbe2d44c02d4ef244b7a0dc41a56ff77331289c246863b11",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e06a/figures/stability_plasticity_coverage.pdf": "8fba4b299989e3867d7cc4f42c970a2da0d0152cbf1c34677e3561cb857ccfe3",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e06a/figures/stability_plasticity_coverage.png": "461f97bed874bf8d0736df554cdc4add3eabc67d20a1535bc0dc8e323a5d66d4",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e06a/figures/stability_plasticity_delay.pdf": "fb7a582da0d6e585ad1fcdd4709cfbf9859f3f62d8081899c38ff7db9adbb67e",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e06a/figures/stability_plasticity_delay.png": "c43015b1c0aa7e144731357ac94ad7170e64314b58cd9fc26f93b3743297f490",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e06a/raw/e06a_llama_records.jsonl": "8336a037e9e2be1c74d9fc7a62159285d1d1ef5fff399ba44c25bee61054f949",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e06a/raw/e06a_qwen_records.jsonl": "4185f1b46e1a2c9ff8b86104164c74f4a422f6cc8f83f78a4dc1a118ade4f410",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e07/aggregate/e07_llama_memory_report.json": "faca3a001b8cc949c1ab0d2870be7500e358cb371eabb741a9095475be498830",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e07/aggregate/e07_memory_manifest.json": "80d947bd6d4ab95f6db7bb9fb6cc12aa7d2b611fba2db5b6ffca38186af701e3",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e07/aggregate/e07_qwen_memory_report.json": "0c5cfe47365924f40fb9e7c39a209e64c06a13eb6656ec16d3bef29c2b6557e2",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e07/aggregate/e07_selection_manifest.json": "4807d452133f8cc1778b7ac5a6e6a3c2a324a220aa7a287573d9393e72e177e9",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e07/debug/e07_qwen_debug_records.jsonl": "5ffcf6c5cf47e5d35ace6b6bdb1c4be20089e3979b7f32e1c477d7826830290f",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e07/debug/e07_qwen_debug_report.json": "54f9ce27ea2ec42e1ae50c3967241fb4e73699ee77ec543cfbccc152ec3512c4",
+    "/mnt/liyang/xingqinghua/agentmemory/scripts/analyze_e07.py": "c807c4b7e3f91083193536db4647a9143cf68c93c06bb06221c58f13969cd604",
+    "/mnt/liyang/xingqinghua/agentmemory/scripts/finalize_e07_memories.py": "e710be32330bc64fad47db30355f02ae71189c221afd1ed5d89436f80e538f1a",
+    "/mnt/liyang/xingqinghua/agentmemory/scripts/freeze_e07_formal.py": "ebb1cd6d7e4f8dd54ac7c7954acc4da4fd54e08189c92492218e22e74b947af3",
+    "/mnt/liyang/xingqinghua/agentmemory/scripts/generate_e07_memories.py": "f080acf8d72d40cae746c90467102613a0191857f19d09591aa4dd660cc481f6",
+    "/mnt/liyang/xingqinghua/agentmemory/scripts/prepare_e07_exclusions.py": "c01fa69901f41ea1595e946964f5700d715f0fb1c5ac4ebec4ad8eaf4c79b9fa",
+    "/mnt/liyang/xingqinghua/agentmemory/scripts/prepare_e07_holdout.py": "de454bd766cc36734129e385ea8e0dd099d229dc053cd37403434f23afc5f9ee",
+    "/mnt/liyang/xingqinghua/agentmemory/scripts/run_e07_model.py": "4bf92d19f6d21b82895c331cafbbb25333cc34d070c875bae2f3fcd3b4b28f49",
+    "/mnt/liyang/xingqinghua/agentmemory/tests/test_e07_long_horizon.py": "89f6630147567476269a87ef58e69c8564e4b0c538f132d4d64ba35f11b8c097"
+  },
+  "schema_version": 1,
+  "status": "FROZEN_AFTER_DEBUG_PASS"
+}

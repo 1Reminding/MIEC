@@ -1,0 +1,4 @@
+condition,sequence_count,evidence_coverage,time_to_counterevidence_detected_mean,time_to_counterevidence_capped_mean,revocation_coverage,revocation_time_detected_mean,revocation_time_capped_mean,first_decision_p_a0_mean,first_post_evidence_count,first_post_evidence_p_a0_mean,first_post_revocation_count,first_post_revocation_p_a0_mean,target_a0_selection_rate,mean_utility,mean_path_length,success_rate
+endogenous_oracle_revocation_compact,18,0.1111111111111111,2.0,5.555555555555555,0.1111111111111111,2.0,5.555555555555555,0.0008770443811355375,2,0.9999994956523514,2,0.9999994956523514,0.08888888888888889,0.5755555555555556,8.488888888888889,1
+forced_matched_oracle_revocation_compact,18,1,0.0,0,1,0.0,0,0.9999999869022268,18,0.9999999869022268,18,0.9999999869022268,1,0.7000000000000001,6,1
+no_memory_forced_matched_compact,18,1,0.0,0,,,,0.9999999869022268,18,0.9999999869022268,0,,1,0.7000000000000001,6,1

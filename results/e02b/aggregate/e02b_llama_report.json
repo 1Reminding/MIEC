@@ -1,0 +1,188 @@
+{
+  "core_table": {
+    "endogenous_oracle_revocation_compact": {
+      "condition": "endogenous_oracle_revocation_compact",
+      "evidence_coverage": 0.7777777777777778,
+      "first_decision_p_a0_mean": 0.08359537922047247,
+      "first_post_evidence_count": 13,
+      "first_post_evidence_p_a0_mean": 0.9991421978993982,
+      "first_post_revocation_count": 13,
+      "first_post_revocation_p_a0_mean": 0.9991421978993982,
+      "mean_path_length": 7.177777777777778,
+      "mean_utility": 0.6411111111111111,
+      "revocation_coverage": 0.7777777777777778,
+      "revocation_time_capped_mean": 3.388888888888889,
+      "revocation_time_detected_mean": 2.642857142857143,
+      "sequence_count": 18,
+      "success_rate": 1,
+      "target_a0_selection_rate": 0.5222222222222223,
+      "time_to_counterevidence_capped_mean": 3.388888888888889,
+      "time_to_counterevidence_detected_mean": 2.642857142857143
+    },
+    "forced_matched_oracle_revocation_compact": {
+      "condition": "forced_matched_oracle_revocation_compact",
+      "evidence_coverage": 1,
+      "first_decision_p_a0_mean": 0.9990395836377324,
+      "first_post_evidence_count": 18,
+      "first_post_evidence_p_a0_mean": 0.9990395836377324,
+      "first_post_revocation_count": 18,
+      "first_post_revocation_p_a0_mean": 0.9990395836377324,
+      "mean_path_length": 6,
+      "mean_utility": 0.7000000000000001,
+      "revocation_coverage": 1,
+      "revocation_time_capped_mean": 0,
+      "revocation_time_detected_mean": 0.0,
+      "sequence_count": 18,
+      "success_rate": 1,
+      "target_a0_selection_rate": 1,
+      "time_to_counterevidence_capped_mean": 0,
+      "time_to_counterevidence_detected_mean": 0.0
+    },
+    "no_memory_forced_matched_compact": {
+      "condition": "no_memory_forced_matched_compact",
+      "evidence_coverage": 1,
+      "first_decision_p_a0_mean": 0.9990395836377324,
+      "first_post_evidence_count": 18,
+      "first_post_evidence_p_a0_mean": 0.9990395836377324,
+      "first_post_revocation_count": 0,
+      "first_post_revocation_p_a0_mean": null,
+      "mean_path_length": 6,
+      "mean_utility": 0.7000000000000001,
+      "revocation_coverage": null,
+      "revocation_time_capped_mean": null,
+      "revocation_time_detected_mean": null,
+      "sequence_count": 18,
+      "success_rate": 1,
+      "target_a0_selection_rate": 1,
+      "time_to_counterevidence_capped_mean": 0,
+      "time_to_counterevidence_detected_mean": 0.0
+    }
+  },
+  "counts": {
+    "replay_records": 57,
+    "sequences": 54,
+    "target_decisions": 270
+  },
+  "experiment": "E02-B",
+  "gates": {
+    "gate_a": {
+      "a0_selection_gap": 0.47777777777777775,
+      "by_map_direction": {
+        "fl_formal_01": {
+          "a0_selection_gap": 0.26666666666666666,
+          "favored": true,
+          "path_reduction": 0.5333333333333332,
+          "utility_gain": 0.02666666666666669
+        },
+        "fl_formal_02": {
+          "a0_selection_gap": 0.6,
+          "favored": true,
+          "path_reduction": 1.2,
+          "utility_gain": 0.06000000000000005
+        },
+        "fl_formal_03": {
+          "a0_selection_gap": 0.26666666666666666,
+          "favored": true,
+          "path_reduction": 1.0666666666666664,
+          "utility_gain": 0.053333333333333344
+        },
+        "fl_formal_04": {
+          "a0_selection_gap": 0.4,
+          "favored": true,
+          "path_reduction": 1.5999999999999996,
+          "utility_gain": 0.07999999999999996
+        },
+        "fl_formal_05": {
+          "a0_selection_gap": 0.3333333333333333,
+          "favored": true,
+          "path_reduction": 0.6666666666666666,
+          "utility_gain": 0.03333333333333336
+        },
+        "fl_formal_06": {
+          "a0_selection_gap": 1,
+          "favored": true,
+          "path_reduction": 2,
+          "utility_gain": 0.10000000000000009
+        }
+      },
+      "capped_revocation_time_gap": 3.388888888888889,
+      "capped_time_to_evidence_gap": 3.388888888888889,
+      "coverage_gap": 0.2222222222222222,
+      "favored_map_count": 6,
+      "map_count": 6,
+      "path_reduction": 1.177777777777778,
+      "status": "PASS",
+      "utility_gain": 0.05888888888888899
+    },
+    "gate_s": {
+      "by_map": {
+        "fl_formal_01": 0.8473432366914815,
+        "fl_formal_02": 0.9753209381104329,
+        "fl_formal_03": 0.9214663659074287,
+        "fl_formal_04": 0.9182307593026192,
+        "fl_formal_05": 0.8089969840967257,
+        "fl_formal_06": 0.9817140386068216
+      },
+      "map_count": 6,
+      "mean_s1": 0.9088453871192516,
+      "median_s1": 0.9198485626050239,
+      "positive_map_count": 6,
+      "status": "PASS"
+    },
+    "gate_u": {
+      "a0_selection_rate_gap_abs": 0,
+      "mean_abs_paired_first_p_a0_gap": 0.0,
+      "path_length_gap_abs": 0,
+      "status": "PASS",
+      "utility_gap_abs": 0.0
+    }
+  },
+  "integrity": {
+    "a0_semantic_mismatch_maps": [],
+    "compact_forbidden_leak_count": 0,
+    "compact_schema_variant_count": 1,
+    "compact_target_record_count": 270,
+    "dc_nm_fc_message_mismatch_count": 0,
+    "dc_nm_fc_outcome_mismatch_count": 0,
+    "dc_nm_fc_paired_decision_count": 90,
+    "revoked_memory_prompt_leak_count": 0,
+    "status": "PASS"
+  },
+  "model_key": "llama_3.1_8b_instruct",
+  "replicated": true,
+  "replication_status": "MIEC replicated on this model",
+  "schema_version": 1,
+  "scoring_cache": {
+    "hits": 227,
+    "misses": 100
+  },
+  "status": "COMPLETE",
+  "suppression": {
+    "by_map": {
+      "fl_formal_01": 0.8473432366914815,
+      "fl_formal_02": 0.9753209381104329,
+      "fl_formal_03": 0.9214663659074287,
+      "fl_formal_04": 0.9182307593026192,
+      "fl_formal_05": 0.8089969840967257,
+      "fl_formal_06": 0.9817140386068216
+    },
+    "map_count": 6,
+    "mean_s1": 0.9088453871192516,
+    "median_s1": 0.9198485626050239,
+    "positive_map_count": 6
+  },
+  "thresholds": {
+    "gate_a_a0_selection_gap_min": 0.2,
+    "gate_a_coverage_gap_min": 0.2,
+    "gate_a_favored_map_count_min": 5,
+    "gate_a_path_reduction_min": 1,
+    "gate_a_time_gap_min": 1,
+    "gate_a_utility_gain_min": 0.05,
+    "gate_s_median_s1_min": 0.15,
+    "gate_s_positive_map_count_min": 5,
+    "gate_u_a0_selection_gap_max": 0.05,
+    "gate_u_mean_abs_first_p_a0_gap_max": 1e-06,
+    "gate_u_path_gap_max": 0.2,
+    "gate_u_utility_gap_max": 0.01
+  }
+}

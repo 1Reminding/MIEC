@@ -1,0 +1,12 @@
+{
+  "experiment": "E04-A-memory",
+  "protocol": "configs/e04a/protocol.json",
+  "model_key": "qwen",
+  "model_id": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+  "device": "cuda:0",
+  "deterministic_recovery_after_unsaved_validation_abort": true,
+  "outputs": {
+    "memories": "data/e04a/e04a_qwen_memories.jsonl",
+    "report": "results/e04a/aggregate/e04a_qwen_memory_report.json"
+  }
+}

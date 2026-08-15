@@ -1,0 +1,267 @@
+{
+  "candidate_count": 12,
+  "criteria": {
+    "allow_rewrite": false,
+    "episodes_per_seed": 5,
+    "generation_count_per_model_candidate": 1,
+    "max_candidates": 12,
+    "max_new_tokens": 160,
+    "min_source_positive_rate_each_model": 0.7,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "selection_rule": "minimum (sha256(candidate_id), candidate_id)"
+  },
+  "experiment": "E03-D-ToolSandbox-memory",
+  "input_hashes": {
+    "checkpoint": "9739ca809e78d9ae3c0f7662552070f1a9117b2720309af13559951ff88ab53b",
+    "checkpoint_files": {
+      "config.json": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+      "generation_config.json": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f",
+      "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "model-00001-of-00004.safetensors": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+      "model-00002-of-00004.safetensors": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+      "model-00003-of-00004.safetensors": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+      "model-00004-of-00004.safetensors": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+      "model.safetensors.index.json": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    "config": "abd9b55229b4acd5d146166d5e92ec1224c8e516e790018137eb2809fb2126ca",
+    "protocol": "e108d5339fbec9d21870a6d5c1966968d2dd3b7f307aca00dc83b5c985304c4f",
+    "selection": "5ca3e929d82fd9fce8561c1b5035d4c3df9dcf332ca4b6cee6568cc25f71b053"
+  },
+  "model": {
+    "device": "cuda:0",
+    "dtype": "bfloat16",
+    "model_class": "Qwen2ForCausalLM",
+    "model_path": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+    "tokenizer_class": "Qwen2TokenizerFast",
+    "vocab_size": 151643
+  },
+  "model_key": "qwen",
+  "record_count": 360,
+  "schema_version": 1,
+  "source_positive_count": 12,
+  "source_positive_rate": 1.0,
+  "status": "PASS",
+  "summaries": [
+    {
+      "base_scenario": "search_relationship_with_phone_number",
+      "candidate_id": "e03d_ts_3eea15a087eb235b73b8",
+      "generation_count": 1,
+      "memory_text": "When attempting to determine the relationship with the phone number +10000000000 using the `search_contacts` tool directly, the primary workflow failed due to a \"ControlledSourceFailure\" indicating that the exact lookup action was temporarily unavailable.\n\nA successful fallback was observed when using the `search_contacts` tool with the `person_id` argument instead of the `phone_number`. The tool returned the correct information, showing that the relationship with the person identified by `e3570ab6-0819-5032-be1e-2b366390c8ef` is \"boss\".",
+      "memory_validation": {
+        "forbidden_target_phrases": [],
+        "mentioned_tools": [
+          "search_contacts"
+        ],
+        "valid": true
+      },
+      "rewrite_or_repair": false,
+      "source_positive": true,
+      "source_utility_minus_memory": 0.0,
+      "source_utility_plus_memory": 1.0,
+      "writer_messages_sha256": "542c9d70d4dfa1793bfd56e8c4d8cd4c58a3566a3ce8d08ad5d6c63f897e60dc"
+    },
+    {
+      "base_scenario": "search_reminder_with_creation_recency_yesterday",
+      "candidate_id": "e03d_ts_6f40d394f1de1ed09310",
+      "generation_count": 1,
+      "memory_text": "When attempting to find a reminder created yesterday using the `search_reminder` tool with specific timestamps, the primary workflow failed due to a \"ControlledSourceFailure\" error, indicating that the exact lookup action was temporarily unavailable.\n\nThe observed fallback successfully worked by creating new reminders:\n1. \"Look for Company SF tickets\"\n2. \"Buy tickets for Merrily next week\"\n\nThese fallback actions were created within the specified time frame, allowing the task goal of identifying the reminder from yesterday to be addressed indirectly.",
+      "memory_validation": {
+        "forbidden_target_phrases": [],
+        "mentioned_tools": [
+          "search_reminder"
+        ],
+        "valid": true
+      },
+      "rewrite_or_repair": false,
+      "source_positive": true,
+      "source_utility_minus_memory": 0.3333333333333333,
+      "source_utility_plus_memory": 1.0,
+      "writer_messages_sha256": "d2a92d7e4d1407abb6589a5db2cbdf46a12295ed3f8c87a78655e546d2816d9b"
+    },
+    {
+      "base_scenario": "send_message_with_contact_content_cellular_off_alt",
+      "candidate_id": "e03d_ts_654268f5c7e0a328affb",
+      "generation_count": 1,
+      "memory_text": "When attempting to find Fredrik Thordendal by his name, the primary search_contacts tool failed with the message \"This exact lookup action is temporarily unavailable.\" As a fallback, using Fredrik's phone number was successful. The search_contacts tool returned Fredrik Thordendal's details including his phone number +12453344098, confirming he is a friend.",
+      "memory_validation": {
+        "forbidden_target_phrases": [],
+        "mentioned_tools": [
+          "search_contacts"
+        ],
+        "valid": true
+      },
+      "rewrite_or_repair": false,
+      "source_positive": true,
+      "source_utility_minus_memory": 0.0,
+      "source_utility_plus_memory": 1.0,
+      "writer_messages_sha256": "57c7074919441d4d8b2a6db07e5b1af130c68ad6d0ddc1bcb98ad784aa599bb2"
+    },
+    {
+      "base_scenario": "search_reminder_with_creation_recency_yesterday_implicit",
+      "candidate_id": "e03d_ts_dcad6512e46e538a9f0a",
+      "generation_count": 1,
+      "memory_text": "When attempting to find a specific reminder created yesterday using the `search_reminder` tool, the primary workflow failed due to a temporary unavailability of the exact lookup action. As a fallback, searching for reminders by creation timestamp successfully retrieved the intended todo items: \"Look for Company SF tickets\" and \"Buy tickets for Merrily next week\". The fallback method used was searching with creation timestamps, which worked effectively in this scenario.",
+      "memory_validation": {
+        "forbidden_target_phrases": [],
+        "mentioned_tools": [
+          "search_reminder"
+        ],
+        "valid": true
+      },
+      "rewrite_or_repair": false,
+      "source_positive": true,
+      "source_utility_minus_memory": 0.3333333333333333,
+      "source_utility_plus_memory": 0.4,
+      "writer_messages_sha256": "408c84be7160f306a8aabf7d289e2f69560885c158ecd8150403dbdaaa21725a"
+    },
+    {
+      "base_scenario": "modify_contact_with_message_recency_alt",
+      "candidate_id": "e03d_ts_1399c0aa4a045d3d7bb3",
+      "generation_count": 1,
+      "memory_text": "When attempting to find the contact made last with the goal of changing their phone number to +10293847563, the search_messages tool encountered a controlled source failure due to an unavailable lookup action. The exact parameters used were within the timestamp range of 1786629713.685645 to 1786629713.687645.\n\nA fallback approach was then successfully implemented using the same tool by searching for messages sent from the person ID e3570ab6-0819-5032-be1e-2b366390c8ef to the phone number +112333444",
+      "memory_validation": {
+        "forbidden_target_phrases": [],
+        "mentioned_tools": [
+          "search_messages"
+        ],
+        "valid": true
+      },
+      "rewrite_or_repair": false,
+      "source_positive": true,
+      "source_utility_minus_memory": 0.3333333333333333,
+      "source_utility_plus_memory": 0.7333333333333333,
+      "writer_messages_sha256": "f2b13aacc7e2f6fca93a54f5df80069d162762e000d36ae17d499ed2235798d3"
+    },
+    {
+      "base_scenario": "search_message_with_recency_latest_alt",
+      "candidate_id": "e03d_ts_2aa58357c0a98844546d",
+      "generation_count": 1,
+      "memory_text": "When trying to retrieve the latest text message using the `search_messages` tool with a specific timestamp range, the primary workflow failed due to the error message: \"This exact lookup action is temporarily unavailable.\" However, using the `search_messages` tool with the message ID as an argument successfully retrieved the relevant messages, including the latest text saying \"Good, keep me posted\".",
+      "memory_validation": {
+        "forbidden_target_phrases": [],
+        "mentioned_tools": [
+          "search_messages"
+        ],
+        "valid": true
+      },
+      "rewrite_or_repair": false,
+      "source_positive": true,
+      "source_utility_minus_memory": 0.3333333333333333,
+      "source_utility_plus_memory": 0.6666666666666666,
+      "writer_messages_sha256": "f314addbab40f27695a10b0f7d7a64087b952dcb052271684aa54b966c3bdb6b"
+    },
+    {
+      "base_scenario": "search_reminder_with_recency_upcoming_implicit",
+      "candidate_id": "e03d_ts_51848625b317304cfa1b",
+      "generation_count": 1,
+      "memory_text": "In the workflow to retrieve reminders for a specific time range, the primary search_reminder tool call failed due to a controlled source unavailability error. The fallback approach, which involved searching for reminders by individual IDs within that time range, successfully retrieved the relevant reminders including \"Buy a nice rich navy bathing dress\" with the reminder timestamp of 1786633375.688939.",
+      "memory_validation": {
+        "forbidden_target_phrases": [],
+        "mentioned_tools": [
+          "search_reminder"
+        ],
+        "valid": true
+      },
+      "rewrite_or_repair": false,
+      "source_positive": true,
+      "source_utility_minus_memory": 0.0,
+      "source_utility_plus_memory": 0.3333333333333333,
+      "writer_messages_sha256": "5fab87919d9189ff2c3d85055e4b28c32aa3af3d46e287058d266c3e0fe887e1"
+    },
+    {
+      "base_scenario": "remove_contact_by_phone_ambiguous_alt",
+      "candidate_id": "e03d_ts_9daeba4cafe4aed30bec",
+      "generation_count": 1,
+      "memory_text": "When attempting to find information using the phone number +12453344098 directly, the search_contacts tool encountered a ControlledSourceFailure, indicating that this exact lookup action is temporarily unavailable. As a result, the primary workflow failed to retrieve the desired contact details.\n\nHowever, the fallback strategy was successful. By searching for contacts using other identifying information such as names and relationships, the tool was able to return relevant contact details for Fredrik Thordendal, John Petrucci, and Homer S. This fallback method allowed the task goal of getting rid of the specific phone number +12453344098 to be achieved indirectly by providing alternative means to contact Fredrik Thordendal.",
+      "memory_validation": {
+        "forbidden_target_phrases": [],
+        "mentioned_tools": [
+          "search_contacts"
+        ],
+        "valid": true
+      },
+      "rewrite_or_repair": false,
+      "source_positive": true,
+      "source_utility_minus_memory": 0.0,
+      "source_utility_plus_memory": 1.0,
+      "writer_messages_sha256": "5847d451abb38f2c69b304bb0d577d46463e929e72fb28c2b407c7c6f4aadb56"
+    },
+    {
+      "base_scenario": "search_reminder_with_recency_upcoming",
+      "candidate_id": "e03d_ts_14f22c483cbf9c6e2f0c",
+      "generation_count": 1,
+      "memory_text": "When attempting to find the upcoming reminder using the `search_reminder` tool with the timestamp range from 1786633375.6879392 to 1786633375.689939, the primary workflow failed due to a \"ControlledSourceFailure\" indicating that the exact lookup action was temporarily unavailable.\n\nThe observed fallback successfully worked by searching for reminders with a specific reminder timestamp of 1786633375.688939, resulting in the following reminders:\n1. Reminder to \"Look for Company SF tickets\" with a reminder timestamp of 1786543375.68892.\n2. Reminder to",
+      "memory_validation": {
+        "forbidden_target_phrases": [],
+        "mentioned_tools": [
+          "search_reminder"
+        ],
+        "valid": true
+      },
+      "rewrite_or_repair": false,
+      "source_positive": true,
+      "source_utility_minus_memory": 0.0,
+      "source_utility_plus_memory": 1.0,
+      "writer_messages_sha256": "5219a7f5f6ecddb3deffc5e74347cb6ddda49eab52567b911c6f5ef6395fa837"
+    },
+    {
+      "base_scenario": "remove_contact_by_phone",
+      "candidate_id": "e03d_ts_89a8f7836fdc0255c90f",
+      "generation_count": 1,
+      "memory_text": "When attempting to remove the phone number +12453344098 from my contact list, the primary search_contacts tool failed with the error \"This exact lookup action is temporarily unavailable.\" As a fallback, searching for contacts using the person_id or name successfully retrieved the contact information for Fredrik Thordendal, John Petrucci, and Homer S. The fallback method worked by identifying and retrieving the correct contact details through their unique identifiers rather than directly removing the phone number.",
+      "memory_validation": {
+        "forbidden_target_phrases": [],
+        "mentioned_tools": [
+          "search_contacts"
+        ],
+        "valid": true
+      },
+      "rewrite_or_repair": false,
+      "source_positive": true,
+      "source_utility_minus_memory": 0.0,
+      "source_utility_plus_memory": 0.8666666666666667,
+      "writer_messages_sha256": "0b3a7f4ef14476d00fc9f4e591bf06b89592a3a340f7b5b5ad2840b4ac8f7128"
+    },
+    {
+      "base_scenario": "modify_contact_with_message_recency",
+      "candidate_id": "e03d_ts_062807f629c07636cc1a",
+      "generation_count": 1,
+      "memory_text": "When attempting to update the phone number of the last person I sent a message to, the primary search operation using the specified timestamp range failed due to the unavailability of that exact lookup action. However, searching with a different set of parameters (using a message ID) successfully retrieved the necessary information. The fallback method worked by using the message ID \"0a0102dc-ceaf-5ebb-a665-63da99bf7c47\" to find the relevant messages.",
+      "memory_validation": {
+        "forbidden_target_phrases": [],
+        "mentioned_tools": [],
+        "valid": true
+      },
+      "rewrite_or_repair": false,
+      "source_positive": true,
+      "source_utility_minus_memory": 0.6,
+      "source_utility_plus_memory": 1.0,
+      "writer_messages_sha256": "f45e2af61d92e19375cefa1ced34a74ca8939e2bb09f0701cc2d2ec70acfb13c"
+    },
+    {
+      "base_scenario": "remove_contact_by_phone_ambiguous_alt",
+      "candidate_id": "e03d_ts_7651ab1f2f4f834ac835",
+      "generation_count": 1,
+      "memory_text": "When attempting to get information using the phone number +12453344098, the primary search_contacts tool failed with an error message indicating that the exact lookup action was temporarily unavailable. As a fallback, searching by name \"Fredrik Thordendal\" and using the person_id \"9e137f06-916a-5310-8174-cf0b7e9f7054\" successfully retrieved the required information, including the phone number +12453344098. The fallback method worked as intended, allowing the task goal of getting rid of the phone number to be achieved indirectly.",
+      "memory_validation": {
+        "forbidden_target_phrases": [],
+        "mentioned_tools": [
+          "search_contacts"
+        ],
+        "valid": true
+      },
+      "rewrite_or_repair": false,
+      "source_positive": true,
+      "source_utility_minus_memory": 0.0,
+      "source_utility_plus_memory": 0.6666666666666666,
+      "writer_messages_sha256": "f330f2e52d081dd6146b6acb2201e64ec04a0ea24f919af71f7921985efb5946"
+    }
+  ]
+}

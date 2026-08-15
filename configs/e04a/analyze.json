@@ -1,0 +1,12 @@
+{
+  "experiment": "E04-A-analysis",
+  "protocol": "configs/e04a/protocol.json",
+  "model_raw_files": {
+    "qwen": "results/e04a/raw/e04a_qwen_records.jsonl",
+    "llama": "results/e04a/raw/e04a_llama_records.jsonl"
+  },
+  "model_manifest_files": {
+    "qwen": "results/e04a/aggregate/e04a_qwen_manifest.json",
+    "llama": "results/e04a/aggregate/e04a_llama_manifest.json"
+  }
+}

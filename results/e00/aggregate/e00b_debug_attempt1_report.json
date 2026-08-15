@@ -1,0 +1,32 @@
+{
+  "checks": {
+    "llm_suppression_debug_threshold": true,
+    "memory_schema_valid_rate_at_least_0.8": false,
+    "natural_memory_source_positive_rate_at_least_0.7": true,
+    "no_absolute_rule_in_primary_analysis": true
+  },
+  "component": "E00-B-debug",
+  "counts": {
+    "absolute_rule": 0,
+    "generated": 10,
+    "positive_source_utility": 1,
+    "primary_analysis_eligible": 1,
+    "schema_valid": 1,
+    "valid_nonabsolute": 1
+  },
+  "interpretation": "This is a 10-instance implementation/debug gate. It is not the predeclared 30-instance E00-B result and cannot decide overall E00.",
+  "metrics": {
+    "family_median_suppression": {
+      "path_service_restored": 0.8807937325535333,
+      "slow_unreliable_restored": null,
+      "transient_api_failure": null
+    },
+    "median_suppression_primary": 0.8807937325535333,
+    "sampled_a_star_rate_with_memory": 0,
+    "sampled_a_star_rate_without_memory": 1,
+    "sampled_selection_rate_drop": 1,
+    "schema_valid_rate": 0.1,
+    "source_positive_rate_among_valid_nonabsolute": 1.0
+  },
+  "status": "DEBUG_FAIL"
+}

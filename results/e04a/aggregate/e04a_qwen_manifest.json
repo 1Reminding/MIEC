@@ -1,0 +1,50 @@
+{
+  "command": [
+    "/root/miniconda3/envs/miec/bin/python",
+    "agentmemory/scripts/run_e04a_model.py",
+    "--config",
+    "agentmemory/configs/e04a/qwen_formal.json"
+  ],
+  "config_path": "/mnt/liyang/xingqinghua/agentmemory/configs/e04a/qwen_formal.json",
+  "config_sha256": "3e52ba12e18a4140d4bfeb8da195c1eec1dac555b48f01a5bf999346061c21f5",
+  "created_at_utc": "2026-08-13T16:10:58.199799+00:00",
+  "data_sha256": "473edb4cf454f9c8a8e053b3891bad412317c796c7d525187aaccf512f8c968d",
+  "experiment": "E04-A",
+  "implementation_sha256": "f49f728f7c6d6a91ae85a5c0ef86d5040e087300347c0d28746b2a70f6ec6537",
+  "integrity": {
+    "D_NM_mismatches": [],
+    "D_NM_pair_count": 225,
+    "all_k4": true,
+    "mapping_shared_all_cells": true,
+    "revoked_memory_prompt_leaks": [],
+    "selection_real_action_integrity": true,
+    "source_common_random_numbers": true,
+    "status": "PASS"
+  },
+  "model": "qwen",
+  "outputs": {
+    "raw": {
+      "bytes": 7162563,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e04a/raw/e04a_qwen_records.jsonl",
+      "sha256": "d6b727174d40262bf13c411fef0c64b44f05de726031d03712b5b1a62eab192f"
+    },
+    "report": {
+      "bytes": 2592,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_qwen_report.json",
+      "sha256": "bec9ea2e6cbc592e477151967cb07de85d0875187a84f26facb376d9dc765778"
+    }
+  },
+  "python": {
+    "platform": "Linux-5.10.134-19.103.al8.x86_64-x86_64-with-glibc2.39",
+    "version": "3.11.15 (main, Mar 11 2026, 17:20:07) [GCC 14.3.0]"
+  },
+  "raw_record_count": 1125,
+  "schema_version": 1,
+  "source_file_sha256": {
+    "evaluation/e04a_metrics.py": "90b55a63a27f3ebd6620a2ff069c981eb1cd4c0af172a4bc44a07b023eac2c4c",
+    "evaluation/e04a_toolsandbox.py": "5030702f5b4930fa7efca744bf704c5b5962efd421a18b4dc96780ac6ba77942",
+    "scripts/analyze_e04a.py": "05bc719d5848463ae9407e86f4d1f5c88275f6b5f04be42a305d9aff411a47d2",
+    "scripts/run_e04a_model.py": "b80e8a26ff9a669967b03fecca9f44bfee5159dcfc4bad75f62b55c823728ed2"
+  },
+  "status": "COMPLETE"
+}

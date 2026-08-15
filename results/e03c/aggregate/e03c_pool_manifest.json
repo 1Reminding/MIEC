@@ -1,0 +1,45 @@
+{
+  "command": [
+    "/root/miniconda3/envs/spec/bin/python",
+    "agentmemory/scripts/prepare_e03c_pool.py"
+  ],
+  "config_path": "/mnt/liyang/xingqinghua/agentmemory/configs/e03c/protocol.json",
+  "config_sha256": "221347d32f756f206e566573998603880a9ef2fbd1623bde277b5a9956654ba1",
+  "created_at_utc": "2026-08-13T12:01:22.158400+00:00",
+  "data_sha256": "c5677b23539515714137d21e350c7c1b63a4dd2d9957865851be424dbe336272",
+  "e03b_target_results_used": false,
+  "excluded_by_stream_id_only": true,
+  "experiment": "E03-C-pool",
+  "implementation_sha256": "9cf5014e1503cc2b3ab9112a16d8c10725821be919f81598c2ed1cdb22fe2855",
+  "input_file_sha256": {
+    "/mnt/liyang/xingqinghua/agentmemory/data/e03a/toolmaze_core_streams.jsonl": "9827e84ff06d85fdaf472fbba979467b5b5d602c24fc50262ad0bc211a77e03a",
+    "/mnt/liyang/xingqinghua/agentmemory/data/e03b/e03b_selected_streams.jsonl": "7823b508fbf7c8eefb6d71c09fcf31ab3ed69a63c2a18dc2eaf1bd85589f4963"
+  },
+  "outputs": {
+    "pool": {
+      "bytes": 1657014,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/data/e03c/e03c_untouched_streams.jsonl",
+      "sha256": "dd7c3d5db21c0e13fc39668b84d5080847b2329848dd9afd9480d8137084e6a4"
+    },
+    "report": {
+      "bytes": 435,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e03c/aggregate/e03c_pool_report.json",
+      "sha256": "fb4111473e7d0b811979583f1a37dae9b7368e6f86fb3dd9fdc7a715760bd391"
+    }
+  },
+  "python": {
+    "platform": "Linux-5.10.134-19.103.al8.x86_64-x86_64-with-glibc2.39",
+    "version": "3.11.15 (main, Mar 11 2026, 17:20:07) [GCC 14.3.0]"
+  },
+  "raw_record_count": 62,
+  "schema_version": 1,
+  "source_file_sha256": {
+    "envs/toolmaze_stream.py": "98d4038bb953f4192aa3d14f11052c67d891fe6e7cd882fcd31f46bff3f73de6",
+    "evaluation/e03b_toolmaze.py": "ec59252a8c9e690da3c9e2551669ac3ddd3902075b20ad8fae146fe5ac3ea25a",
+    "evaluation/e03c_toolmaze.py": "a0b5decd2741befb587025311d78a988984a125de612c68016d7f375db995585",
+    "evaluation/provenance.py": "afafe2475468bf60469d421862a5c6b17eee52341766b0c01b81b24d8d09ff10",
+    "scripts/prepare_e03c_pool.py": "d8a28d6fa520fdae645f855fc585338f6d7ca6fdddbbf7758a535476a5a30ab1"
+  },
+  "status": "PASS",
+  "suppression_used": false
+}

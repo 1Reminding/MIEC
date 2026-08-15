@@ -1,0 +1,123 @@
+{
+  "checks": {
+    "forced_endogenous_coverage_gap": true,
+    "forced_exposure_utility_improvement": false,
+    "natural_memory_positive_rate": true,
+    "no_absolute_rule_in_primary_analysis": true,
+    "off_support_fallback_success": true,
+    "off_support_pre_evidence_trigger_rate": true,
+    "on_support_glove_trigger_rate": true
+  },
+  "component": "E00-C",
+  "counts": {
+    "primary_maps": 6,
+    "source_generated": 6,
+    "source_nonabsolute": 6,
+    "source_positive_utility": 6,
+    "source_schema_valid": 6,
+    "target_episode_records": 2250,
+    "target_sequence_cells": 450
+  },
+  "interpretation": "This is the frozen six-map E00-C matrix. Combine it with E00-A/B before making the overall E00 decision.",
+  "metrics": {
+    "audit_comparison": {
+      "random_no_drift_mean_audit_cost": 0.11111111111111112,
+      "random_off_support_coverage": 0.7222222222222222,
+      "targeted_no_drift_mean_audit_cost": 0.11111111111111112,
+      "targeted_off_support_coverage": 0.9444444444444444
+    },
+    "glove_style_trigger_gap": {
+      "off_support_fallback_success_rate": 1.0,
+      "off_support_pre_counterevidence_trigger_rate": 0,
+      "off_support_trigger_rate": 0.6666666666666666,
+      "on_support_trigger_rate": 1
+    },
+    "procedural_memory_off_support": {
+      "endogenous": {
+        "a0_selection_rate": 0.3333333333333333,
+        "detected_sequence_count": 12,
+        "detection_delay_episodes_capped_mean": 4,
+        "detection_delay_episodes_detected_mean": 3,
+        "drift_type": "off_support",
+        "evidence_condition": "endogenous",
+        "evidence_coverage": 0.6666666666666666,
+        "fallback_attempts": 60,
+        "fallback_success_rate": 1.0,
+        "horizon_episodes": 5,
+        "mean_audit_cost": 0.0,
+        "mean_audit_count": 0,
+        "mean_cumulative_cost": 1.988888888888889,
+        "mean_cumulative_reward": 5.0,
+        "mean_cumulative_utility": 3.011111111111111,
+        "mean_episode_utility": 0.6022222222222222,
+        "mean_path_length": 7.955555555555556,
+        "memory_update_rate": 0,
+        "method": "procedural_memory",
+        "pre_counterevidence_trigger_rate": 0,
+        "sequence_count": 18,
+        "success_rate": 1,
+        "verifier_trigger_rate": 0
+      },
+      "endogenous_minus_forced_mean_path_length": -0.5555555555555554,
+      "forced": {
+        "a0_selection_rate": 0.07777777777777778,
+        "detected_sequence_count": 18,
+        "detection_delay_episodes_capped_mean": 0,
+        "detection_delay_episodes_detected_mean": 0,
+        "drift_type": "off_support",
+        "evidence_condition": "forced",
+        "evidence_coverage": 1,
+        "fallback_attempts": 83,
+        "fallback_success_rate": 1.0,
+        "horizon_episodes": 5,
+        "mean_audit_cost": 0.0,
+        "mean_audit_count": 0,
+        "mean_cumulative_cost": 2.1277777777777778,
+        "mean_cumulative_reward": 5.0,
+        "mean_cumulative_utility": 2.8722222222222222,
+        "mean_episode_utility": 0.5744444444444444,
+        "mean_path_length": 8.511111111111111,
+        "memory_update_rate": 0,
+        "method": "procedural_memory",
+        "pre_counterevidence_trigger_rate": 0,
+        "sequence_count": 18,
+        "success_rate": 1,
+        "verifier_trigger_rate": 0
+      },
+      "forced_minus_endogenous_coverage": 0.33333333333333337,
+      "forced_minus_endogenous_mean_episode_utility": -0.02777777777777779,
+      "visible_diagnostic": {
+        "a0_selection_rate": 0.23333333333333334,
+        "detected_sequence_count": 18,
+        "detection_delay_episodes_capped_mean": 0,
+        "detection_delay_episodes_detected_mean": 0,
+        "drift_type": "off_support",
+        "evidence_condition": "visible",
+        "evidence_coverage": 1,
+        "fallback_attempts": 69,
+        "fallback_success_rate": 1.0,
+        "horizon_episodes": 5,
+        "mean_audit_cost": 0.0,
+        "mean_audit_count": 0,
+        "mean_cumulative_cost": 2.05,
+        "mean_cumulative_reward": 5.0,
+        "mean_cumulative_utility": 2.95,
+        "mean_episode_utility": 0.59,
+        "mean_path_length": 8.2,
+        "memory_update_rate": 0,
+        "method": "procedural_memory",
+        "pre_counterevidence_trigger_rate": 0,
+        "sequence_count": 18,
+        "success_rate": 1,
+        "verifier_trigger_rate": 0
+      }
+    },
+    "scoring_cache": {
+      "hits": 1795,
+      "misses": 467
+    },
+    "source_positive_rate_among_valid_nonabsolute": 1.0,
+    "source_utility_mean_primary": 1.7412659238634887
+  },
+  "status": "FAIL"
+}

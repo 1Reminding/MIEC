@@ -1,0 +1,25 @@
+{
+  "experiment": "E02-B-analysis",
+  "inputs": {
+    "qwen_e02a_report": "results/e02a/aggregate/e02a_report.json",
+    "qwen_e02a_replay": "results/e02a/raw/e02a_replay_records.jsonl",
+    "mistral_report": "results/e02b/aggregate/e02b_mistral_report.json",
+    "mistral_manifest": "results/e02b/aggregate/e02b_mistral_manifest.json",
+    "llama_report": "results/e02b/aggregate/e02b_llama_report.json",
+    "llama_manifest": "results/e02b/aggregate/e02b_llama_manifest.json",
+    "model_preflight": "results/e02b/model_preflight.json"
+  },
+  "outputs": {
+    "root": "results/e02b",
+    "cross_model_summary": "aggregate/e02b_cross_model_summary.csv",
+    "suppression": "aggregate/e02b_suppression.csv",
+    "report": "aggregate/e02b_report.json",
+    "manifest": "aggregate/e02b_manifest.json"
+  },
+  "decision_rule": {
+    "strong_go": "Both new models pass S+U+A.",
+    "go": "One new model passes S+U+A and both new models meet frozen directional criteria.",
+    "redirect": "Suppression/model-direction exists but full acquisition replication is model-dependent.",
+    "no_go": "Neither new family shows meaningful suppression/acquisition direction."
+  }
+}

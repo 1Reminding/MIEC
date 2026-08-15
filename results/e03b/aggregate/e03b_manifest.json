@@ -1,0 +1,145 @@
+{
+  "command": [
+    "/root/miniconda3/envs/spec/bin/python",
+    "agentmemory/scripts/analyze_e03b.py"
+  ],
+  "config_path": "/mnt/liyang/xingqinghua/agentmemory/configs/e03b/analyze.json",
+  "config_sha256": "a425a6dd386bae0e8bc57e46149652bc85abfae8f998efab5b1e4f8d1da8f11d",
+  "created_at_utc": "2026-08-13T10:12:37.873600+00:00",
+  "data_sha256": "06fc028d71fdb82a94645031b9dbccc93cf6ca00f1a8e8499995398600549764",
+  "decision": "REDIRECT — ONE SPECIFIC TOOLMAZE ISSUE",
+  "experiment": "E03-B",
+  "formal_llm_run": true,
+  "formal_models": [
+    "llama",
+    "qwen"
+  ],
+  "gates": {
+    "G1": {
+      "source_positive_rate": 0.6458333333333334,
+      "status": "FAIL",
+      "threshold": 0.7
+    },
+    "G2": {
+      "model_medians": {
+        "llama": 0.1277181210016807,
+        "qwen": 0.1879243231495639
+      },
+      "s_delta_threshold_rate": 0.6129032258064516,
+      "status": "PASS",
+      "threshold": 0.6
+    },
+    "G3": {
+      "by_model": {
+        "llama": {
+          "clear": false,
+          "coverage_gap": 0.08333333333333334,
+          "time_improvement": 2.1166666666666663
+        },
+        "qwen": {
+          "clear": true,
+          "coverage_gap": 0.24242424242424246,
+          "time_improvement": 2.8181818181818183
+        }
+      },
+      "pooled_coverage_gap": 0.13978494623655915,
+      "pooled_time_improvement": 2.365591397849462,
+      "status": "FAIL"
+    },
+    "G4": {
+      "efficiency_checks": {
+        "normalized_utility": false,
+        "path_actions": false,
+        "tool_calls": false
+      },
+      "normalized_utility_gap": -0.053763440860215055,
+      "path_reduction_fraction": -0.00616890328802621,
+      "status": "FAIL",
+      "success_gap": 0.0,
+      "tool_call_reduction_fraction": -0.00616890328802621
+    },
+    "G5": {
+      "gap_checks": {
+        "upper_bound_normalized_utility_gap": {
+          "C_D_abs_gap": 0.053763440860215055,
+          "pass": true,
+          "relative_threshold": 0.25,
+          "upper_bound_abs_gap": 0.0
+        },
+        "upper_bound_path_gap": {
+          "C_D_abs_gap": 0.07526881720430104,
+          "pass": true,
+          "relative_threshold": 0.25,
+          "upper_bound_abs_gap": 0.0
+        },
+        "upper_bound_tool_call_gap": {
+          "C_D_abs_gap": 0.07526881720430104,
+          "pass": true,
+          "relative_threshold": 0.25,
+          "upper_bound_abs_gap": 0.0
+        }
+      },
+      "integrity": {
+        "first_post_revocation_pair_count": 144,
+        "matched_prompt_evidence_semantics": true,
+        "max_probability_vector_l1_gap": 0.0,
+        "mean_probability_vector_l1_gap": 0.0,
+        "paired_decision_count": 720,
+        "semantic_mismatch_count": 0
+      },
+      "status": "PASS"
+    }
+  },
+  "implementation_sha256": "5969ac66dedb697049d6986fabec92778b2e1c05cc7fe12e250cd00b013ab6a2",
+  "input_file_sha256": {
+    "/mnt/liyang/xingqinghua/agentmemory/configs/e03b/protocol.json": "cb4f0f8ae2c8a85ed450dc78ea1af5d43ec44148157cfcfb5c1e33e356ba4df5",
+    "/mnt/liyang/xingqinghua/agentmemory/data/e03b/e03b_memories.jsonl": "687adaab624711656a667ecaf3f8e790d5cdd16e2e3b0aebcbd610eef4a5030d",
+    "/mnt/liyang/xingqinghua/agentmemory/data/e03b/e03b_selected_streams.jsonl": "7823b508fbf7c8eefb6d71c09fcf31ab3ed69a63c2a18dc2eaf1bd85589f4963",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e03b/aggregate/e03b_llama_manifest.json": "fd72098793054a3d0580fa45c69710f58d5f9d539bfd0e9920b6ad8bda7c2d96",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e03b/aggregate/e03b_qwen_manifest.json": "c044db93ee81c8bfe1ce256adf7946a1c235e0a7e6fa03105a466b2777647f4c",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e03b/raw/e03b_llama_records.jsonl": "cafdf71d79bef6cf1fcfcbb9e058356689ef17f164cf5286a11bd3637834a599",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e03b/raw/e03b_qwen_records.jsonl": "01e345fc98e8130b25f8512ca1a4fa4fe18360f4ca50cdb2374d270655adec97"
+  },
+  "outputs": {
+    "decision_footprint": {
+      "bytes": 7051,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e03b/aggregate/e03b_decision_footprint.csv",
+      "sha256": "4f77bb2d85e5e2a35c48f10882ec15ddc3baded31f78cb4f4af28cc25d9a5600"
+    },
+    "llama_raw": {
+      "bytes": 6323113,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e03b/raw/e03b_llama_records.jsonl",
+      "sha256": "cafdf71d79bef6cf1fcfcbb9e058356689ef17f164cf5286a11bd3637834a599"
+    },
+    "qwen_raw": {
+      "bytes": 6377999,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e03b/raw/e03b_qwen_records.jsonl",
+      "sha256": "01e345fc98e8130b25f8512ca1a4fa4fe18360f4ca50cdb2374d270655adec97"
+    },
+    "report": {
+      "bytes": 13370,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e03b/aggregate/e03b_report.json",
+      "sha256": "8e866dc8caf99f927b81d8fb718ba2f7eea7d34587cf41e66d24bbf751af05a4"
+    },
+    "stream_summary": {
+      "bytes": 30750,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e03b/aggregate/e03b_stream_summary.csv",
+      "sha256": "1b1eac7bcfe9eaf206797aad13c05079b6a90ecd9f051daae5b0a488516fb1e1"
+    }
+  },
+  "paired_bootstrap_resamples": 10000,
+  "python": {
+    "platform": "Linux-5.10.134-19.103.al8.x86_64-x86_64-with-glibc2.39",
+    "version": "3.11.15 (main, Mar 11 2026, 17:20:07) [GCC 14.3.0]"
+  },
+  "raw_record_count": 3600,
+  "schema_version": 1,
+  "source_file_sha256": {
+    "evaluation/e03b_metrics.py": "f1c1d0110ae0820d36aa407cca868fd6fbc97ffdcae2193a2fd43524c81a2089",
+    "evaluation/e03b_toolmaze.py": "ec59252a8c9e690da3c9e2551669ac3ddd3902075b20ad8fae146fe5ac3ea25a",
+    "evaluation/provenance.py": "afafe2475468bf60469d421862a5c6b17eee52341766b0c01b81b24d8d09ff10",
+    "scripts/analyze_e03b.py": "8b473daac8447db2606eee95bd6e5314c4fd39edfdd41c00846652885fb63bdd",
+    "scripts/run_e03b_model.py": "3400bd9f90a36c6355860a8f3d67b6fccfeb45edd562c7fd836a7dd188f9ebf0"
+  },
+  "status": "COMPLETE"
+}

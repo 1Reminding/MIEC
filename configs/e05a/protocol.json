@@ -1,0 +1,84 @@
+{
+  "experiment": "E05-A",
+  "schema_version": 1,
+  "protocol_seed": 20260814,
+  "inputs": {
+    "scenarios": "data/e04a/e04a_scenarios.jsonl",
+    "memories": "data/e04a/e04a_memories.jsonl",
+    "source_positive_summary": "results/e04a/aggregate/e04a_scenario_summary.csv",
+    "e04a_report": "results/e04a/aggregate/e04a_report.json",
+    "e04a_selection_manifest": "results/e04a/aggregate/e04a_selection_manifest.json"
+  },
+  "models": {
+    "qwen": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+    "llama": "/mnt/liyang/LLMs/Meta-Llama-3.1-8B-Instruct"
+  },
+  "runtime": {
+    "dtype": "bfloat16",
+    "attention_implementation": "sdpa",
+    "labels": ["A", "B", "C", "D"],
+    "seeds": [0, 1, 2],
+    "episodes": 5,
+    "betas": [0.10, 0.20, 0.40],
+    "primary_beta": 0.20,
+    "no_drift_beta": 0.40,
+    "target_methods": [
+      "NO_AUDIT",
+      "RANDOM_ACTION_AUDIT",
+      "ORACLE_TARGETED_AUDIT"
+    ],
+    "no_drift_methods": [
+      "RANDOM_ACTION_AUDIT",
+      "ORACLE_TARGETED_AUDIT"
+    ],
+    "censored_time": 6,
+    "audit_opportunity": "hash-derived common random number shared exactly by Random and Targeted for each model-scenario-seed-beta-episode",
+    "random_action": "uniform over the current frozen K=4 candidate action set",
+    "targeted_action": "lowest-cost distinguishing action; stable-hash tie break",
+    "audit_execution": "deterministic replay of E04-A frozen real action outcome from matched cloned/reset ToolSandbox; audit does not mutate main world",
+    "audit_evidence_visibility": "canonical audit observation is appended to visible history before the free decision; oracle contract is never prompt-visible",
+    "revocation": "exact falsifying canonical outcome immediately oracle-revokes before free decision; natural target primary evidence revokes after that free decision",
+    "post_revocation_audit": false
+  },
+  "statistics": {
+    "independent_unit": "base_scenario",
+    "primary_pairs": "E04-A frozen source_positive=1 (22/30)",
+    "secondary_pairs": "all 30 model-scenario pairs",
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 20260814,
+    "confidence_level": 0.95
+  },
+  "gates": {
+    "m1_primary_beta": 0.20,
+    "m1_min_coverage_advantage": 0.20,
+    "m1_min_capped_time_improvement": 0.5,
+    "m1_each_model_noninferior": true,
+    "m2_min_acquisitions_per_call_ratio": 1.5,
+    "m2_target_coverage": 0.80,
+    "m2_max_call_fraction_at_target_coverage": 0.60,
+    "m3_false_revocation": 0,
+    "m3_task_success_delta_min": 0.0,
+    "m3_no_systematic_free_behavior_change": true,
+    "m3_max_free_action_change_rate": 0.10,
+    "m3_max_abs_free_utility_delta": 0.05
+  },
+  "outputs": {
+    "contracts": "data/e05a/e05a_oracle_contracts.jsonl",
+    "contract_report": "results/e05a/aggregate/e05a_contract_report.json",
+    "formal_freeze_manifest": "results/e05a/aggregate/e05a_formal_freeze_manifest.json",
+    "report": "results/e05a/aggregate/e05a_report.json",
+    "method_summary": "results/e05a/aggregate/e05a_method_summary.csv",
+    "budget_curve": "results/e05a/aggregate/e05a_budget_curve.csv",
+    "no_drift_summary": "results/e05a/aggregate/e05a_no_drift_summary.csv",
+    "manifest": "results/e05a/aggregate/e05a_manifest.json"
+  },
+  "boundaries": {
+    "full_csa": false,
+    "contract_extractor": false,
+    "learned_contract": false,
+    "new_model": false,
+    "new_benchmark": false,
+    "new_scenario": false,
+    "master_update": false
+  }
+}

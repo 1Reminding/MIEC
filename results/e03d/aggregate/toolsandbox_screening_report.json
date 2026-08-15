@@ -1,0 +1,30 @@
+{
+  "by_model": {
+    "llama": {
+      "recoverable_candidate_count": 22,
+      "recoverable_distinct_base_scenarios": 18
+    },
+    "qwen": {
+      "recoverable_candidate_count": 35,
+      "recoverable_distinct_base_scenarios": 25
+    }
+  },
+  "common_recoverable_candidate_count": 18,
+  "common_recoverable_distinct_base_scenarios": 15,
+  "experiment": "E03-D-ToolSandbox-TS-R",
+  "gate": {
+    "min_common_base_scenarios": 8,
+    "min_common_candidates": 12,
+    "name": "TS-R",
+    "status": "PASS"
+  },
+  "input_hashes": {
+    "candidates": "0dde01029cba452a0961377445602d6e9317a08e8b23bb9cc03414b33c3c217d",
+    "llama_report": "a9f3ff9bd57ec2dfcac2d66548df1f2e36694232a44bb9f7d25da73cb35242ce",
+    "protocol": "e108d5339fbec9d21870a6d5c1966968d2dd3b7f307aca00dc83b5c985304c4f",
+    "qwen_report": "32e19bf4cc2f00d3a395e7ee578611393c25e302ddc21c868655b2eb5ed1128e"
+  },
+  "memory_selection_count": 12,
+  "schema_version": 1,
+  "status": "PASS"
+}

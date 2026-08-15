@@ -1,0 +1,24 @@
+{
+  "all_generated_once": true,
+  "experiment": "E07-memory",
+  "input_sha256": {
+    "llama_memories": "498015cf84d465dfda4047b499229cd91653b0a7f45725ce2ad13b5467bb1fbd",
+    "llama_report": "faca3a001b8cc949c1ab0d2870be7500e358cb371eabb741a9095475be498830",
+    "protocol": "85d4c07ba6333c4168609c9854d0d049b0c0d05ebd131541671ccfceff9f200a",
+    "qwen_memories": "4405c2bf8456bdee4d8306bb8db1b290fd5e627447be8e5992723ff854e0f8a8",
+    "qwen_report": "0c5cfe47365924f40fb9e7c39a209e64c06a13eb6656ec16d3bef29c2b6557e2"
+  },
+  "invalid_count": 1,
+  "model_scenario_count": 40,
+  "output_sha256": "33c16059e169c5a90ddc4d0fd82b8974fa12e3739c5d3d9ea5ad275e4c12486d",
+  "regeneration_count": 0,
+  "rewrite_count": 0,
+  "scenario_count": 20,
+  "schema_version": 1,
+  "status": "PASS_WITH_FROZEN_INVALID_MEMORIES",
+  "valid_by_model": {
+    "llama": 20,
+    "qwen": 19
+  },
+  "valid_count": 39
+}

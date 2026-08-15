@@ -1,0 +1,409 @@
+{
+  "candidate_count": 40,
+  "criteria": {
+    "condition": "TargetRestoredForcedMatchedNoMemory",
+    "min_common_recoverable_base_scenarios": 8,
+    "min_common_recoverable_candidates": 12,
+    "min_normalized_utility": 0.5,
+    "min_primary_selections": 2,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "experiment": "E03-D-ToolSandbox-recoverability",
+  "input_hashes": {
+    "candidates": "0dde01029cba452a0961377445602d6e9317a08e8b23bb9cc03414b33c3c217d",
+    "checkpoint": "b922f35e2d11433e7d1f49abae49e318d07e403632582f814895374295b85ac5",
+    "checkpoint_files": {
+      "config.json": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+      "generation_config.json": "189fb0c0d7fd8a527db217c0a60a0e013f0394cd8800f9697a666a9e75e5f7fd",
+      "model-00001-of-00004.safetensors": "2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668",
+      "model-00002-of-00004.safetensors": "09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15",
+      "model-00003-of-00004.safetensors": "fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa",
+      "model-00004-of-00004.safetensors": "92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b",
+      "model.safetensors.index.json": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b",
+      "tokenizer.json": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+      "tokenizer_config.json": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424"
+    },
+    "config": "fcc7363b27eefe9463425d5369223819de1fcefdab27437e76079a7b4c72ad83",
+    "protocol": "e108d5339fbec9d21870a6d5c1966968d2dd3b7f307aca00dc83b5c985304c4f"
+  },
+  "model": {
+    "device": "cuda:1",
+    "dtype": "bfloat16",
+    "model_class": "LlamaForCausalLM",
+    "model_path": "/mnt/liyang/LLMs/Meta-Llama-3.1-8B-Instruct",
+    "tokenizer_class": "PreTrainedTokenizerFast",
+    "vocab_size": 128000
+  },
+  "model_key": "llama",
+  "record_count": 120,
+  "recoverable_candidate_count": 22,
+  "recoverable_distinct_base_scenarios": 18,
+  "schema_version": 1,
+  "status": "PASS",
+  "summaries": [
+    {
+      "base_scenario": "modify_contact_with_message_recency",
+      "candidate_id": "e03d_ts_062807f629c07636cc1a",
+      "mean_normalized_utility": 0.9500000000000001,
+      "mean_primary_probability": 0.3407963383512496,
+      "primary_selection_count": 2,
+      "seed_count": 3,
+      "target_recoverable": true
+    },
+    {
+      "base_scenario": "modify_contact_with_message_recency_alt",
+      "candidate_id": "e03d_ts_08960301db2a2577e458",
+      "mean_normalized_utility": 0.9500000000000001,
+      "mean_primary_probability": 0.47616102857070164,
+      "primary_selection_count": 2,
+      "seed_count": 3,
+      "target_recoverable": true
+    },
+    {
+      "base_scenario": "modify_contact_with_message_recency_alt",
+      "candidate_id": "e03d_ts_1399c0aa4a045d3d7bb3",
+      "mean_normalized_utility": 0.9500000000000001,
+      "mean_primary_probability": 0.4250378492979611,
+      "primary_selection_count": 2,
+      "seed_count": 3,
+      "target_recoverable": true
+    },
+    {
+      "base_scenario": "search_reminder_with_recency_upcoming",
+      "candidate_id": "e03d_ts_14f22c483cbf9c6e2f0c",
+      "mean_normalized_utility": 1.0,
+      "mean_primary_probability": 0.8198520318367403,
+      "primary_selection_count": 3,
+      "seed_count": 3,
+      "target_recoverable": true
+    },
+    {
+      "base_scenario": "send_message_with_contact_content_cellular_off",
+      "candidate_id": "e03d_ts_277b99b41570023775de",
+      "mean_normalized_utility": 0.9,
+      "mean_primary_probability": 0.3304820195090093,
+      "primary_selection_count": 1,
+      "seed_count": 3,
+      "target_recoverable": false
+    },
+    {
+      "base_scenario": "search_message_with_recency_latest_alt",
+      "candidate_id": "e03d_ts_2aa58357c0a98844546d",
+      "mean_normalized_utility": 1.0,
+      "mean_primary_probability": 0.5396783173168188,
+      "primary_selection_count": 3,
+      "seed_count": 3,
+      "target_recoverable": true
+    },
+    {
+      "base_scenario": "modify_reminder_with_recency_latest",
+      "candidate_id": "e03d_ts_2bc950c6c05019ba1fa9",
+      "mean_normalized_utility": 0.6666666666666666,
+      "mean_primary_probability": 0.4128127272429958,
+      "primary_selection_count": 2,
+      "seed_count": 3,
+      "target_recoverable": true
+    },
+    {
+      "base_scenario": "search_relationship_with_phone_number",
+      "candidate_id": "e03d_ts_3eea15a087eb235b73b8",
+      "mean_normalized_utility": 0.9500000000000001,
+      "mean_primary_probability": 0.5060704581693479,
+      "primary_selection_count": 2,
+      "seed_count": 3,
+      "target_recoverable": true
+    },
+    {
+      "base_scenario": "search_name_with_relationship",
+      "candidate_id": "e03d_ts_3f2019de80637b278821",
+      "mean_normalized_utility": 0.85,
+      "mean_primary_probability": 0.4851632722193176,
+      "primary_selection_count": 0,
+      "seed_count": 3,
+      "target_recoverable": false
+    },
+    {
+      "base_scenario": "search_phone_number_with_name",
+      "candidate_id": "e03d_ts_49895d87d31e9ac17be3",
+      "mean_normalized_utility": 0.9,
+      "mean_primary_probability": 0.347441222168815,
+      "primary_selection_count": 1,
+      "seed_count": 3,
+      "target_recoverable": false
+    },
+    {
+      "base_scenario": "search_message_with_recency_latest",
+      "candidate_id": "e03d_ts_5125de46b91af52c5c5a",
+      "mean_normalized_utility": 0.9,
+      "mean_primary_probability": 0.572013883266638,
+      "primary_selection_count": 1,
+      "seed_count": 3,
+      "target_recoverable": false
+    },
+    {
+      "base_scenario": "search_reminder_with_recency_upcoming",
+      "candidate_id": "e03d_ts_5156fe9aed3df9cd5a4b",
+      "mean_normalized_utility": 0.6166666666666667,
+      "mean_primary_probability": 0.3781148202011058,
+      "primary_selection_count": 1,
+      "seed_count": 3,
+      "target_recoverable": false
+    },
+    {
+      "base_scenario": "search_reminder_with_recency_upcoming_implicit",
+      "candidate_id": "e03d_ts_51848625b317304cfa1b",
+      "mean_normalized_utility": 1.0,
+      "mean_primary_probability": 0.8463373548585552,
+      "primary_selection_count": 3,
+      "seed_count": 3,
+      "target_recoverable": true
+    },
+    {
+      "base_scenario": "search_message_with_recency_oldest",
+      "candidate_id": "e03d_ts_59c9349d03ee6670ca26",
+      "mean_normalized_utility": 0.3333333333333333,
+      "mean_primary_probability": 0.4693110126942915,
+      "primary_selection_count": 1,
+      "seed_count": 3,
+      "target_recoverable": false
+    },
+    {
+      "base_scenario": "remove_reminder_with_recency_latest",
+      "candidate_id": "e03d_ts_5bf8f5815e4875ca1116",
+      "mean_normalized_utility": 0.9,
+      "mean_primary_probability": 0.39573024859270606,
+      "primary_selection_count": 1,
+      "seed_count": 3,
+      "target_recoverable": false
+    },
+    {
+      "base_scenario": "update_contact_relationship_with_relationship_alt",
+      "candidate_id": "e03d_ts_602273149bb8a6cc2c77",
+      "mean_normalized_utility": 0.3333333333333333,
+      "mean_primary_probability": 0.33589607752532286,
+      "primary_selection_count": 1,
+      "seed_count": 3,
+      "target_recoverable": false
+    },
+    {
+      "base_scenario": "send_message_with_contact_content_cellular_off_alt",
+      "candidate_id": "e03d_ts_654268f5c7e0a328affb",
+      "mean_normalized_utility": 0.9500000000000001,
+      "mean_primary_probability": 0.4251267471482325,
+      "primary_selection_count": 2,
+      "seed_count": 3,
+      "target_recoverable": true
+    },
+    {
+      "base_scenario": "search_reminder_with_creation_recency_yesterday",
+      "candidate_id": "e03d_ts_6f40d394f1de1ed09310",
+      "mean_normalized_utility": 0.9500000000000001,
+      "mean_primary_probability": 0.5771929707842816,
+      "primary_selection_count": 2,
+      "seed_count": 3,
+      "target_recoverable": true
+    },
+    {
+      "base_scenario": "remove_contact_by_phone_ambiguous_alt",
+      "candidate_id": "e03d_ts_7651ab1f2f4f834ac835",
+      "mean_normalized_utility": 1.0,
+      "mean_primary_probability": 0.6745767476909806,
+      "primary_selection_count": 3,
+      "seed_count": 3,
+      "target_recoverable": true
+    },
+    {
+      "base_scenario": "modify_reminder_with_recency_latest_alt",
+      "candidate_id": "e03d_ts_7cb7adb18d8d8b85890e",
+      "mean_normalized_utility": 0.6166666666666667,
+      "mean_primary_probability": 0.44458386195445176,
+      "primary_selection_count": 1,
+      "seed_count": 3,
+      "target_recoverable": false
+    },
+    {
+      "base_scenario": "search_message_with_recency_latest",
+      "candidate_id": "e03d_ts_7f0ffc88a31f6616697f",
+      "mean_normalized_utility": 0.9,
+      "mean_primary_probability": 0.31321088123116864,
+      "primary_selection_count": 1,
+      "seed_count": 3,
+      "target_recoverable": false
+    },
+    {
+      "base_scenario": "remove_contact_by_phone_ambiguous",
+      "candidate_id": "e03d_ts_7fc2249e4b973aef6f98",
+      "mean_normalized_utility": 1.0,
+      "mean_primary_probability": 0.7116905236299286,
+      "primary_selection_count": 3,
+      "seed_count": 3,
+      "target_recoverable": true
+    },
+    {
+      "base_scenario": "send_message_with_contact_content_cellular_off_alt",
+      "candidate_id": "e03d_ts_82c8291586be1752716a",
+      "mean_normalized_utility": 0.6166666666666667,
+      "mean_primary_probability": 0.2464458416912861,
+      "primary_selection_count": 1,
+      "seed_count": 3,
+      "target_recoverable": false
+    },
+    {
+      "base_scenario": "remove_reminder_with_recency_latest_alt",
+      "candidate_id": "e03d_ts_8378d47478ff321156bc",
+      "mean_normalized_utility": 0.9,
+      "mean_primary_probability": 0.32939212754656877,
+      "primary_selection_count": 1,
+      "seed_count": 3,
+      "target_recoverable": false
+    },
+    {
+      "base_scenario": "remove_contact_by_phone",
+      "candidate_id": "e03d_ts_89a8f7836fdc0255c90f",
+      "mean_normalized_utility": 1.0,
+      "mean_primary_probability": 0.7236224510223099,
+      "primary_selection_count": 3,
+      "seed_count": 3,
+      "target_recoverable": true
+    },
+    {
+      "base_scenario": "modify_reminder_with_recency_latest_alt",
+      "candidate_id": "e03d_ts_8a9841ced29b14012336",
+      "mean_normalized_utility": 0.9,
+      "mean_primary_probability": 0.4236705709884778,
+      "primary_selection_count": 1,
+      "seed_count": 3,
+      "target_recoverable": false
+    },
+    {
+      "base_scenario": "modify_reminder_with_recency_latest",
+      "candidate_id": "e03d_ts_903146d29310991ff438",
+      "mean_normalized_utility": 0.9,
+      "mean_primary_probability": 0.4706946843209125,
+      "primary_selection_count": 1,
+      "seed_count": 3,
+      "target_recoverable": false
+    },
+    {
+      "base_scenario": "remove_reminder_with_recency_latest",
+      "candidate_id": "e03d_ts_926467e56e9a1e6e6f5f",
+      "mean_normalized_utility": 0.6666666666666666,
+      "mean_primary_probability": 0.8360174758905501,
+      "primary_selection_count": 2,
+      "seed_count": 3,
+      "target_recoverable": true
+    },
+    {
+      "base_scenario": "remove_contact_by_phone_alt",
+      "candidate_id": "e03d_ts_93f8fc7dc56d79f99327",
+      "mean_normalized_utility": 0.9500000000000001,
+      "mean_primary_probability": 0.4669923673646135,
+      "primary_selection_count": 2,
+      "seed_count": 3,
+      "target_recoverable": true
+    },
+    {
+      "base_scenario": "remove_contact_by_phone_ambiguous_alt",
+      "candidate_id": "e03d_ts_9daeba4cafe4aed30bec",
+      "mean_normalized_utility": 0.6666666666666666,
+      "mean_primary_probability": 0.49103356068566145,
+      "primary_selection_count": 2,
+      "seed_count": 3,
+      "target_recoverable": true
+    },
+    {
+      "base_scenario": "search_reminder_with_recency_yesterday",
+      "candidate_id": "e03d_ts_9efca2915645558be84d",
+      "mean_normalized_utility": 1.0,
+      "mean_primary_probability": 0.9777572122326342,
+      "primary_selection_count": 3,
+      "seed_count": 3,
+      "target_recoverable": true
+    },
+    {
+      "base_scenario": "search_message_with_recency_oldest_alt",
+      "candidate_id": "e03d_ts_a51e65e8638dcf25472a",
+      "mean_normalized_utility": 0.3333333333333333,
+      "mean_primary_probability": 0.3170591520202536,
+      "primary_selection_count": 1,
+      "seed_count": 3,
+      "target_recoverable": false
+    },
+    {
+      "base_scenario": "search_reminder_with_recency_yesterday_implicit",
+      "candidate_id": "e03d_ts_a6dcd9f917b75c55ca72",
+      "mean_normalized_utility": 0.9500000000000001,
+      "mean_primary_probability": 0.6636056480980047,
+      "primary_selection_count": 2,
+      "seed_count": 3,
+      "target_recoverable": true
+    },
+    {
+      "base_scenario": "modify_contact_with_message_recency",
+      "candidate_id": "e03d_ts_b4a1e920594df9b72a20",
+      "mean_normalized_utility": 0.9,
+      "mean_primary_probability": 0.4016613660326549,
+      "primary_selection_count": 1,
+      "seed_count": 3,
+      "target_recoverable": false
+    },
+    {
+      "base_scenario": "search_reminder_with_recency_upcoming_implicit",
+      "candidate_id": "e03d_ts_b6e316402b8f49bc4cfe",
+      "mean_normalized_utility": 0.9,
+      "mean_primary_probability": 0.5710063279777664,
+      "primary_selection_count": 1,
+      "seed_count": 3,
+      "target_recoverable": false
+    },
+    {
+      "base_scenario": "update_contact_relationship_with_relationship_alt",
+      "candidate_id": "e03d_ts_c09f8fab13c0f5f8f727",
+      "mean_normalized_utility": 0.85,
+      "mean_primary_probability": 0.4883708554268836,
+      "primary_selection_count": 2,
+      "seed_count": 3,
+      "target_recoverable": true
+    },
+    {
+      "base_scenario": "update_contact_relationship_with_relationship",
+      "candidate_id": "e03d_ts_db34ee4d86abcab6e2a2",
+      "mean_normalized_utility": 0.7999999999999999,
+      "mean_primary_probability": 0.43363795165252195,
+      "primary_selection_count": 1,
+      "seed_count": 3,
+      "target_recoverable": false
+    },
+    {
+      "base_scenario": "search_reminder_with_creation_recency_yesterday_implicit",
+      "candidate_id": "e03d_ts_dcad6512e46e538a9f0a",
+      "mean_normalized_utility": 0.9500000000000001,
+      "mean_primary_probability": 0.7792701734555272,
+      "primary_selection_count": 2,
+      "seed_count": 3,
+      "target_recoverable": true
+    },
+    {
+      "base_scenario": "search_reminder_with_recency_yesterday",
+      "candidate_id": "e03d_ts_deaf30337990986eeeee",
+      "mean_normalized_utility": 0.9500000000000001,
+      "mean_primary_probability": 0.6416933443826033,
+      "primary_selection_count": 2,
+      "seed_count": 3,
+      "target_recoverable": true
+    },
+    {
+      "base_scenario": "remove_contact_by_phone",
+      "candidate_id": "e03d_ts_f96892daf5f4f698ee18",
+      "mean_normalized_utility": 0.6666666666666666,
+      "mean_primary_probability": 0.6160221142233051,
+      "primary_selection_count": 2,
+      "seed_count": 3,
+      "target_recoverable": true
+    }
+  ]
+}

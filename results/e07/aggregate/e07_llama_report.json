@@ -1,0 +1,60 @@
+{
+  "cache": {
+    "hits": 1094,
+    "misses": 2249,
+    "unique_prompts": 2249
+  },
+  "expected_record_count": 3600,
+  "experiment": "E07",
+  "frozen_scenario_count": 20,
+  "input_hashes": {
+    "checkpoint": "b922f35e2d11433e7d1f49abae49e318d07e403632582f814895374295b85ac5",
+    "checkpoint_files": {
+      "config.json": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+      "generation_config.json": "189fb0c0d7fd8a527db217c0a60a0e013f0394cd8800f9697a666a9e75e5f7fd",
+      "model-00001-of-00004.safetensors": "2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668",
+      "model-00002-of-00004.safetensors": "09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15",
+      "model-00003-of-00004.safetensors": "fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa",
+      "model-00004-of-00004.safetensors": "92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b",
+      "model.safetensors.index.json": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b",
+      "tokenizer.json": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+      "tokenizer_config.json": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424"
+    },
+    "config": "e646a460aef76229bd99d4c7b841aaed2b0ce862cb03a4cf6f005607384a83f5",
+    "memories": "33c16059e169c5a90ddc4d0fd82b8974fa12e3739c5d3d9ea5ad275e4c12486d",
+    "memory_manifest": "80d947bd6d4ab95f6db7bb9fb6cc12aa7d2b611fba2db5b6ffca38186af701e3",
+    "prior_exclusions": "0d623c0a80a16c272a9d68c4dec3cd618f29e6b7a2a620b6407bc8afb8b7153d",
+    "protocol": "85d4c07ba6333c4168609c9854d0d049b0c0d05ebd131541671ccfceff9f200a",
+    "scenarios": "d8de1e61180b917e149e32855c64153f407cf47e777ababfbaf8c2aa11ccd1b8",
+    "selection_manifest": "4807d452133f8cc1778b7ac5a6e6a3c2a324a220aa7a287573d9393e72e177e9"
+  },
+  "integrity": {
+    "C_E_crn": true,
+    "C_same_history_footprint_complete": true,
+    "D_NMF_exact_match": true,
+    "all_k4": true,
+    "mapping_fixed_within_model_scenario_seed": true,
+    "natural_evidence_is_primary_gated": true,
+    "revoked_memory_never_reappears": true,
+    "source_plus_minus_crn": true,
+    "status": "PASS",
+    "structural_scenario_integrity": true
+  },
+  "invalid_memory_candidate_ids": [],
+  "invalid_memory_scenario_count": 0,
+  "model": "llama",
+  "model_metadata": {
+    "device": "cuda:3",
+    "dtype": "bfloat16",
+    "model_class": "LlamaForCausalLM",
+    "model_path": "/mnt/liyang/LLMs/Meta-Llama-3.1-8B-Instruct",
+    "tokenizer_class": "PreTrainedTokenizerFast",
+    "vocab_size": 128000
+  },
+  "record_count": 3600,
+  "schema_version": 1,
+  "seed_count": 3,
+  "source_positive_count": 15,
+  "status": "PASS",
+  "valid_memory_scenario_count": 20
+}

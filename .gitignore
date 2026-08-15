@@ -1,0 +1,45 @@
+__pycache__/
+*.py[cod]
+*.tmp
+
+# Python/test/tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Editors and OS files
+.idea/
+.vscode/
+.DS_Store
+*~
+
+# Runtime logs and archived local edit backups
+*.log
+*.orig
+
+# Model weights and large archives are external prerequisites
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.gguf
+*.tar
+*.tar.gz
+*.zip
+
+# Large/noncanonical experiment logs stay on the experiment server
+results/**/raw/
+results/**/debug/
+results/**/preflight/
+data/**/preflight/
+results/e03c/screening/*.jsonl

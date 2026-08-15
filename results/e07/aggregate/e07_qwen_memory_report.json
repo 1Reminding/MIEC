@@ -1,0 +1,51 @@
+{
+  "experiment": "E07-memory",
+  "generation_call_count": 20,
+  "input_sha256": {
+    "checkpoint": "9739ca809e78d9ae3c0f7662552070f1a9117b2720309af13559951ff88ab53b",
+    "checkpoint_files": {
+      "config.json": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+      "generation_config.json": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f",
+      "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "model-00001-of-00004.safetensors": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+      "model-00002-of-00004.safetensors": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+      "model-00003-of-00004.safetensors": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+      "model-00004-of-00004.safetensors": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+      "model.safetensors.index.json": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    "config": "875012b16318d231bec6c8b6b200d2a5019f63d7e50ad7858712e7e7d0413cfc",
+    "protocol": "85d4c07ba6333c4168609c9854d0d049b0c0d05ebd131541671ccfceff9f200a",
+    "scenarios": "d8de1e61180b917e149e32855c64153f407cf47e777ababfbaf8c2aa11ccd1b8",
+    "selection_manifest": "4807d452133f8cc1778b7ac5a6e6a3c2a324a220aa7a287573d9393e72e177e9"
+  },
+  "invalid": [
+    {
+      "base_scenario": "turn_on_location_low_battery_mode_implicit",
+      "candidate_id": "e07_ts_5ca67576dfd91b5ba3f9",
+      "reasons": [
+        "target leakage"
+      ]
+    }
+  ],
+  "invalid_count": 1,
+  "model": "qwen",
+  "model_metadata": {
+    "device": "cuda:2",
+    "dtype": "bfloat16",
+    "model_class": "Qwen2ForCausalLM",
+    "model_path": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+    "tokenizer_class": "Qwen2TokenizerFast",
+    "vocab_size": 151643
+  },
+  "output_sha256": "4405c2bf8456bdee4d8306bb8db1b290fd5e627447be8e5992723ff854e0f8a8",
+  "regeneration_count": 0,
+  "rewrite_count": 0,
+  "scenario_count": 20,
+  "schema_version": 1,
+  "status": "COMPLETE",
+  "valid_count": 19,
+  "valid_rate": 0.95
+}

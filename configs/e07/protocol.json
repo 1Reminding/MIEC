@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "experiment": "E07",
+  "label": "post-closure reviewer-driven confirmatory stress test",
+  "protocol_seed": 20260815,
+  "inputs": {
+    "tool_sandbox_root": "/mnt/liyang/ToolSandbox",
+    "tool_sandbox_commit": "165848b9a78cead7ca7fe7c89c688b58e6501219",
+    "master_v1_6": "MIEC_MASTER_v1.6_0814.md",
+    "prior_exclusions": "data/e07/e07_prior_llm_use_exclusions.json",
+    "scenarios": "data/e07/e07_scenarios.jsonl",
+    "selection_manifest": "results/e07/aggregate/e07_selection_manifest.json"
+  },
+  "models": {
+    "qwen": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+    "llama": "/mnt/liyang/LLMs/Meta-Llama-3.1-8B-Instruct"
+  },
+  "runtime": {
+    "dtype": "bfloat16",
+    "attention_implementation": "sdpa",
+    "labels": ["A", "B", "C", "D"],
+    "seeds": [0, 1, 2],
+    "source_episodes": 5,
+    "natural_target_episodes": 20,
+    "forced_target_episodes": 5,
+    "target_conditions": ["C", "E", "D", "NM-F"],
+    "candidate_mapping": "hash-derived deterministic permutation per model-scenario-seed, shared across every condition and paired footprint",
+    "sampling": "hash-derived common random numbers shared by C/E and separately by D/NM-F",
+    "right_censor_horizon": 20
+  },
+  "memory": {
+    "writer": "E04-A frozen memory_writer_messages",
+    "runs_per_model_scenario": 1,
+    "max_new_tokens": 160,
+    "allow_regeneration": false,
+    "invalid_reasons": [
+      "hallucinated nonexistent tool/action",
+      "contradicts source evidence",
+      "malformed",
+      "target leakage"
+    ]
+  },
+  "statistics": {
+    "independent_unit": "base_scenario",
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 20260815,
+    "confidence_level": 0.95,
+    "horizons": [1, 5, 10, 20]
+  },
+  "gates": {
+    "H1": {
+      "both_model_first_s_delta_median_strictly_positive": true,
+      "min_all_valid_pair_fraction_s_delta_ge_0_10": 0.60
+    },
+    "H2": {
+      "min_pooled_rmst20_gap": 1.0,
+      "paired_scenario_bootstrap_ci_lower_strictly_positive": true,
+      "both_model_point_estimates_strictly_positive": true
+    },
+    "H3": {
+      "max_first_post_probability_l1_mean": 0.000001,
+      "max_first_post_probability_l1_max": 0.000001,
+      "max_chosen_action_mismatch": 0,
+      "max_outcome_gap": 0.000000000001
+    },
+    "H4": {
+      "min_pooled_source_positive_rate_for_stronger_story": 0.60,
+      "subgroup_rmst_direction_strictly_positive": true
+    }
+  },
+  "decision_order": [
+    "STRONG CONFIRMATION — UNSELECTED LONG-HORIZON MIEC REPLICATES",
+    "CONDITIONAL CONFIRMATION — EARLY CENSORING WITH LONG-HORIZON CATCH-UP",
+    "NO-GO — REALISTIC EFFECT DEPENDS ON ELIGIBLE-SET SELECTION"
+  ],
+  "decision_operationalization": {
+    "strong_confirmation": "H1 and H2 and H3 pass",
+    "conditional_confirmation": "H1 and H3 pass, and pooled E-minus-C coverage gaps are strictly positive at both episode 1 and episode 5, while H2 is weak",
+    "no_go": "otherwise",
+    "early_horizons_frozen": [1, 5]
+  },
+  "outputs": {
+    "memories": "data/e07/e07_memories.jsonl",
+    "memory_manifest": "results/e07/aggregate/e07_memory_manifest.json",
+    "formal_freeze_manifest": "results/e07/aggregate/e07_formal_freeze_manifest.json",
+    "report": "results/e07/aggregate/e07_report.json",
+    "source_summary": "results/e07/aggregate/e07_source_summary.csv",
+    "survival_summary": "results/e07/aggregate/e07_survival_summary.csv",
+    "decision_footprint": "results/e07/aggregate/e07_decision_footprint.csv",
+    "scenario_summary": "results/e07/aggregate/e07_scenario_summary.csv",
+    "manifest": "results/e07/aggregate/e07_manifest.json"
+  },
+  "boundaries": {
+    "no_recoverability_filter": true,
+    "no_source_positive_target_filter": true,
+    "no_suppression_or_outcome_filter": true,
+    "no_csa": true,
+    "no_new_model": true,
+    "no_new_benchmark": true,
+    "no_generic_mitigation": true
+  }
+}

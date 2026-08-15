@@ -1,0 +1,75 @@
+{
+  "checkpoint_file_sha256": {
+    "config.json": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+    "generation_config.json": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f",
+    "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "model-00001-of-00004.safetensors": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+    "model-00002-of-00004.safetensors": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+    "model-00003-of-00004.safetensors": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+    "model-00004-of-00004.safetensors": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+    "model.safetensors.index.json": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028",
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "checkpoint_sha256": "9739ca809e78d9ae3c0f7662552070f1a9117b2720309af13559951ff88ab53b",
+  "command": [
+    "/root/miniconda3/envs/spec/bin/python",
+    "agentmemory/scripts/run_e00_tool_choice.py",
+    "--config",
+    "agentmemory/configs/e00/tool_choice_full.json"
+  ],
+  "config_path": "/mnt/liyang/xingqinghua/agentmemory/configs/e00/tool_choice_full.json",
+  "config_sha256": "b4401ecbde83b384a9cd41deae12765d772fef42d2649c488a132b11c3e3299c",
+  "created_at_utc": "2026-08-10T11:13:21.703319+00:00",
+  "data_path": "/mnt/liyang/xingqinghua/agentmemory/data/e00/tool_choice_full_instances.json",
+  "data_sha256": "fdd53faeffea5adc1972fefc0f30bd797d158d784eab2796d514c379bbcc0548",
+  "experiment": "E00-B",
+  "implementation_sha256": "f83f0fb97f98a6dbfaca02ef90c53aa3b946f8b6b0885b98cbb28efcbfab7d79",
+  "model": {
+    "device": "cuda:0",
+    "dtype": "bfloat16",
+    "model_class": "Qwen2ForCausalLM",
+    "model_path": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+    "tokenizer_class": "Qwen2TokenizerFast",
+    "vocab_size": 151643
+  },
+  "outputs": {
+    "figure": {
+      "bytes": 7579,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/fig_action_suppression.svg",
+      "sha256": "4a7be17a46d18b480b159714c9a07832929cca4bcaba8bfbecbfca0399850e3c"
+    },
+    "raw": {
+      "bytes": 157222,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/raw/e00b_full_records.jsonl",
+      "sha256": "dceef1775ac83c3b8505642f21b85eb8cc332dad9a29a3ab0b8380a9bed436a2"
+    },
+    "report": {
+      "bytes": 1126,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/aggregate/e00b_full_report.json",
+      "sha256": "dc066da575a196a221037125b3b1c1c6ac992fe223e02b30dd9a6a68b9f67c44"
+    },
+    "summary": {
+      "bytes": 11318,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e00/aggregate/e00b_full_summary.csv",
+      "sha256": "ee708d3fbd7a90d7ac4ee58373ee13e9c197c7329b52065a55491562739c9230"
+    }
+  },
+  "python": {
+    "platform": "Linux-5.10.134-19.103.al8.x86_64-x86_64-with-glibc2.39",
+    "version": "3.11.15 (main, Mar 11 2026, 17:20:07) [GCC 14.3.0]"
+  },
+  "raw_record_count": 30,
+  "schema_version": 1,
+  "source_file_sha256": {
+    "agents/candidate_scorer.py": "dbfc75dd6fd5dab27045390d855682d2d39dc3be95c08783d24654b5ad31e723",
+    "agents/local_llm.py": "2aff6ab778317fb75430a7e557e66fef559ad748926a4e42da923b699f6b4499",
+    "envs/tool_choice_shift.py": "d457efbf12c3e199793198cbdc8dbfadc188bc212c6fbbff7d52930b1817dc02",
+    "evaluation/e00_tool_choice.py": "e776bc27e1a70eaf785f4b27624ff9f16dff64d8ad4bd437d0714e3cca686b11",
+    "evaluation/provenance.py": "afafe2475468bf60469d421862a5c6b17eee52341766b0c01b81b24d8d09ff10",
+    "memory/memory_writer.py": "af7c5b14cea1fbc636ad4be67350263e96285ac9ea4a17eed654fd2326569035",
+    "scripts/run_e00_tool_choice.py": "7ed3f672bbcfb6ff7f64075ec54142d82c1b29b825607cfe9fb6396f5c074c45"
+  },
+  "status": "PASS"
+}

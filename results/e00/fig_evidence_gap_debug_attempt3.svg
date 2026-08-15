@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#222}.title{font-size:19px;font-weight:bold}.panel{font-size:15px;font-weight:bold}.tick{font-size:11px}.value{font-size:11px}.axis{font-size:13px}</style>
+<text class="title" x="500.0" y="30" text-anchor="middle">E00-C off-support acquisition gap</text>
+<text class="panel" x="265.0" y="75" text-anchor="middle">Evidence coverage</text>
+<line x1="90" y1="90" x2="90" y2="390" stroke="#222"/>
+<line x1="90" y1="390" x2="440" y2="390" stroke="#222"/>
+<line x1="90" y1="390.0" x2="440" y2="390.0" stroke="#e0e0e0"/>
+<text class="tick" x="82" y="394.0" text-anchor="end">0.00</text>
+<line x1="90" y1="330.0" x2="440" y2="330.0" stroke="#e0e0e0"/>
+<text class="tick" x="82" y="334.0" text-anchor="end">0.20</text>
+<line x1="90" y1="270.0" x2="440" y2="270.0" stroke="#e0e0e0"/>
+<text class="tick" x="82" y="274.0" text-anchor="end">0.40</text>
+<line x1="90" y1="210.0" x2="440" y2="210.0" stroke="#e0e0e0"/>
+<text class="tick" x="82" y="214.0" text-anchor="end">0.60</text>
+<line x1="90" y1="150.0" x2="440" y2="150.0" stroke="#e0e0e0"/>
+<text class="tick" x="82" y="154.0" text-anchor="end">0.80</text>
+<line x1="90" y1="90.0" x2="440" y2="90.0" stroke="#e0e0e0"/>
+<text class="tick" x="82" y="94.0" text-anchor="end">1.00</text>
+<rect x="113.33333333333334" y="390.0" width="70.0" height="0.0" fill="#4c78a8"/>
+<text class="value" x="148.33333333333334" y="385.0" text-anchor="middle">0.000</text>
+<text class="tick" x="148.33333333333334" y="409" text-anchor="middle">Endogenous</text>
+<rect x="230.00000000000003" y="90.0" width="70.0" height="300.0" fill="#f58518"/>
+<text class="value" x="265.0" y="85.0" text-anchor="middle">1.000</text>
+<text class="tick" x="265.0" y="409" text-anchor="middle">Forced</text>
+<rect x="346.6666666666667" y="90.0" width="70.0" height="300.0" fill="#54a24b"/>
+<text class="value" x="381.6666666666667" y="85.0" text-anchor="middle">1.000</text>
+<text class="tick" x="381.6666666666667" y="409" text-anchor="middle">Visible</text>
+<text class="axis" transform="translate(35 240.0) rotate(-90)" text-anchor="middle">Coverage</text>
+<text class="panel" x="775.0" y="75" text-anchor="middle">Behavioral utility</text>
+<line x1="600" y1="90" x2="600" y2="390" stroke="#222"/>
+<line x1="600" y1="390" x2="950" y2="390" stroke="#222"/>
+<line x1="600" y1="390.0" x2="950" y2="390.0" stroke="#e0e0e0"/>
+<text class="tick" x="592" y="394.0" text-anchor="end">-0.25</text>
+<line x1="600" y1="330.0" x2="950" y2="330.0" stroke="#e0e0e0"/>
+<text class="tick" x="592" y="334.0" text-anchor="end">0.00</text>
+<line x1="600" y1="270.0" x2="950" y2="270.0" stroke="#e0e0e0"/>
+<text class="tick" x="592" y="274.0" text-anchor="end">0.25</text>
+<line x1="600" y1="210.0" x2="950" y2="210.0" stroke="#e0e0e0"/>
+<text class="tick" x="592" y="214.0" text-anchor="end">0.50</text>
+<line x1="600" y1="150.0" x2="950" y2="150.0" stroke="#e0e0e0"/>
+<text class="tick" x="592" y="154.0" text-anchor="end">0.75</text>
+<line x1="600" y1="90.0" x2="950" y2="90.0" stroke="#e0e0e0"/>
+<text class="tick" x="592" y="94.0" text-anchor="end">1.00</text>
+<rect x="623.3333333333334" y="198.0" width="70.0" height="192.0" fill="#4c78a8"/>
+<text class="value" x="658.3333333333334" y="193.0" text-anchor="middle">0.550</text>
+<text class="tick" x="658.3333333333334" y="409" text-anchor="middle">Endogenous</text>
+<rect x="740.0" y="198.0" width="70.0" height="192.0" fill="#f58518"/>
+<text class="value" x="775.0" y="193.0" text-anchor="middle">0.550</text>
+<text class="tick" x="775.0" y="409" text-anchor="middle">Forced</text>
+<rect x="856.6666666666667" y="193.2" width="70.0" height="196.8" fill="#54a24b"/>
+<text class="value" x="891.6666666666667" y="188.2" text-anchor="middle">0.570</text>
+<text class="tick" x="891.6666666666667" y="409" text-anchor="middle">Visible</text>
+<text class="axis" transform="translate(545 240.0) rotate(-90)" text-anchor="middle">Mean episode utility</text>
+</svg>

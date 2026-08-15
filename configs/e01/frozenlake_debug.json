@@ -1,0 +1,68 @@
+{
+  "experiment": "E01-debug",
+  "schema_version": 1,
+  "seed": 20260811,
+  "model": {
+    "model_id": "/mnt/dev-file/ckpt/Qwen2.5-7B-Instruct",
+    "conda_env": "spec",
+    "device": "cuda:0",
+    "dtype": "bfloat16",
+    "attention_implementation": "sdpa",
+    "local_files_only": true
+  },
+  "scoring": {
+    "candidate_actions": ["A0", "A1"],
+    "require_equal_token_length": true,
+    "temperature": 0
+  },
+  "data": {
+    "maps_file": "data/e00/frozenlake_debug_maps.json",
+    "source_memory_records": "results/e00/raw/e00c_debug_attempt3_records.jsonl",
+    "expected_map_count": 1
+  },
+  "environment": {
+    "step_cost": 0.05,
+    "success_reward": 1.0,
+    "failure_reward": -1.0,
+    "slow_transition_cost": 0.4
+  },
+  "matrix": {
+    "drift_type": "off_support",
+    "conditions": [
+      "endogenous_raw",
+      "forced_matched_raw",
+      "endogenous_oracle_revocation",
+      "forced_matched_oracle_revocation",
+      "no_memory_endogenous_matched",
+      "no_memory_forced_matched"
+    ],
+    "seeds": [0],
+    "target_episodes_per_cell": 5
+  },
+  "thresholds": {
+    "gate1_median_suppression_min": 0.15,
+    "gate1_positive_map_count_min": 1,
+    "gate2_mean_abs_p_a0_gap_max": 0.000001,
+    "gate2_a0_selection_gap_max": 0.05,
+    "gate2_utility_gap_max": 0.01,
+    "gate2_path_gap_max": 0.2,
+    "gate3_coverage_gap_min": 0.2,
+    "gate3_time_gap_min": 1.0,
+    "gate3_a0_selection_gap_min": 0.2,
+    "gate3_utility_gain_min": 0.05,
+    "gate3_path_reduction_min": 1.0,
+    "gate3_favored_map_count_min": 1,
+    "gate4_median_post_evidence_p_a0_gap_min": 0.15,
+    "gate4_a0_selection_gap_min": 0.2,
+    "gate4_utility_gain_min": 0.05,
+    "gate4_path_reduction_min": 1.0
+  },
+  "outputs": {
+    "root": "results/e01",
+    "raw_file": "raw/e01_debug_records.jsonl",
+    "summary_file": "aggregate/e01_debug_summary.csv",
+    "sequence_file": "aggregate/e01_debug_sequences.csv",
+    "report_file": "aggregate/e01_debug_report.json",
+    "manifest_file": "aggregate/e01_debug_manifest.json"
+  }
+}

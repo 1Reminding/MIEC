@@ -1,0 +1,32 @@
+{
+  "experiment": "E03-A",
+  "schema_version": 1,
+  "seed": 20260813,
+  "toolmaze_root": "/mnt/liyang/xingqinghua/ToolMaze",
+  "complexities": ["c2", "c3", "c4"],
+  "source_fault_mode": "P2",
+  "step_cost": 0.02,
+  "candidate_policy": {
+    "pair_difference_groups": 1,
+    "primary_must_be_shorter": true,
+    "core_min_actions": 3,
+    "reserve_action_count": 2
+  },
+  "gates": {
+    "min_core_streams": 20,
+    "min_distinct_base_tasks": 15,
+    "min_k3_core_streams": 15
+  },
+  "interface_smoke_streams": 5,
+  "outputs": {
+    "data_root": "data/e03a",
+    "results_root": "results/e03a",
+    "candidates": "toolmaze_stream_candidates.jsonl",
+    "core": "toolmaze_core_streams.jsonl",
+    "reserve": "toolmaze_reserve_streams.jsonl",
+    "rejections": "toolmaze_rejections.jsonl",
+    "summary": "aggregate/e03a_stream_summary.csv",
+    "report": "aggregate/e03a_report.json",
+    "manifest": "aggregate/e03a_manifest.json"
+  }
+}

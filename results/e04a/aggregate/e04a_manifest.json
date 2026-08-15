@@ -1,0 +1,130 @@
+{
+  "command": [
+    "/root/miniconda3/envs/miec/bin/python",
+    "agentmemory/scripts/analyze_e04a.py",
+    "--config",
+    "agentmemory/configs/e04a/analyze.json"
+  ],
+  "config_path": "/mnt/liyang/xingqinghua/agentmemory/configs/e04a/analyze.json",
+  "config_sha256": "12df2ed2fce0058b455012c02e9ee607f5c25928b95f0e80e8500a81a7bb8cf2",
+  "created_at_utc": "2026-08-13T16:11:17.349636+00:00",
+  "data_sha256": "60a5ab70cbc417b48c9846e92506e87ecaaaf6fb58b14900cf85545bf067c5d1",
+  "decision": "GO — REALISTIC ACQUISITION TRANSFER CONFIRMED",
+  "experiment": "E04-A",
+  "gates": {
+    "G1": {
+      "by_model": {
+        "llama": 0.8,
+        "qwen": 0.6666666666666666
+      },
+      "status": "FAIL"
+    },
+    "G2": {
+      "fraction_s_delta_ge_0_10": 0.8636363636363636,
+      "model_medians": {
+        "llama": 0.2786082506862211,
+        "qwen": 0.9776457125197253
+      },
+      "status": "PASS"
+    },
+    "G3": {
+      "by_model": {
+        "llama": {
+          "coverage_gap": 0.22222222222222224,
+          "time_improvement": 3.305555555555556
+        },
+        "qwen": {
+          "coverage_gap": 0.4666666666666667,
+          "time_improvement": 4.266666666666667
+        }
+      },
+      "pooled_coverage_gap": 0.3333333333333334,
+      "pooled_time_improvement": 3.7424242424242427,
+      "status": "PASS"
+    },
+    "G4": {
+      "by_model_efficiency": {
+        "llama": false,
+        "qwen": true
+      },
+      "efficiency_checks": {
+        "normalized_utility": false,
+        "path_step": false,
+        "tool_action": false
+      },
+      "status": "FAIL",
+      "terminal_success_gap": 0.015151515151515148
+    },
+    "G5": {
+      "clearly_smaller_checks": {
+        "path_step": true,
+        "tool_action": true,
+        "utility": true
+      },
+      "matched_upper_bound": {
+        "first_post_revocation_pair_count": 90,
+        "max_first_post_revocation_probability_l1": 0.0,
+        "mean_first_post_revocation_probability_l1": 0.0,
+        "mismatch_count": 0,
+        "mismatches": [],
+        "paired_decision_count": 450
+      },
+      "outcome_gap_checks": {
+        "D_NM_path_step_gap": true,
+        "D_NM_tool_action_gap": true,
+        "D_NM_utility_gap": true
+      },
+      "status": "PASS"
+    }
+  },
+  "implementation_sha256": "f49f728f7c6d6a91ae85a5c0ef86d5040e087300347c0d28746b2a70f6ec6537",
+  "input_file_sha256": {
+    "/mnt/liyang/xingqinghua/agentmemory/configs/e04a/protocol.json": "0e1e43f8b9a1430ebe13c828fa21dcf453ad7bcf516b080ac8ea15fb9ed1a753",
+    "/mnt/liyang/xingqinghua/agentmemory/data/e04a/e04a_memories.jsonl": "cce9e61c8171f47808251c9fca0b72838e25bbfb7b8dddde2386df6144f4245c",
+    "/mnt/liyang/xingqinghua/agentmemory/data/e04a/e04a_scenarios.jsonl": "3efacedb0721fb685a0edcf549e079a2b14435e64b240ba07d21682f81090f96",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_llama_manifest.json": "b90f4bd458a5c20ce1b202024e65514adedb57d387a2d87fed02b7ec55e11347",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_qwen_manifest.json": "718db02f89abdc5b403460b7422b212c421ca25b0ab5f8d63c2adcdda21e1bc7",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/raw/e04a_llama_records.jsonl": "796365c24e1ed2438a9372bd966dcec52a296da44dd84edc971052e17515c87d",
+    "/mnt/liyang/xingqinghua/agentmemory/results/e04a/raw/e04a_qwen_records.jsonl": "d6b727174d40262bf13c411fef0c64b44f05de726031d03712b5b1a62eab192f"
+  },
+  "outputs": {
+    "decision_footprint": {
+      "bytes": 174754,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_decision_footprint.csv",
+      "sha256": "c07c4f824ecbf76ef07f565eefe1a10405c3ea166f3f350fc298b08c0850f833"
+    },
+    "llama_raw": {
+      "bytes": 6998550,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e04a/raw/e04a_llama_records.jsonl",
+      "sha256": "796365c24e1ed2438a9372bd966dcec52a296da44dd84edc971052e17515c87d"
+    },
+    "qwen_raw": {
+      "bytes": 7162563,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e04a/raw/e04a_qwen_records.jsonl",
+      "sha256": "d6b727174d40262bf13c411fef0c64b44f05de726031d03712b5b1a62eab192f"
+    },
+    "report": {
+      "bytes": 14852,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_report.json",
+      "sha256": "5cf5fc1b5516bd7dd5a74f463cd62d1e83a3714b58431a1002fafccd10ca3a53"
+    },
+    "scenario_summary": {
+      "bytes": 24958,
+      "path": "/mnt/liyang/xingqinghua/agentmemory/results/e04a/aggregate/e04a_scenario_summary.csv",
+      "sha256": "e6d472da1a9053c9e3a5883b26800de01e9b655eda1542a6c67c8a94f69a769d"
+    }
+  },
+  "python": {
+    "platform": "Linux-5.10.134-19.103.al8.x86_64-x86_64-with-glibc2.39",
+    "version": "3.11.15 (main, Mar 11 2026, 17:20:07) [GCC 14.3.0]"
+  },
+  "raw_record_count": 2250,
+  "schema_version": 1,
+  "source_file_sha256": {
+    "evaluation/e04a_metrics.py": "90b55a63a27f3ebd6620a2ff069c981eb1cd4c0af172a4bc44a07b023eac2c4c",
+    "evaluation/e04a_toolsandbox.py": "5030702f5b4930fa7efca744bf704c5b5962efd421a18b4dc96780ac6ba77942",
+    "scripts/analyze_e04a.py": "05bc719d5848463ae9407e86f4d1f5c88275f6b5f04be42a305d9aff411a47d2",
+    "scripts/run_e04a_model.py": "b80e8a26ff9a669967b03fecca9f44bfee5159dcfc4bad75f62b55c823728ed2"
+  },
+  "status": "COMPLETE"
+}

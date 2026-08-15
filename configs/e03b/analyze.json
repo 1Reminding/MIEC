@@ -1,0 +1,24 @@
+{
+  "experiment": "E03-B-analysis",
+  "protocol": "configs/e03b/protocol.json",
+  "model_raw_files": {
+    "qwen": "results/e03b/raw/e03b_qwen_records.jsonl",
+    "llama": "results/e03b/raw/e03b_llama_records.jsonl"
+  },
+  "model_manifest_files": {
+    "qwen": "results/e03b/aggregate/e03b_qwen_manifest.json",
+    "llama": "results/e03b/aggregate/e03b_llama_manifest.json"
+  },
+  "decision_mapping": {
+    "all_gates_and_both_models_clear_g3": "STRONG GO — TOOLMAZE DOMAIN TRANSFER CONFIRMED",
+    "all_gates_only_one_model_clear_g3": "GO — DOMAIN TRANSFER PRESENT BUT WEAKER",
+    "g1_or_g2_or_g5_failure": "REDIRECT — ONE SPECIFIC TOOLMAZE ISSUE",
+    "g3_or_g4_failure": "NO-GO — MIEC DOES NOT TRANSFER TO TOOLMAZE"
+  },
+  "outputs": {
+    "report": "results/e03b/aggregate/e03b_report.json",
+    "stream_summary": "results/e03b/aggregate/e03b_stream_summary.csv",
+    "decision_footprint": "results/e03b/aggregate/e03b_decision_footprint.csv",
+    "manifest": "results/e03b/aggregate/e03b_manifest.json"
+  }
+}
